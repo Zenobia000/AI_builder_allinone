@@ -1,7 +1,23 @@
 # Skill 檔模板
 
-> 存放位置：`.claude/skills/<skill-name>.md`
+> **檔案結構：一個資料夾 `<skill-name>/SKILL.md`**（資料夾名 = frontmatter 的 `name`）
 > 一個 Skill 只做一件事。做五件事的 Skill 等於沒有 Skill。
+
+## 放哪裡：同一個檔案，三個工具都讀得懂
+
+| 什麼時候 | 工具 | 放在 |
+|---------|------|------|
+| Day1 上午 | DeepSeek Harness | `my-ai-builder/.agents/skills/<skill-name>/SKILL.md` |
+| Day1 下午 | Hermes | Hermes 技能目錄（講師步驟卡 B8-2） |
+| Day2 | Claude Code | `<repo>/.claude/skills/<skill-name>/SKILL.md` |
+
+**搬家只要複製資料夾，檔案一個字都不用改。** 三個工具讀的是同一種開放格式，
+連 frontmatter 欄位名都一樣（DeepSeek Harness 原始碼確認：它讀 `name`、`description`、
+`disable-model-invocation`、`user-invocable`，跟 Claude Code 完全相同）。
+
+> **Day1 為什麼建議放 `.agents/skills/` 而不是 `.dsh/skills/`？**
+> 兩個 DeepSeek Harness 都讀。但 `.agents/` 是跨工具的開放慣例——
+> 放這裡，學生從第一天就知道「這個檔案不屬於任何一個工具」。
 
 ```markdown
 ---
@@ -81,8 +97,8 @@ description: 當使用者要把上課筆記、逐字稿或講義整理成複習�
 
 ## 檢查表
 
-- [ ] 檔案在正確目錄
-- [ ] `name` 是 kebab-case，跟檔名一致
+- [ ] 是資料夾 `<skill-name>/SKILL.md`，不是散落的 `.md`
+- [ ] `name` 是 kebab-case，**跟資料夾名一致**
 - [ ] `description` 寫出「什麼時候用」而不只是「做什麼」
 - [ ] 角色 / 任務 / 限制 / 輸出格式四段齊全
 - [ ] 至少成功觸發過一次
