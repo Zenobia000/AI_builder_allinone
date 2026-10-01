@@ -20,18 +20,22 @@ two_day_ai_builder_workshop/
 │   ├── day2_teaching_plan.md    ← Day2 兩版索引
 │   ├── day2_方向一_DeepSeek.md  ← 方向一：DeepSeek 一條龍
 │   └── day2_方向二_ClaudeCode.md ← 方向二：Claude Code 為核心
-└── 03_templates/
-    ├── skill_template.md        ← Skill 檔模板（Day1 U2）
-    ├── claude_md_template.md    ← CLAUDE.md / AGENTS.md 模板（Day2 U8）
-    ├── day2_skill_pack.md       ← SDD repo 四個指令 + 帶進自己的 Skill + 人工版拷問清單（Day2）
-    ├── frontend_design_skills.md ← 前端設計 skill 資源包（Day2 U10/U11）
-    ├── prd_template.md          ← PRD 模板（Day2 U7）
-    ├── user_flow_template.md    ← User Flow 模板（Day2 U9）
-    ├── spec_template.md         ← 規格書模板（Day2 U9）
-    └── project_scaffold.md      ← 專案骨架說明（Day2 U8）
+├── 03_templates/
+│   ├── skill_template.md        ← Skill 檔模板（Day1 U2）
+│   ├── claude_md_template.md    ← CLAUDE.md / AGENTS.md 模板（Day2 U8）
+│   ├── day2_skill_pack.md       ← SDD repo 四個指令 + 帶進自己的 Skill + 人工版拷問清單（Day2）
+│   ├── frontend_design_skills.md ← 前端設計 skill 資源包（Day2 U10/U11）
+│   ├── prd_template.md          ← PRD 模板（Day2 U7）
+│   ├── user_flow_template.md    ← User Flow 模板（Day2 U9）
+│   ├── spec_template.md         ← 規格書模板（Day2 U9）
+│   └── project_scaffold.md      ← 專案骨架說明（Day2 U8）
+├── 04_slides/                   ← 主舞台簡報設計與投影片建置
+└── 05_practice_navigation_kit/  ← 獨立實作導航卡教材包 + 兩日 Demo Golden Path
 ```
 
 **先看這裡：** `00_overview/course_syllabus.md` 是全課程的地圖。
+
+**要上課實作：** `05_practice_navigation_kit/README.md` 是學員／助教教材入口；火力展示、提示題與翻車備援見同資料夾的 `showcase_demo_plan.md`、`live_demo_prompt_book.md` 與 `rescue_matrix.md`。
 
 ---
 
