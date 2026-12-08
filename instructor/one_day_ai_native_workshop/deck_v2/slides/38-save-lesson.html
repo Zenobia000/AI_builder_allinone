@@ -1,0 +1,31 @@
+<!DOCTYPE html>
+<html lang="zh-Hant">
+<head>
+<meta charset="UTF-8">
+<title>P38｜把這次的做法存下來：這是你的第一份做法筆記</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Noto+Sans+TC:wght@400;500;700;900&family=Noto+Serif+TC:wght@700;900&family=JetBrains+Mono:wght@400;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="../shared/tokens.css">
+<style>
+.band { z-index:2; }
+.lit { display:inline-block; font-size:20px; font-weight:700; padding:2px 10px; border:1.5px solid var(--shu); color:var(--shu); border-radius:3px; margin-right:8px; }
+.q5 { list-style:none; counter-reset:q; display:grid; row-gap:14px; }
+.q5 li { counter-increment:q; font-size:34px; font-weight:700; border-top:2px solid var(--ink); padding-top:10px; display:grid; grid-template-columns:56px 1fr; }
+.q5 li::before { content:counter(q); color:var(--ink-2); font-weight:900; }
+</style>
+</head>
+<!-- notes: 每解決一個問題，我就有意識地請 AI 把過程整理成一份文件——這份文件，就是你的 lesson。指令裡「我沒說過的地方標【待補】」，是不讓 AI 替你編經驗。存好後打開檔案，至少親手補一個【待補】。「你剛剛做出了第一個 Skill。」原理下午再講。接著我說：「去吃飯，邊吃邊想一個問題。」 -->
+<body data-density="D3" data-layer="法">
+  <header class="band"><div class="seg"><b>D</b>法｜匠人時代：AI＋專案</div><div class="quest">吾道一以貫之：AI 放大的，是你</div><div class="layer" data-on="法"><span>道</span><span>術</span><span>法</span><span>器</span></div><div class="map"><span>A</span><span>B</span><span>C</span><span class="on">D</span><span>E</span><span>F</span><span>G</span></div></header>
+  <main class="frame">
+    <h1 class="h small" style="margin-top:56px">把這次的做法存下來：這是你的第一份做法筆記</h1>
+    <div style="display:grid;grid-template-columns:7fr 5fr;column-gap:56px;margin-top:36px;align-items:start">
+      <div class="prompt" style="grid-column:auto;margin-top:0;padding:32px 40px 36px"><div class="tag">指令｜把做法存成一份檔案，AI 下次會照著做</div><code class="sm" style="font-size:30px">把我們剛剛的做法整理成<br>.claude/skills/landing-page/SKILL.md，<br>用五個問句的格式，<br><mark>我沒說過的地方標【待補】</mark>。</code></div>
+      <ol class="q5"><li>什麼時候用？</li><li>要先給什麼？</li><li>怎麼做？</li><li>怎樣算好、什麼不能做？</li><li>最後交出什麼？</li></ol>
+    </div>
+  </main>
+  <p class="src-foot">這份做法筆記，就是你自己的做法說明書：你學習的足跡與經驗。</p>
+  <aside class="turn"><div class="say">換你了</div><div class="what"><div class="kind">自己做</div><div class="ask">親手補一個【待補】</div></div><div class="time"><span class="n">5</span><span class="u">分鐘</span></div></aside>
+</body>
+</html>

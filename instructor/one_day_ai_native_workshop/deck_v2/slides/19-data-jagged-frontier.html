@@ -1,0 +1,59 @@
+<!DOCTYPE html>
+<html lang="zh-Hant">
+<head>
+<meta charset="UTF-8">
+<title>P19｜AI 有一條看不見的邊界：邊界內品質 +40%，邊界外答對率少 19 個百分點</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Noto+Sans+TC:wght@400;500;700;900&family=Noto+Serif+TC:wght@700;900&family=JetBrains+Mono:wght@400;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="../shared/tokens.css">
+<style>
+.def { margin-top:14px; font-size:28px; line-height:1.4; color:var(--ink); }
+.def b { color:var(--signal); }
+.fx2 .task { font-size:22px; line-height:1.45; color:var(--ink-2); margin-top:8px; }
+.fx2 { display:grid; grid-template-columns: 620px 1fr; column-gap:64px; margin-top:20px; align-items:start; }
+.fx2 figure { margin:0; }
+.fx2 .imgbox { position:relative; }
+.fx2 figure img { width:100%; display:block; border-radius:12px; }
+.fx2 .narrow { width:900px; }
+.fx2 .hl { position:absolute; border:5px solid var(--signal); border-radius:10px; }
+.fx2 figcaption { font-size:20px; color:var(--ink-2); margin-top:10px; }
+.fx2 .k { display:flex; align-items:baseline; gap:24px; padding:12px 0 0; }
+.fx2 .k b { font-size:52px; font-weight:900; line-height:1; color:var(--signal); }
+.fx2 .k span { font-size:28px; font-weight:700; }
+.fx2 .cite { margin-top:22px; }
+.fx2 .cite .en { font-size:24px; }
+.fx2 .cite .zh { font-size:30px; margin-top:10px; }
+.fx2 .end { margin-top:22px; font-size:38px; font-weight:900; line-height:1.3; }
+img.lg { height:1.1em; vertical-align:-0.18em; margin-right:.25em; }
+</style>
+</head>
+<!-- notes: 先講清楚「邊界」：研究者把它叫做參差不齊的技術邊界（jagged technological frontier）——AI 能做好與做不好的事之間，有一條不規則、看不見的線。實驗裡，邊界內的任務是研究者確認 GPT-4 做得好的：替新鞋發想點子、規劃上市、寫文案；邊界外的任務是刻意設計成 GPT-4 會判斷錯的商業分析題：看財務數據和訪談，建議投資哪個品牌，關鍵線索藏在訪談細節裡。結果：線內用 AI 的人品質高 40% 以上；線外用 AI 的人答對率反而少 19 個百分點，因為他們照單全收 AI 那個聽起來合理、其實錯的答案。英文原句："consultants using AI were 19 percentage points less likely to produce correct solutions"。 我講「參差不齊的邊界」（jagged frontier）。這是 BCG 758 位顧問用 GPT-4 的實驗，兩張都是論文裡的原圖。左邊這張是邊界內的任務：藍色是沒用 AI 的人，平均 4.1 分；紅色、綠色是用 AI 的兩組，整座山往右搬，橘框裡就是那段位移——平均高出四成左右。右邊這張是邊界外的任務：沒用 AI 的人 84.5% 答對；用了 AI，兩組掉到 60.0% 和 70.6%，平均少了 19 個百分點。我提醒台下：左邊是品質分數、右邊是答對率，單位不同，只看方向。我的重點是：AI 不會告訴你這件事在不在它的邊界內，判斷這件事，是人的工作。我問：「你怎麼知道今天問 AI 的題目，在邊界內還是邊界外？」接著我說：「更麻煩的是，連你的感覺都會騙你。」我提醒自己：+40% 是人工評分、GPT + Overview 組 +42.5%、GPT Only 組 +38%；−19 個百分點是兩組 AI 合併後和對照組比（分開看是 −24 與 −13）；樣本是單一顧問公司、2023 年的 GPT-4、研究者設計的任務。（Dell'Acqua, Mollick et al., HBS Working Paper 24-013, 2023, Figure 2 & Figure 7） 波士頓顧問公司就是 BCG；論文把這條線叫 jagged frontier（鋸齒狀邊界）。 -->
+<body data-density="D3" data-layer="術">
+  <header class="band"><div class="seg"><b>C</b>術｜放大倍率從哪來</div><div class="quest">判斷邊界，是人的工作</div><div class="layer" data-on="術"><span>道</span><span>術</span><span>法</span><span>器</span></div><div class="map"><span>A</span><span>B</span><span class="on">C</span><span>D</span><span>E</span><span>F</span><span>G</span></div></header>
+  <main class="frame">
+    <h1 class="h small"><span class="lead-src">哈佛商學院 × 波士頓顧問公司：758 位顧問使用 <img class="lg" src="../assets/logos/openai.svg" alt="OpenAI GPT-4">GPT-4 的實驗</span>邊界內，品質 +40%；邊界外，答對率少 19 個百分點</h1>
+    <p class="def"><b>邊界</b>：AI 做得好與做不好之間，那條看不見的線。難度相近的兩件工作，可能分落兩側。</p>
+    <div class="fx2">
+      <figure>
+        <div class="imgbox"><img src="../assets/jagged-frontier-fig2-quality-distribution.png" alt="原文 Figure 2：邊界內任務的品質分布，用 AI 的兩組整體右移">
+        <div class="hl" style="left:48%;width:26%;top:0;height:90%"></div></div>
+        <figcaption>原圖：Performance Distribution - Inside the Frontier｜2023</figcaption>
+        <div class="k"><b>+40% 以上</b><span>邊界內：作品品質</span></div>
+        <p class="task">任務：替新鞋發想點子、規劃上市、撰寫文案。</p>
+      </figure>
+      <div>
+        <figure class="narrow">
+          <div class="imgbox"><img src="../assets/jagged-frontier-fig7-outside-correctness.png" alt="原文 Figure 7：邊界外任務的答對率，對照組 84.5%，用 AI 兩組 60.0% 與 70.6%">
+          <div class="hl" style="left:43%;width:55%;top:20%;height:80%"></div></div>
+          <figcaption>原圖：Performance - Outside the Frontier｜波士頓顧問公司實驗，2023</figcaption>
+          <div class="k"><b>−19 個百分點</b><span>邊界外：答對的機率</span></div>
+          <p class="task">任務：從財務數據與訪談紀錄找出關鍵，建議投資哪個品牌。線索藏在訪談細節裡，AI 漏看，人卻照單全收。</p>
+        </figure>
+        <p class="end">邊界看不見，所以每一件事在線內或線外，都得我自己判斷。</p>
+      </div>
+    </div>
+  </main>
+  <p class="src-foot">商標屬各公司所有，僅供識別｜來源：Dell'Acqua, Mollick et al.〈Navigating the Jagged Technological Frontier〉，哈佛商學院工作論文 24-013，2023（圖為原文 Figure 2、Figure 7）</p>
+</body>
+</html>

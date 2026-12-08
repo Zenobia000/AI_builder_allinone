@@ -1,0 +1,65 @@
+<!DOCTYPE html>
+<html lang="zh-Hant">
+<head>
+<meta charset="UTF-8">
+<title>P16c｜五年，AI 從會聊天，走到帶著技能上工</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Noto+Sans+TC:wght@400;500;700;900&family=Noto+Serif+TC:wght@700;900&family=JetBrains+Mono:wght@400;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="../shared/tokens.css">
+<style>
+.fy { position:relative; display:grid; grid-template-columns: repeat(4, 1fr); column-gap:32px; margin-top:32px; }
+.fy::before { content:""; position:absolute; left:14px; right:0; top:13px; height:4px; background:var(--ink); }
+.fy::after { content:""; position:absolute; right:-6px; top:5px; border-left:20px solid var(--ink); border-top:10px solid transparent; border-bottom:10px solid transparent; }
+.fy .st { position:relative; padding-top:44px; }
+.fy .st::before { content:""; position:absolute; left:0; top:0; width:30px; height:30px; border-radius:50%; background:var(--paper); border:5px solid var(--ink); box-sizing:border-box; }
+.fy .st.now::before { background:var(--ink); }
+.fy .yr { font-size:56px; font-weight:900; line-height:1; letter-spacing:-.01em; }
+.fy .can { font-size:38px; font-weight:900; margin-top:8px; line-height:1.2; }
+.fy .ex { font-size:24px; color:var(--ink-2); margin-top:8px; line-height:1.4; }
+.fy .me { margin-top:14px; background:var(--box); border-radius:10px; padding:10px 20px 12px; font-size:24px; color:var(--ink-2); line-height:1.35; }
+.fy .me b { display:block; font-size:32px; color:var(--ink); font-weight:900; margin-top:4px; }
+.fy-q { display:grid; grid-template-columns: 1fr 1fr; column-gap:64px; margin-top:30px; }
+.fy-q .cite .en { font-size:22px; }
+.fy-q .cite .zh { font-size:29px; margin-top:10px; }
+.fy-q .cite footer { font-size:20px; margin-top:12px; }
+.fy-end { margin-top:26px; font-size:40px; font-weight:900; line-height:1.3; }
+img.lg { height:1.1em; vertical-align:-0.18em; margin-right:.25em; }
+</style>
+</head>
+<!-- notes: 2 分鐘。這五年，每一站我只請你記一件事：人的工作因此變成什麼。2022 年 11 月 ChatGPT 推出，AI 會聊天，你問一句它答一句，人要學的是「問」：問得清楚，答案才有用。2024 年 9 月 OpenAI 推出 o1，這類叫推理模型，回答前會先一步一步想，能處理比較複雜的題目；人要學的變成「給背景」：把背景、目標、限制講給它聽。2025 年，會直接在你電腦裡動手改檔案的 AI 上工了，正式叫 agent 或 coding agent；5 月 Anthropic 的 Claude Code 正式推出，OpenAI 也推出 Codex。人要學的是「交辦和驗收」：你出題，也由你驗收。左下這句是 Sam Altman 在部落格〈The Gentle Singularity〉寫的原文（blog.samaltman.com/the-gentle-singularity，2025 年 6 月，頁面本身沒標日期，我記得是 6 月 10 日，講的時候只說 6 月）。同一年 11 月，吳恩達在 Snowflake Build 也說了 "Don't code by hand."，別再手寫程式了；這句我只看過報導引述（Entrepreneur），沒核對原始影片，所以只口頭提，不上畫面。2026 年，做法說明書成為大家共用的標準：Anthropic 在 2026 年 10 月 22 日宣布，把 Agent Skills 捐給 Linux 基金會旗下的 Agentic AI Foundation（AAIF），已有超過 70 個平台整合，包括 ChatGPT、Cursor、GitHub Copilot、VS Code。人要學的是「把做法存下來」，換工具也帶得走。（anthropic.com/news/donating-agent-skills-to-the-agentic-ai-foundation）我的結論：工具每隔幾個月就換一輪，比學校改課綱還快。今天要學的不是某個按鈕在哪裡，是換了工具也用得上的做法。接著我說：「同一個 AI，用法不同，結果可以差多少？看研究。」 -->
+<body data-density="D3" data-layer="道">
+  <header class="band"><div class="seg"><b>C</b>術｜放大倍率從哪來</div><div class="quest">Q1　天天用 AI，為什麼業界說你不會用？</div><div class="layer" data-on="道"><span>道</span><span>術</span><span>法</span><span>器</span></div><div class="map"><span>A</span><span>B</span><span class="on">C</span><span>D</span><span>E</span><span>F</span><span>G</span></div></header>
+  <main class="frame">
+    <h1 class="h small">五年，AI 從會聊天，走到帶著技能上工</h1>
+    <div class="fy">
+      <div class="st">
+        <p class="yr">2022</p><p class="can">會聊天</p>
+        <p class="ex">11 月 <img class="lg" src="../assets/logos/chatgpt.svg" alt="ChatGPT">ChatGPT 推出：<br>你問一句，它答一句</p>
+        <p class="me">人的工作變成<b>會問</b></p>
+      </div>
+      <div class="st">
+        <p class="yr">2024</p><p class="can">會推理</p>
+        <p class="ex">9 月 <img class="lg" src="../assets/logos/openai.svg" alt="OpenAI">OpenAI o1 推出：<br>回答前，先一步一步想</p>
+        <p class="me">人的工作變成<b>給背景</b></p>
+      </div>
+      <div class="st">
+        <p class="yr">2025</p><p class="can">會動手</p>
+        <p class="ex">會直接在你電腦裡<br>動手改檔案的 AI 上工</p>
+        <p class="me">人的工作變成<b>交辦和驗收</b></p>
+      </div>
+      <div class="st now">
+        <p class="yr">2026</p><p class="can">帶著技能上工</p>
+        <p class="ex">做法說明書（Skill）成為<br>各家共用的開放標準</p>
+        <p class="me">人的工作變成<b>把做法存下來</b></p>
+      </div>
+    </div>
+    <div class="fy-q">
+      <blockquote class="cite"><p class="en">"2025 has seen the arrival of agents that can do real cognitive work; writing computer code will never be the same."</p><p class="zh">「2025 年，出現了能做真正腦力工作的 AI；<br>寫程式這件事，從此不一樣了。」</p><footer>Sam Altman（OpenAI 執行長），〈The Gentle Singularity〉，2025-06 <span class="q-tag">原文</span></footer></blockquote>
+      <blockquote class="cite"><p class="en">"More than 70 agent platforms, including ChatGPT, <img class="lg" src="../assets/logos/cursor.svg" alt="Cursor">Cursor, <span style="white-space:nowrap"><img class="lg" src="../assets/logos/github-copilot.svg" alt="GitHub Copilot">GitHub Copilot</span>, and <img class="lg" src="../assets/logos/vscode.svg" alt="VS Code">VS Code, have integrated Agent Skills"</p><p class="zh">「超過 70 個平台，包括 ChatGPT、Cursor、GitHub Copilot 和 VS Code，都已整合做法說明書。」</p><footer>Anthropic，捐給 Agentic AI Foundation 的公告，2026-10-22 <span class="q-tag">原文</span></footer></blockquote>
+    </div>
+    <p class="fy-end">工具每幾個月就換一輪；要學的，是換了工具也用得上的做法。</p>
+  </main>
+  <p class="src-foot">商標屬各公司所有，僅供識別｜來源：Sam Altman〈The Gentle Singularity〉，blog.samaltman.com，2025｜Anthropic〈Donating Agent Skills to the Agentic AI Foundation〉，2026</p>
+</body>
+</html>

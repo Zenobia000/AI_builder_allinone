@@ -1,0 +1,91 @@
+<!DOCTYPE html>
+<html lang="zh-Hant">
+<head>
+<meta charset="UTF-8">
+<title>P16b｜AI 是一顆只收得到文字的大腦：三個限制，三個解法</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Noto+Sans+TC:wght@400;500;700;900&family=Noto+Serif+TC:wght@700;900&family=JetBrains+Mono:wght@400;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="../shared/tokens.css">
+<style>
+.bv-top { display:grid; grid-template-columns: 290px 1fr; column-gap:64px; align-items:center; margin-top:28px; }
+.bv-top svg { display:block; width:290px; height:auto; }
+.bv-top .premise { font-family:var(--serif); font-size:60px; font-weight:900; line-height:1.3; }
+.bv-top .sub { font-size:30px; color:var(--ink-2); margin-top:16px; line-height:1.45; }
+.bv-cards { display:grid; grid-template-columns: repeat(3, 1fr); column-gap:32px; margin-top:40px; }
+.bv-cards .cd { background:#fff; border:2px solid var(--rule); border-radius:14px; padding:22px 30px 22px; display:flex; flex-direction:column; }
+.bv-cards .lim { font-size:46px; font-weight:900; line-height:1.1; }
+.bv-cards .why { font-size:25px; color:var(--ink-2); line-height:1.45; margin-top:8px; }
+.bv-cards .fix { border-top:2px solid var(--ink); margin-top:14px; padding-top:12px; font-size:34px; font-weight:900; line-height:1.3; }
+.bv-cards .fix i { font-style:normal; color:var(--shu); margin-right:8px; }
+.bv-cards .fix small { display:block; font-size:25px; font-weight:500; color:var(--ink); margin-top:6px; line-height:1.4; }
+.bv-cards .use { margin-top:auto; padding-top:12px; font-size:24px; color:var(--ink-2); line-height:1.4; }
+.bv-cards .use b { color:var(--ink); font-weight:700; margin-right:8px; }
+.bv-end { margin-top:44px; font-size:42px; font-weight:900; line-height:1.3; }
+</style>
+</head>
+<!-- notes: 2 分鐘。我剛說，同一個 AI，用法不同，結果可以相反。看研究之前，我先把 AI 是什麼講清楚，下午每一步都會用到這個比喻。我說：「想像一顆很聰明的大腦，泡在玻璃缸裡。它讀過非常多的書和網頁，很會講、很會寫，但它只收得到文字。你沒寫給它的，它就不知道。」你傳的截圖、檔案，最後也都變成它讀得到的內容，所以需求講得越清楚，它做得越好。這顆大腦有三個限制，每個限制都有一個解法。第一，記不住：開新對話，它就忘了你是誰、上次怎麼做。解法是把做法寫成一份說明書，正式名稱叫 Skill（檔名 SKILL.md），下次先讓它讀。今天網站和影片做完，各存一份。第二，沒有手腳：只在聊天框裡，它沒辦法自己開檔案、存檔、跑程式。解法是給它一張工作台，也就是會直接在你電腦裡動手改檔案的 AI，正式叫 coding agent；今天用的是 VS Code 加 Claude Code，在你指定的資料夾裡讀檔、寫檔、跑指令。第三，會幻覺：它不知道答案時，可能很有自信地編一個，講得很像真的，其實是錯的。解法是你來驗收，也就是檢查 AI 做得對不對：網址點開看、數字回原文對、成品用手機打開看。做網站時的截圖退件、剪影片時的看結果再修，都是這一步。有一個說法可以換個角度看：Andrej Karpathy 2025 年 6 月在 YC AI Startup School 的演講〈Software Is Changing (Again)〉，把大型語言模型形容成 "people spirits"，大意是對人的模擬。這是 Latent Space 演講筆記的轉述，不是逐字稿，我口頭講時說「他大意是說」，不加引號（latent.space/p/s3；原始影片 YouTube LCEmiRjPEtQ）。所以我的結論是：你不是在查資料，是在交辦工作給一個不完美的同事。交辦得清楚，它就做得好；交出去不檢查，錯的是你。接著我說：「這顆大腦，這五年長出了什麼？」 -->
+<body data-density="D3" data-layer="術">
+  <header class="band"><div class="seg"><b>C</b>術｜放大倍率從哪來</div><div class="quest">Q1　天天用 AI，為什麼業界說你不會用？</div><div class="layer" data-on="術"><span>道</span><span>術</span><span>法</span><span>器</span></div><div class="map"><span>A</span><span>B</span><span class="on">C</span><span>D</span><span>E</span><span>F</span><span>G</span></div></header>
+  <main class="frame">
+    <h1 class="h small">AI 是一顆只收得到文字的大腦：三個限制，三個解法</h1>
+    <div class="bv-top">
+      <svg viewBox="0 0 340 250" role="img" aria-label="線條插畫：玻璃缸裡泡著一顆大腦，缸外只有一張寫著文字的紙條能傳進去">
+        <defs><clipPath id="jar"><rect x="22" y="44" width="180" height="194" rx="28"/></clipPath></defs>
+        <!-- 液體 -->
+        <path clip-path="url(#jar)" d="M14 96 q22 -10 44 0 t44 0 t44 0 t44 0 t44 0 V250 H14 Z" fill="var(--shu)" opacity=".10"/>
+        <path clip-path="url(#jar)" d="M14 96 q22 -10 44 0 t44 0 t44 0 t44 0 t44 0" fill="none" stroke="var(--shu)" stroke-width="2.5" opacity=".7"/>
+        <!-- 缸 -->
+        <rect x="22" y="44" width="180" height="194" rx="28" fill="none" stroke="var(--ink)" stroke-width="3.5"/>
+        <rect x="12" y="26" width="200" height="20" rx="5" fill="none" stroke="var(--ink)" stroke-width="3.5"/>
+        <path d="M44 70 v40" stroke="var(--ink-2)" stroke-width="3" stroke-linecap="round" opacity=".45"/>
+        <!-- 大腦 -->
+        <g fill="none" stroke="var(--ink)" stroke-width="3.5" stroke-linecap="round" stroke-linejoin="round">
+          <path d="M80 190 c-22 -2 -30 -26 -18 -40 c-10 -18 4 -38 24 -36 c6 -16 30 -20 40 -8 c12 -12 36 -8 40 8 c20 -2 32 18 22 36 c12 14 4 38 -18 40 c-6 14 -28 16 -38 6 c-12 10 -34 8 -40 -6 z"/>
+          <path d="M112 112 c-2 30 4 56 0 84"/>
+          <path d="M70 152 c14 -4 22 4 26 -8"/>
+          <path d="M86 124 c4 10 14 12 20 8"/>
+          <path d="M150 128 c-6 10 -2 20 10 20"/>
+          <path d="M176 170 c-12 -2 -20 6 -30 0"/>
+          <path d="M92 182 c6 -8 14 -8 18 -2"/>
+        </g>
+        <!-- 氣泡 -->
+        <g fill="none" stroke="var(--shu)" stroke-width="2.5">
+          <circle cx="58" cy="214" r="5"/><circle cx="182" cy="210" r="4"/><circle cx="170" cy="118" r="3.5"/>
+        </g>
+        <!-- 唯一的輸入：文字 -->
+        <path d="M224 150 H262" stroke="var(--ink)" stroke-width="3" stroke-dasharray="6 6"/>
+        <path d="M210 150 l14 -9 v18 z" fill="var(--ink)"/>
+        <rect x="262" y="104" width="68" height="92" rx="6" fill="#fff" stroke="var(--ink)" stroke-width="3"/>
+        <text x="296" y="138" text-anchor="middle" style="font-size:24px;font-weight:900;fill:var(--ink)">文字</text>
+        <path d="M274 156 h44 M274 170 h44 M274 184 h28" stroke="var(--ink-2)" stroke-width="3" stroke-linecap="round"/>
+      </svg>
+      <div>
+        <p class="premise">你沒寫給它的，它就不知道。</p>
+        <p class="sub">它讀過很多書和網頁，很會講、很會寫；你傳的截圖和檔案，最後也都變成它讀得到的文字。</p>
+      </div>
+    </div>
+    <div class="bv-cards">
+      <div class="cd">
+        <p class="lim">記不住</p>
+        <p class="why">開新對話，它就忘了你是誰、上次怎麼做。</p>
+        <p class="fix"><i>→</i>做法說明書（Skill）<small>把做法寫下來，下次先讓它讀</small></p>
+        <p class="use"><b>今天用在</b>網站、影片做完，各存一份</p>
+      </div>
+      <div class="cd">
+        <p class="lim">沒有手腳</p>
+        <p class="why">只在聊天框裡，不能自己開檔案、存檔。</p>
+        <p class="fix"><i>→</i>工作台<small>會直接在你電腦裡動手改檔案的 AI</small></p>
+        <p class="use"><b>今天用在</b>全天的實作，都在這張工作台上做</p>
+      </div>
+      <div class="cd">
+        <p class="lim">會幻覺</p>
+        <p class="why">不知道答案時，可能很有自信地編一個。</p>
+        <p class="fix"><i>→</i>你來驗收<small>檢查 AI 做得對不對</small></p>
+        <p class="use"><b>今天用在</b>網址點開、數字對原文、手機打開看</p>
+      </div>
+    </div>
+    <p class="bv-end">你不是在查資料，是在交辦工作給一個不完美的同事。</p>
+  </main>
+</body>
+</html>

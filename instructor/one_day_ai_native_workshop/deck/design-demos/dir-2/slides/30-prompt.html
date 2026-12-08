@@ -1,0 +1,60 @@
+<!DOCTYPE html>
+<html lang="zh-Hant">
+<head>
+<meta charset="UTF-8">
+<title>P30 · 第二輪指令</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Noto+Sans+TC:wght@400;500;700;900&family=JetBrains+Mono:wght@500;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="../shared/tokens.css">
+<style>
+  .col { position: absolute; left: 200px; right: 200px; top: 200px; }
+  h1 { font-size: 76px; font-weight: 900; line-height: 1.2; letter-spacing: -0.005em; }
+  .term {
+    margin-top: 64px;
+    background: var(--stage); color: var(--ink);
+    border-radius: 20px; padding: 40px 64px 52px;
+  }
+  .term-bar {
+    display: flex; justify-content: space-between;
+    font: 500 20px/1 var(--font); color: #a9a9a6;
+    padding-bottom: 28px; margin-bottom: 32px; border-bottom: 1px solid #2a2a2c;
+  }
+  .prompt {
+    font-family: var(--mono); font-size: 44px; font-weight: 500; line-height: 1.6; word-spacing: -0.3em;
+    display: grid; grid-template-columns: 56px 1fr;
+  }
+  .prompt .caret { color: var(--seg); font-weight: 700; }
+  .prompt mark { display: block; background: none; color: var(--seg); font-weight: 700; }
+  .note { margin-top: 40px; font-size: 34px; font-weight: 500; line-height: 1.5; }
+  .mark-wrap { position: absolute; left: 200px; bottom: 88px; }
+</style>
+</head>
+<body data-seg="c" class="turn">
+  <nav class="seg-strip" aria-label="段落">
+    <span>A</span><span>B</span><span class="on">C</span><span>D</span><span>E</span><span>F</span>
+    <em>實作一：做網站</em>
+  </nav>
+
+  <section class="col">
+    <h1>第二輪：給它說明書，並要它先提方案</h1>
+
+    <div class="term">
+      <div class="term-bar"><span>提示詞</span><span>照打或複製貼上</span></div>
+      <p class="prompt"><span class="caret">›</span><span>請讀 brief.md 和 assets 資料夾。先提出版面和配色方案，<mark>等我確認後再開始寫。</mark></span></p>
+    </div>
+
+    <p class="note">重點在「等我確認後再寫」：AI 會反問你，你負責回答。</p>
+  </section>
+
+  <div class="mark-wrap">
+    <div class="turn-mark">
+      <div class="who">換你了</div>
+      <div class="kind">跟著做</div>
+      <div class="time">
+        <svg viewBox="0 0 44 44" aria-hidden="true"><circle cx="22" cy="22" r="18" fill="none" stroke="currentColor" stroke-width="4"/><path d="M22 10v12l8 5" fill="none" stroke="currentColor" stroke-width="4" stroke-linecap="square"/></svg>
+        15 分鐘
+      </div>
+    </div>
+  </div>
+</body>
+</html>

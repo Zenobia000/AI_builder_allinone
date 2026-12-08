@@ -1,0 +1,78 @@
+/* 黑底講堂 — shared tokens. Color = segment; flip = your turn. */
+:root {
+  --stage: #0b0b0c;
+  --ink: #f4f4f2;
+  --ink-dim: #a9a9a6;
+  /* one color per segment A–F */
+  --seg-a: #3fd7e8;  /* A 開場 */
+  --seg-b: #ffd23f;  /* B 案例 */
+  --seg-c: #ff5cb4;  /* C 網站 */
+  --seg-d: #4ade80;  /* D 影片 */
+  --seg-e: #ff8a3d;  /* E skill */
+  --seg-f: #f4f4f2;  /* F 收尾 */
+  --font: "Noto Sans TC", system-ui, sans-serif;
+  --mono: "JetBrains Mono", "Noto Sans TC", monospace;
+}
+* { box-sizing: border-box; margin: 0; padding: 0; }
+html, body { width: 1920px; height: 1080px; overflow: hidden; }
+body {
+  position: relative;
+  font-family: var(--font);
+  background: var(--stage);
+  color: var(--ink);
+  -webkit-font-smoothing: antialiased;
+  font-feature-settings: "palt" 0;
+}
+body[data-seg="a"] { --seg: var(--seg-a); }
+body[data-seg="b"] { --seg: var(--seg-b); }
+body[data-seg="c"] { --seg: var(--seg-c); }
+body[data-seg="d"] { --seg: var(--seg-d); }
+body[data-seg="e"] { --seg: var(--seg-e); }
+body[data-seg="f"] { --seg: var(--seg-f); }
+
+/* Normal page: black stage with a very faint vignette */
+body:not(.turn) {
+  background: radial-gradient(ellipse 70% 65% at 50% 48%, #141416 0%, var(--stage) 100%);
+}
+/* Interaction page: whole page flips to the segment color, text goes black */
+body.turn { background: var(--seg); color: var(--stage); --ink-dim: #1d1d1f; }
+
+/* Segment strip: where am I in the day (not a page number) */
+.seg-strip {
+  position: absolute; top: 64px; left: 80px;
+  display: flex; align-items: center; gap: 6px;
+  font: 700 20px/1 var(--font); letter-spacing: 0.02em;
+}
+.seg-strip span { width: 36px; height: 36px; display: grid; place-items: center; color: var(--ink-dim); }
+.seg-strip span.on { background: var(--seg); color: var(--stage); }
+body.turn .seg-strip span { color: var(--stage); font-weight: 500; }
+body.turn .seg-strip span.on { background: var(--stage); color: var(--seg); font-weight: 900; }
+.seg-strip em { font-style: normal; margin-left: 14px; font-weight: 700; color: inherit; }
+
+/* 換你了 marker: always the inverse of the page — the one loud thing.
+   Types: 舉手 / 想一想 / 聊一聊 / 跟著做 / 自己做, plus a time. */
+.turn-mark {
+  display: inline-flex; align-items: stretch;
+  height: 128px;
+  background: var(--stage); color: var(--ink);
+  font-family: var(--font);
+}
+body:not(.turn) .turn-mark { background: var(--seg); color: var(--stage); }
+.turn-mark .who {
+  display: flex; align-items: center; padding: 0 40px;
+  font-weight: 900; font-size: 52px; letter-spacing: 0.04em;
+  background: var(--seg); color: var(--stage);
+  border: 8px solid var(--stage);
+}
+.turn-mark .kind {
+  display: flex; align-items: center; gap: 24px; padding: 0 44px 0 40px;
+  font-weight: 700; font-size: 48px;
+}
+.turn-mark .kind small { font-size: 30px; font-weight: 400; color: #d4d4d0; }
+.turn-mark .time {
+  display: flex; align-items: center; gap: 16px; padding: 0 44px;
+  border-left: 2px solid #5c5c60;
+  font: 700 44px/1 var(--font); color: var(--seg);
+  font-variant-numeric: tabular-nums;
+}
+.turn-mark .time svg { width: 44px; height: 44px; }

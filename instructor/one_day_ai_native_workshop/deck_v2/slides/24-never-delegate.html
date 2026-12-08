@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html lang="zh-Hant">
+<head>
+<meta charset="UTF-8">
+<title>P24｜交給 AI 多少，每次都要決定；有兩件事，我絕不交出去</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Noto+Sans+TC:wght@400;500;700;900&family=Noto+Serif+TC:wght@700;900&family=JetBrains+Mono:wght@400;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="../shared/tokens.css">
+<style>
+
+.slider { position: relative; margin-top: 64px; height: 120px; }
+.slider .rail { position: absolute; left: 0; right: 0; top: 40px; height: 8px; background: var(--rule); border-radius: 4px; }
+.slider .tick { position: absolute; top: 28px; width: 3px; height: 32px; background: var(--ink-2); }
+.slider .knob { position: absolute; top: 18px; width: 52px; height: 52px; border-radius: 50%; background: var(--shu); border: 4px solid var(--paper); box-shadow: 0 0 0 3px var(--shu); }
+.slider .end { position: absolute; top: 84px; font-size: 30px; font-weight: 900; }
+.slider .mid { position: absolute; top: 84px; font-size: 24px; color: var(--ink-2); transform: translateX(-50%); }
+.cards2 { display: grid; grid-template-columns: 1fr 1fr; column-gap: 64px; margin-top: 36px; }
+.cards2 > div { border: 3px solid var(--ink); border-radius: 6px; padding: 24px 32px; }
+.cards2 .n { font-size: 26px; font-weight: 900; color: var(--shu); }
+.cards2 .hd { font-size: 44px; font-weight: 900; line-height: 1.3; margin-top: 4px; }
+.cards2 .sm { font-size: 26px; color: var(--ink-2); margin-top: 8px; line-height: 1.4; }
+
+</style>
+</head>
+<!-- notes: 交給 AI 多少，不是全做或全不做。這個滑桿借自 Karpathy 的 autonomy slider：每件事，各自決定滑到哪裡。我自己有兩件事絕不交出去。第一，掛我名字的東西，AI 產出什麼，最後我一定親自看過一遍，這是最基本的。第二，總結。總結是一個人觀點的呈現；AI 可以蒐集資料、呈現事實，觀點要自己花時間慢慢理解。換你：拿紙寫下來——這週有哪一件事，你不該交給 AI？給你 2 分鐘。接著我說：「術立起來了。接下來，用一個真實的專案，把四層走一遍。」 -->
+<body data-density="D2" data-layer="術">
+  <header class="band"><div class="seg"><b>C</b>術｜放大倍率從哪來</div><div class="quest">素養①⑨　交給 AI 多少</div><div class="layer" data-on="術"><span>道</span><span>術</span><span>法</span><span>器</span></div><div class="map"><span>A</span><span>B</span><span class="on">C</span><span>D</span><span>E</span><span>F</span><span>G</span></div></header>
+  <main class="frame">
+    <h1 class="h small">交給 AI 多少，每次都要決定；<br>有兩件事，我絕不交出去</h1>
+    <div class="slider">
+      <div class="rail"></div>
+      <div class="tick" style="left:25%"></div><div class="tick" style="left:50%"></div><div class="tick" style="left:75%"></div>
+      <div class="knob" style="left:calc(38% - 26px)"></div>
+      <div class="end" style="left:0">全自己做</div><div class="end" style="right:0">全交給 AI</div>
+      <div class="mid" style="left:38%">每件事，滑到不同位置</div>
+    </div>
+    <div class="cards2">
+      <div><p class="n">我不交出去的 ①</p><p class="hd">掛我名字的，最後一定親自看過</p><p class="sm">無論如何，AI 產出的東西，最後我都會看過一遍。這是最基本的。</p></div>
+      <div><p class="n">我不交出去的 ②</p><p class="hd">總結</p><p class="sm">總結，是一個人觀點的呈現。AI 可以蒐集資料、呈現事實；觀點，要自己慢慢理解。</p></div>
+    </div>
+  </main>
+  <aside class="turn"><div class="say">換你了</div><div class="what"><div class="kind">想一想</div><div class="ask">這週哪一件事，你不該交給 AI？</div></div><div class="time"><span class="n">2</span><span class="u">分鐘</span></div></aside>
+  <p class="src-foot">滑桿概念：Andrej Karpathy 的 "autonomy slider"（自主程度滑桿）</p>
+</body>
+</html>

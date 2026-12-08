@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html lang="zh-Hant">
+<head>
+<meta charset="UTF-8">
+<title>P28b｜聊天 AI 像傳訊息問朋友；coding agent 像請朋友坐到你旁邊一起改</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Noto+Sans+TC:wght@400;500;700;900&family=Noto+Serif+TC:wght@700;900&family=JetBrains+Mono:wght@400;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="../shared/tokens.css">
+<style>
+.ca { display:grid; grid-template-columns: 1010px 1fr; column-gap:56px; margin-top:30px; align-items:start; }
+.ca table { width:100%; border-collapse:collapse; font-size:28px; line-height:1.35; }
+.ca th { font-size:26px; font-weight:900; text-align:left; padding:0 0 12px; border-bottom:4px solid var(--ink); }
+.ca th.on { color:var(--signal); }
+.ca td { padding:16px 16px 16px 0; border-bottom:1px solid var(--rule); vertical-align:top; }
+.ca td:first-child { width:170px; font-size:22px; font-weight:700; color:var(--ink-2); padding-top:20px; }
+.ca td.dim { color:var(--ink-2); }
+.ca td.on { font-weight:700; }
+.ca td small { font-size:22px; font-weight:500; color:var(--ink-2); }
+.ca figure { margin:0; }
+.ca img { width:100%; display:block; border-radius:10px; }
+.ca figcaption { font-size:20px; color:var(--ink-2); margin-top:10px; line-height:1.45; }
+.ca-end { margin-top:30px; font-size:34px; font-weight:900; line-height:1.35; }
+.ca-end small { display:block; font-size:26px; font-weight:500; color:var(--ink-2); margin-top:6px; }
+img.lg, .ca img.lg { display:inline; width:auto; height:1.1em; vertical-align:-0.18em; margin-right:.25em; border-radius:0; }
+.lgw { display:inline !important; white-space:nowrap; font:inherit !important; color:inherit !important; margin:0 !important; padding:0 !important; border:0 !important; }
+</style>
+</head>
+<!-- notes: 2 分鐘。我用一個比喻開場：聊天 AI 像傳訊息問朋友，他回你一段話，你得自己抄回去；coding agent 像請朋友坐到你旁邊，直接在你的檔案上改給你看。紅綠標示就像 Word 的追蹤修訂；每一版都存著，就像 Google 文件的版本記錄（技術上叫 Git，今天不用記這個字）。做法說明書就是之後會講的 Skill。打開工具之前，我先講為什麼要用 coding agent，而不是繼續在聊天框裡貼來貼去。聊天 AI 給你一段答案，你得自己比對、自己貼回去；coding agent 直接在你電腦上的資料夾裡改檔案，改了哪幾行用紅綠色標出來，改壞了用 Git 回到任何一個版本，做法還能存成 SKILL.md，下次自動讀。右邊是 VS Code 官方的畫面：左邊是改過的檔案清單，右邊紅色是刪掉的、綠色是新增的。驗收是你的工作，而你只能驗收你看得到的東西——這就是 diff 的意義。它改的不只是程式：網頁、筆記、字幕、表格都可以。如果有人問 Cowork：Cowork 桌面版也能讀寫你連結的資料夾，差別在版本控制。Claude Code 把 Git 當日常工作的一部分，Cowork 官方說明沒有 Git 流程，定位是交出成品。不要說 Cowork「不能」碰檔案或「不能」用 Git，官方沒有這樣寫。Claude Code 自己的「倒轉」也不是版本控制，官方文件建議長期歷史用 Git。查證：code.claude.com/docs/en/quickstart、/checkpointing；support.claude.com Cowork 說明。接著我說：「那這麼多工具，選哪一個？」 -->
+<body data-density="D3" data-layer="術">
+  <header class="band"><div class="seg"><b>D</b>法｜匠人時代：AI＋專案</div><div class="quest">Q1　天天用 AI，為什麼業界說你不會用？</div><div class="layer" data-on="術"><span>道</span><span>術</span><span>法</span><span>器</span></div><div class="map"><span>A</span><span>B</span><span>C</span><span class="on">D</span><span>E</span><span>F</span><span>G</span></div></header>
+  <main class="frame">
+    <h1 class="h small"><span class="lead-src">Coding agent：會直接在你電腦裡動手改檔案的 AI</span>聊天 AI，像傳訊息問朋友；<br>coding agent，像請朋友坐到你旁邊一起改</h1>
+    <div class="ca">
+      <div>
+        <table>
+          <tr><th></th><th>聊天 AI</th><th class="on">Coding agent</th></tr>
+          <tr><td>在哪裡做事</td><td class="dim">一個對話框</td><td class="on">你電腦裡的資料夾</td></tr>
+          <tr><td>改了什麼</td><td class="dim">重給一整段，自己比對</td><td class="on">紅綠標出改了哪裡<br><small>像 <span class="lgw"><img class="lg" src="../assets/logos/microsoft-word.svg" alt="Word">Word</span> 的追蹤修訂</small></td></tr>
+          <tr><td>改壞了</td><td class="dim">往上捲、複製貼上</td><td class="on">每一版都存著，隨時退回<br><small>像 <span class="lgw"><img class="lg" src="../assets/logos/google-docs.svg" alt="Google 文件">Google 文件</span>的版本記錄</small></td></tr>
+          <tr><td>下次再做</td><td class="dim">重新解釋一次</td><td class="on">做法寫成一份說明書，下次照著做</td></tr>
+        </table>
+        <p class="ca-end">它改的不只是程式。<small>網頁、筆記、字幕、表格，都可以。</small></p>
+      </div>
+      <figure>
+        <img src="../assets/vscode-source-control-overview.png" alt="VS Code 原始檔控制畫面：左側列出改過的檔案，右側以紅綠色標出刪除與新增的程式行">
+        <figcaption>實際畫面：紅色是刪掉的，綠色是新增的。<br>圖：Microsoft, Visual Studio Code Docs（CC BY 3.0 US）</figcaption>
+      </figure>
+    </div>
+  </main>
+  <p class="src-foot">商標屬各公司所有，僅供識別｜來源：Anthropic〈Claude Code Docs: Quickstart、Checkpointing〉，2026｜Microsoft〈Source Control in VS Code〉</p>
+</body>
+</html>

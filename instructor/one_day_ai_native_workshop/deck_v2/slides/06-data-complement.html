@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<html lang="zh-Hant">
+<head>
+<meta charset="UTF-8">
+<title>P06｜但 AI 用來當幫手的工作，人沒有變少</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Noto+Sans+TC:wght@400;500;700;900&family=Noto+Serif+TC:wght@700;900&family=JetBrains+Mono:wght@400;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="../shared/tokens.css">
+<style>
+.fx { display:grid; grid-template-columns: 1100px 1fr; column-gap:60px; margin-top:28px; align-items:start; }
+.fx figure { margin:0; }
+.fx .lbl { display:grid; grid-template-columns: 1fr 1fr; column-gap:32px; margin-bottom:8px; }
+.fx .lbl div { font-size:26px; font-weight:900; }
+.fx .lbl .dn { color:var(--ink-2); }
+.fx .lbl .up { color:var(--signal); }
+.fx .imgbox { position:relative; }
+.fx figure img { width:100%; display:block; border-radius:12px; }
+.fx .hl { position:absolute; border:5px solid var(--signal); border-radius:10px; }
+.fx .hl.dim { border:4px dashed var(--ink-2); }
+.fx figcaption { font-size:20px; color:var(--ink-2); margin-top:10px; }
+.fx .k { display:grid; grid-template-columns: 150px 1fr; align-items:baseline; padding:10px 0; border-bottom:1px solid var(--rule); }
+.fx .k b { font-size:46px; font-weight:900; line-height:1; }
+.fx .k span { font-size:24px; font-weight:700; line-height:1.3; }
+.fx .k.on b { color:var(--signal); }
+.fx .cite { margin-top:18px; padding-left:22px; }
+.fx .cite .en { font-size:24px; }
+.fx .cite .zh { font-size:28px; margin-top:8px; }
+.fx .end { margin-top:24px; font-size:36px; font-weight:900; line-height:1.3; }
+</style>
+</head>
+<!-- notes: 這頁是翻轉。左邊是同一份 Stanford 論文的原圖，一樣只看 22–25 歲，但這次把職業依「大家拿 AI 做什麼」分組，資料是 Anthropic 經濟指數裡 Claude 對話的分類。左圖是 AI 多半拿來「代替人做完」的職業：顏色越深、代做越多，虛線框裡這幾條深色線一起往下掉到 0.9 出頭。右圖是 AI 多半拿來「幫人做得更好」的職業：橘框裡最深那條，也就是互補程度最高的一組，反而是成長最快的之一，到 2026 年中仍在 1.0 以上。我老實講：右圖不是整齊排好的，原文自己也說互補這一邊「好壞參半」，只是沒有出現左圖那種一路下滑；互補帶來的成長，在資深勞工身上最明顯。右邊的數字是國際貨幣基金（IMF）：先進經濟體約 60% 的工作受 AI 影響，其中約一半可能因 AI 提高生產力。我會講清楚，「受影響」同時包含被增強和被取代，不等於失業；全球平均約 40%。IMF 原文是 "Roughly half the exposed jobs may benefit from AI integration, enhancing productivity."。我補一句：「企業不需要的，是只會做 AI 也會做的事的新鮮人。」然後請大家舉手：你想做的工作，比較像左圖，還是右圖？兩邊各舉一次，我不評論。接著我說：「我自己，就是一個例子。」（Brynjolfsson, Chandar & Chen〈Canaries in the Coal Mine?〉，2026-08-12 修訂版，Figure 5 Panel B、C；IMF Blog，Georgieva，2024-01-14） 畫面上的「當幫手」，論文用語是 complementarity（互補）；「取代」是 automation（自動化）。60% 與約一半出自國際貨幣基金（IMF），原文是「先進經濟體」與「提高生產力」。 -->
+<body data-density="D3" data-layer="道">
+  <header class="band"><div class="seg"><b>A</b>道｜當企業已經不需要新鮮人</div><div class="quest">問題不在有沒有 AI，而在怎麼用</div><div class="layer" data-on="道"><span>道</span><span>術</span><span>法</span><span>器</span></div><div class="map"><span class="on">A</span><span>B</span><span>C</span><span>D</span><span>E</span><span>F</span><span>G</span></div></header>
+  <main class="frame">
+    <h1 class="h small"><span class="lead-src">史丹佛〈Canaries in the Coal Mine?〉與國際貨幣基金全球就業研究</span>但 AI 用來當幫手的工作，人沒有變少</h1>
+    <div class="fx">
+      <figure>
+        <div class="lbl"><div class="dn">▼ AI 用來「取代」人的職業</div><div class="up">▲ AI 用來「當幫手」的職業</div></div>
+        <div class="imgbox"><img src="../assets/canaries-fig5-automation-vs-complement.png" alt="Stanford Canaries 原圖 Figure 5：22–25 歲就業人數，左為依 AI 取代型用法分組、右為依互補型用法分組；取代型最高組下滑到約 0.91，互補型最高組維持在約 1.04">
+        <div class="hl dim" style="left:34.5%;width:12.8%;top:43%;height:17%"></div>
+        <div class="hl" style="left:74%;width:24.6%;top:26%;height:14%"></div></div>
+        <figcaption>原圖：Automation／Complementarity｜美國薪資資料，22–25 歲；線越深，該類用法越多</figcaption>
+      </figure>
+      <div>
+        <div class="k"><b>60%</b><span>已開發國家的工作受 AI 影響</span></div>
+        <div class="k on"><b>約一半</b><span>其中可能因 AI 做得更多更好</span></div>
+        <blockquote class="cite"><p class="en">"where usage primarily complements workers, employment is flat or rising"</p><p class="zh">「AI 主要用來幫人一把的職業，<br>工作機會持平或變多。」</p></blockquote>
+        <p class="end">同樣有 AI，用法決定去留。</p>
+      </div>
+    </div>
+  </main>
+  <aside class="turn"><div class="say">換你了</div><div class="what"><div class="kind">舉手</div><div class="ask">你想做的工作，比較像左圖，還是右圖？</div></div><div class="time"><span class="n">30</span><span class="u">秒</span></div></aside>
+  <p class="src-foot">來源：Brynjolfsson, Chandar &amp; Chen〈Canaries in the Coal Mine?〉，2026（圖為原文 Figure 5）｜IMF Blog〈AI Will Transform the Global Economy〉，2024</p>
+</body>
+</html>

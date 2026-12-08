@@ -1,0 +1,29 @@
+<!DOCTYPE html>
+<html lang="zh-Hant">
+<head>
+<meta charset="UTF-8">
+<title>範例｜數據圖表頁＝圖表＋原文引述（P17 同一個 AI 兩種結果）</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Noto+Sans+TC:wght@400;500;700;900&family=Noto+Serif+TC:wght@700;900&family=JetBrains+Mono:wght@400;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="../../shared/tokens.css">
+</head>
+<!-- notes: 版型依據：雙圖數據頁（版型 B）。講者規定：每個數據頁都是「圖表＋原文引述」，不做單一大數字頁；英文原文＋繁中翻譯，標作者／機構／年份。一張圖一個軸；焦點墨色、對照暖灰、負向紅色並帶「−」號；每根長條直接標數字，不放圖例。左圖：Bastani PNAS 2025（約 1,000 名高中生），數字都是和沒用 AI 的對照組相比。右圖：Anthropic 2026-01 RCT（n=52），高分者是「先生成、再追問理解」。講完接桑妮故事四（P18）。資料 id：L1、L2（03_data 已核實）。 -->
+<body data-density="D3" data-layer="術">
+  <header class="band"><div class="seg"><b>C</b>術｜放大倍率從哪來</div><div class="quest">Q1　天天用 AI，為什麼業界說你不會用？</div><div class="layer" data-on="術"><span>道</span><span>術</span><span>法</span><span>器</span></div><div class="map"><span>A</span><span>B</span><span class="on">C</span><span>D</span><span>E</span><span>F</span><span>G</span></div></header>
+  <main class="frame">
+    <h1 class="h small">同一個 AI，用法不同，結果相反</h1>
+    <div class="charts2" style="margin-top:32px">
+      <figure><div class="chart-title">高中生數學：用一般版 vs 家教版</div><div class="chart-sub">與沒用 AI 的對照組相比</div>
+        <svg class="chart" viewBox="0 0 820 280" role="img" aria-label="Bastani 2025：一般版練習 +48%、考試 −17%；家教版練習 +127%、考試沒變差"><line class="c-axis" x1="360" y1="0" x2="360" y2="256"/><text class="c-lab" x="0" y="32" dominant-baseline="middle">一般版 GPT-4｜練習</text><path class="c-bar" d="M360 20H471.2Q475.2 20 475.2 24V40Q475.2 44 471.2 44H360Z"/><text class="c-val" x="491.2" y="32" dominant-baseline="middle">+48%</text><text class="c-lab" x="0" y="92" dominant-baseline="middle">一般版｜拿掉 AI 考試</text><path class="c-bar neg" d="M360 80H323.2Q319.2 80 319.2 84V100Q319.2 104 323.2 104H360Z"/><text class="c-val neg" x="376" y="92" dominant-baseline="middle">−17%</text><text class="c-lab" x="0" y="182" dominant-baseline="middle">家教版｜練習</text><path class="c-bar" d="M360 170H660.8Q664.8 170 664.8 174V190Q664.8 194 660.8 194H360Z"/><text class="c-val" x="680.8" y="182" dominant-baseline="middle">+127%</text><text class="c-lab" x="0" y="242" dominant-baseline="middle">家教版｜拿掉 AI 考試</text><circle class="c-dot" cx="360" cy="242" r="8"/><text class="c-val dim" x="384" y="242" dominant-baseline="middle" style="font-size:32px">沒有變差</text><text class="c-tick" x="360" y="284" text-anchor="middle">0（對照組）</text></svg>
+        <figcaption class="take small">直接給答案：練習變好，拿掉 AI 就退步。</figcaption>
+        <blockquote class="cite sm"><p class="en">"… 17% lower than the control group on the exam."</p><p class="zh">「用一般版 GPT-4 的學生，考試比對照組低 17%。」</p><footer>Bastani et al., <i>PNAS</i> 2025；Wharton 摘要 <span class="q-tag">原文・節錄</span></footer></blockquote></figure>
+      <figure><div class="chart-title">資淺工程師學新工具：事後測驗分數</div><div class="chart-sub">測驗平均分數</div>
+        <svg class="chart" viewBox="0 0 820 280" role="img" aria-label="Anthropic 2026 RCT：手寫組測驗 67%，AI 組 50%"><line class="c-axis" x1="200" y1="20" x2="200" y2="230"/><text class="c-lab" x="0" y="72" dominant-baseline="middle">手寫組</text><path class="c-bar" d="M200 60H531Q535 60 535 64V80Q535 84 531 84H200Z"/><text class="c-val" x="551" y="72" dominant-baseline="middle">67%</text><text class="c-lab" x="0" y="162" dominant-baseline="middle">AI 組</text><path class="c-bar base" d="M200 150H446Q450 150 450 154V170Q450 174 446 174H200Z"/><text class="c-val dim" x="466" y="162" dominant-baseline="middle">50%</text><text class="c-tick" x="200" y="262" text-anchor="middle">0</text><text class="c-tick" x="700" y="262" text-anchor="middle">100%</text><line class="c-grid" x1="700" y1="20" x2="700" y2="230"/></svg>
+        <figcaption class="take small">全交給 AI 的人學得最少；會追問「為什麼」的人分數高。</figcaption>
+        <blockquote class="cite sm"><p class="en">"the AI group averaged 50% on the quiz, compared to 67% in the hand-coding group."</p><p class="zh">「AI 組測驗平均 50%，手寫組 67%。」</p><footer>Anthropic, 2026-01, n=52 <span class="q-tag">原文</span></footer></blockquote></figure>
+    </div>
+  </main>
+  <p class="src-foot">來源：<b>L1</b> Bastani et al., <i>PNAS</i> 2025（Wharton 摘要）｜<b>L2</b> Anthropic, “How AI assistance impacts the formation of coding skills”, 2026-01, n=52</p>
+</body>
+</html>

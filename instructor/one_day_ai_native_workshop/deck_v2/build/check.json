@@ -1,0 +1,830 @@
+{
+ "01-cover": {
+  "overflow": [],
+  "clipped": [],
+  "fonts": {
+   "Noto Sans TC": true,
+   "Noto Serif TC": false,
+   "JetBrains Mono": true
+  },
+  "svg": [],
+  "imgs": [],
+  "overlap": []
+ },
+ "02-big-question": {
+  "overflow": [],
+  "clipped": [],
+  "fonts": {
+   "Noto Sans TC": true,
+   "Noto Serif TC": false,
+   "JetBrains Mono": true
+  },
+  "svg": [],
+  "imgs": [],
+  "overlap": []
+ },
+ "03-data-anthropic-junior": {
+  "overflow": [],
+  "clipped": [],
+  "fonts": {
+   "Noto Sans TC": true,
+   "Noto Serif TC": false,
+   "JetBrains Mono": true
+  },
+  "svg": [],
+  "imgs": [],
+  "overlap": []
+ },
+ "04-data-canaries": {
+  "overflow": [],
+  "clipped": [],
+  "fonts": {
+   "Noto Sans TC": true,
+   "Noto Serif TC": false,
+   "JetBrains Mono": true
+  },
+  "svg": [],
+  "imgs": [],
+  "overlap": []
+ },
+ "05-two-voices": {
+  "overflow": [],
+  "clipped": [],
+  "fonts": {
+   "Noto Sans TC": true,
+   "Noto Serif TC": false,
+   "JetBrains Mono": true
+  },
+  "svg": [],
+  "imgs": [],
+  "overlap": []
+ },
+ "06-data-complement": {
+  "overflow": [],
+  "clipped": [],
+  "fonts": {
+   "Noto Sans TC": true,
+   "Noto Serif TC": false,
+   "JetBrains Mono": true
+  },
+  "svg": [],
+  "imgs": [],
+  "overlap": []
+ },
+ "06b-data-occupations": {
+  "overflow": [],
+  "clipped": [],
+  "fonts": {
+   "Noto Sans TC": true,
+   "Noto Serif TC": false,
+   "JetBrains Mono": true
+  },
+  "svg": [],
+  "imgs": [],
+  "overlap": []
+ },
+ "06c-industry-demands": {
+  "overflow": [],
+  "clipped": [],
+  "fonts": {
+   "Noto Sans TC": true,
+   "Noto Serif TC": false,
+   "JetBrains Mono": true
+  },
+  "svg": [],
+  "imgs": [],
+  "overlap": []
+ },
+ "07-story-ee": {
+  "overflow": [],
+  "clipped": [],
+  "fonts": {
+   "Noto Sans TC": true,
+   "Noto Serif TC": false,
+   "JetBrains Mono": true
+  },
+  "svg": [],
+  "imgs": [],
+  "overlap": []
+ },
+ "08-quote-one-percent": {
+  "overflow": [],
+  "clipped": [],
+  "fonts": {
+   "Noto Sans TC": true,
+   "Noto Serif TC": false,
+   "JetBrains Mono": true
+  },
+  "svg": [],
+  "imgs": [],
+  "overlap": []
+ },
+ "09-data-top-and-leveling": {
+  "overflow": [],
+  "clipped": [],
+  "fonts": {
+   "Noto Sans TC": true,
+   "Noto Serif TC": false,
+   "JetBrains Mono": true
+  },
+  "svg": [],
+  "imgs": [],
+  "overlap": []
+ },
+ "10-core-idea": {
+  "overflow": [],
+  "clipped": [],
+  "fonts": {
+   "Noto Sans TC": true,
+   "Noto Serif TC": false,
+   "JetBrains Mono": true
+  },
+  "svg": [],
+  "imgs": [],
+  "overlap": []
+ },
+ "11-map-four-layers": {
+  "overflow": [],
+  "clipped": [],
+  "fonts": {
+   "Noto Sans TC": true,
+   "Noto Serif TC": false,
+   "JetBrains Mono": true
+  },
+  "svg": [],
+  "imgs": [],
+  "overlap": []
+ },
+ "12-question-major": {
+  "overflow": [],
+  "clipped": [],
+  "fonts": {
+   "Noto Sans TC": true,
+   "Noto Serif TC": false,
+   "JetBrains Mono": true
+  },
+  "svg": [],
+  "imgs": [],
+  "overlap": []
+ },
+ "13-data-taiwan-major": {
+  "overflow": [],
+  "clipped": [],
+  "fonts": {
+   "Noto Sans TC": true,
+   "Noto Serif TC": false,
+   "JetBrains Mono": true
+  },
+  "svg": [],
+  "imgs": [],
+  "overlap": []
+ },
+ "14-major-depth": {
+  "overflow": [],
+  "clipped": [],
+  "fonts": {
+   "Noto Sans TC": true,
+   "Noto Serif TC": false,
+   "JetBrains Mono": true
+  },
+  "svg": [],
+  "imgs": [],
+  "overlap": []
+ },
+ "15-eight-fields": {
+  "overflow": [],
+  "clipped": [],
+  "fonts": {
+   "Noto Sans TC": true,
+   "Noto Serif TC": false,
+   "JetBrains Mono": true
+  },
+  "svg": [],
+  "imgs": [],
+  "overlap": []
+ },
+ "16-question-q1": {
+  "overflow": [],
+  "clipped": [],
+  "fonts": {
+   "Noto Sans TC": true,
+   "Noto Serif TC": false,
+   "JetBrains Mono": true
+  },
+  "svg": [],
+  "imgs": [],
+  "overlap": []
+ },
+ "16b-brain-in-vat": {
+  "overflow": [],
+  "clipped": [],
+  "fonts": {
+   "Noto Sans TC": true,
+   "Noto Serif TC": false,
+   "JetBrains Mono": true
+  },
+  "svg": [],
+  "imgs": [],
+  "overlap": []
+ },
+ "16c-five-years": {
+  "overflow": [],
+  "clipped": [],
+  "fonts": {
+   "Noto Sans TC": true,
+   "Noto Serif TC": false,
+   "JetBrains Mono": true
+  },
+  "svg": [],
+  "imgs": [],
+  "overlap": []
+ },
+ "17-data-same-ai": {
+  "overflow": [],
+  "clipped": [],
+  "fonts": {
+   "Noto Sans TC": true,
+   "Noto Serif TC": false,
+   "JetBrains Mono": true
+  },
+  "svg": [],
+  "imgs": [],
+  "overlap": []
+ },
+ "17b-how-to-use-well": {
+  "overflow": [],
+  "clipped": [],
+  "fonts": {
+   "Noto Sans TC": true,
+   "Noto Serif TC": false,
+   "JetBrains Mono": true
+  },
+  "svg": [],
+  "imgs": [],
+  "overlap": []
+ },
+ "18-story-outsource": {
+  "overflow": [],
+  "clipped": [],
+  "fonts": {
+   "Noto Sans TC": true,
+   "Noto Serif TC": false,
+   "JetBrains Mono": true
+  },
+  "svg": [],
+  "imgs": [],
+  "overlap": []
+ },
+ "19-data-jagged-frontier": {
+  "overflow": [],
+  "clipped": [],
+  "fonts": {
+   "Noto Sans TC": true,
+   "Noto Serif TC": false,
+   "JetBrains Mono": true
+  },
+  "svg": [],
+  "imgs": [],
+  "overlap": []
+ },
+ "20-data-feel-vs-real": {
+  "overflow": [],
+  "clipped": [],
+  "fonts": {
+   "Noto Sans TC": true,
+   "Noto Serif TC": false,
+   "JetBrains Mono": true
+  },
+  "svg": [],
+  "imgs": [],
+  "overlap": []
+ },
+ "21-quote-multiplier": {
+  "overflow": [],
+  "clipped": [],
+  "fonts": {
+   "Noto Sans TC": true,
+   "Noto Serif TC": false,
+   "JetBrains Mono": true
+  },
+  "svg": [],
+  "imgs": [],
+  "overlap": []
+ },
+ "22-literacy-nine": {
+  "overflow": [],
+  "clipped": [],
+  "fonts": {
+   "Noto Sans TC": true,
+   "Noto Serif TC": false,
+   "JetBrains Mono": true
+  },
+  "svg": [],
+  "imgs": [],
+  "overlap": []
+ },
+ "23-data-think-first": {
+  "overflow": [],
+  "clipped": [],
+  "fonts": {
+   "Noto Sans TC": true,
+   "Noto Serif TC": false,
+   "JetBrains Mono": true
+  },
+  "svg": [],
+  "imgs": [],
+  "overlap": []
+ },
+ "24-never-delegate": {
+  "overflow": [],
+  "clipped": [],
+  "fonts": {
+   "Noto Sans TC": true,
+   "Noto Serif TC": false,
+   "JetBrains Mono": true
+  },
+  "svg": [],
+  "imgs": [],
+  "overlap": []
+ },
+ "25-craftsman": {
+  "overflow": [],
+  "clipped": [],
+  "fonts": {
+   "Noto Sans TC": true,
+   "Noto Serif TC": false,
+   "JetBrains Mono": true
+  },
+  "svg": [],
+  "imgs": [],
+  "overlap": []
+ },
+ "26-one-plus-ai": {
+  "overflow": [],
+  "clipped": [],
+  "fonts": {
+   "Noto Sans TC": true,
+   "Noto Serif TC": false,
+   "JetBrains Mono": true
+  },
+  "svg": [],
+  "imgs": [],
+  "overlap": []
+ },
+ "27-task-website": {
+  "overflow": [],
+  "clipped": [],
+  "fonts": {
+   "Noto Sans TC": true,
+   "Noto Serif TC": false,
+   "JetBrains Mono": true
+  },
+  "svg": [],
+  "imgs": [],
+  "overlap": []
+ },
+ "28-think-first": {
+  "overflow": [],
+  "clipped": [],
+  "fonts": {
+   "Noto Sans TC": true,
+   "Noto Serif TC": false,
+   "JetBrains Mono": true
+  },
+  "svg": [],
+  "imgs": [],
+  "overlap": []
+ },
+ "28b-why-coding-agent": {
+  "overflow": [],
+  "clipped": [],
+  "fonts": {
+   "Noto Sans TC": true,
+   "Noto Serif TC": false,
+   "JetBrains Mono": true
+  },
+  "svg": [],
+  "imgs": [],
+  "overlap": []
+ },
+ "28c-tools-converge": {
+  "overflow": [],
+  "clipped": [],
+  "fonts": {
+   "Noto Sans TC": true,
+   "Noto Serif TC": false,
+   "JetBrains Mono": true
+  },
+  "svg": [],
+  "imgs": [],
+  "overlap": []
+ },
+ "29-round-1": {
+  "overflow": [],
+  "clipped": [],
+  "fonts": {
+   "Noto Sans TC": true,
+   "Noto Serif TC": false,
+   "JetBrains Mono": true
+  },
+  "svg": [],
+  "imgs": [],
+  "overlap": []
+ },
+ "30-round-2": {
+  "overflow": [],
+  "clipped": [],
+  "fonts": {
+   "Noto Sans TC": true,
+   "Noto Serif TC": false,
+   "JetBrains Mono": true
+  },
+  "svg": [],
+  "imgs": [],
+  "overlap": []
+ },
+ "31-borrow-taste": {
+  "overflow": [],
+  "clipped": [],
+  "fonts": {
+   "Noto Sans TC": true,
+   "Noto Serif TC": false,
+   "JetBrains Mono": true
+  },
+  "svg": [],
+  "imgs": [],
+  "overlap": []
+ },
+ "32-round-3": {
+  "overflow": [],
+  "clipped": [],
+  "fonts": {
+   "Noto Sans TC": true,
+   "Noto Serif TC": false,
+   "JetBrains Mono": true
+  },
+  "svg": [],
+  "imgs": [],
+  "overlap": []
+ },
+ "33-reveal-q1": {
+  "overflow": [],
+  "clipped": [],
+  "fonts": {
+   "Noto Sans TC": true,
+   "Noto Serif TC": false,
+   "JetBrains Mono": true
+  },
+  "svg": [],
+  "imgs": [],
+  "overlap": []
+ },
+ "34-stop-checking": {
+  "overflow": [],
+  "clipped": [],
+  "fonts": {
+   "Noto Sans TC": true,
+   "Noto Serif TC": false,
+   "JetBrains Mono": true
+  },
+  "svg": [],
+  "imgs": [],
+  "overlap": []
+ },
+ "34b-what-is-skill": {
+  "overflow": [],
+  "clipped": [],
+  "fonts": {
+   "Noto Sans TC": true,
+   "Noto Serif TC": false,
+   "JetBrains Mono": true
+  },
+  "svg": [],
+  "imgs": [],
+  "overlap": []
+ },
+ "35-review": {
+  "overflow": [],
+  "clipped": [],
+  "fonts": {
+   "Noto Sans TC": true,
+   "Noto Serif TC": false,
+   "JetBrains Mono": true
+  },
+  "svg": [],
+  "imgs": [],
+  "overlap": []
+ },
+ "36-three-checks": {
+  "overflow": [],
+  "clipped": [],
+  "fonts": {
+   "Noto Sans TC": true,
+   "Noto Serif TC": false,
+   "JetBrains Mono": true
+  },
+  "svg": [],
+  "imgs": [],
+  "overlap": []
+ },
+ "37-deploy": {
+  "overflow": [],
+  "clipped": [],
+  "fonts": {
+   "Noto Sans TC": true,
+   "Noto Serif TC": false,
+   "JetBrains Mono": true
+  },
+  "svg": [],
+  "imgs": [],
+  "overlap": []
+ },
+ "38-save-lesson": {
+  "overflow": [],
+  "clipped": [],
+  "fonts": {
+   "Noto Sans TC": true,
+   "Noto Serif TC": false,
+   "JetBrains Mono": true
+  },
+  "svg": [],
+  "imgs": [],
+  "overlap": []
+ },
+ "39-lunch": {
+  "overflow": [],
+  "clipped": [],
+  "fonts": {
+   "Noto Sans TC": true,
+   "Noto Serif TC": false,
+   "JetBrains Mono": true
+  },
+  "svg": [],
+  "imgs": [],
+  "overlap": []
+ },
+ "40-q2": {
+  "overflow": [],
+  "clipped": [],
+  "fonts": {
+   "Noto Sans TC": true,
+   "Noto Serif TC": false,
+   "JetBrains Mono": true
+  },
+  "svg": [],
+  "imgs": [],
+  "overlap": []
+ },
+ "41-license": {
+  "overflow": [],
+  "clipped": [],
+  "fonts": {
+   "Noto Sans TC": true,
+   "Noto Serif TC": false,
+   "JetBrains Mono": true
+  },
+  "svg": [],
+  "imgs": [],
+  "overlap": []
+ },
+ "42-task-video": {
+  "overflow": [],
+  "clipped": [],
+  "fonts": {
+   "Noto Sans TC": true,
+   "Noto Serif TC": false,
+   "JetBrains Mono": true
+  },
+  "svg": [],
+  "imgs": [],
+  "overlap": []
+ },
+ "43-choose-80": {
+  "overflow": [],
+  "clipped": [],
+  "fonts": {
+   "Noto Sans TC": true,
+   "Noto Serif TC": false,
+   "JetBrains Mono": true
+  },
+  "svg": [],
+  "imgs": [],
+  "overlap": []
+ },
+ "44-read-video": {
+  "overflow": [],
+  "clipped": [],
+  "fonts": {
+   "Noto Sans TC": true,
+   "Noto Serif TC": false,
+   "JetBrains Mono": true
+  },
+  "svg": [],
+  "imgs": [],
+  "overlap": []
+ },
+ "45-choose": {
+  "overflow": [],
+  "clipped": [],
+  "fonts": {
+   "Noto Sans TC": true,
+   "Noto Serif TC": false,
+   "JetBrains Mono": true
+  },
+  "svg": [],
+  "imgs": [],
+  "overlap": []
+ },
+ "46-break": {
+  "overflow": [],
+  "clipped": [],
+  "fonts": {
+   "Noto Sans TC": true,
+   "Noto Serif TC": false,
+   "JetBrains Mono": true
+  },
+  "svg": [],
+  "imgs": [],
+  "overlap": []
+ },
+ "47-verify-3": {
+  "overflow": [],
+  "clipped": [],
+  "fonts": {
+   "Noto Sans TC": true,
+   "Noto Serif TC": false,
+   "JetBrains Mono": true
+  },
+  "svg": [],
+  "imgs": [],
+  "overlap": []
+ },
+ "48-cut": {
+  "overflow": [],
+  "clipped": [],
+  "fonts": {
+   "Noto Sans TC": true,
+   "Noto Serif TC": false,
+   "JetBrains Mono": true
+  },
+  "svg": [],
+  "imgs": [],
+  "overlap": []
+ },
+ "49-swap-lesson": {
+  "overflow": [],
+  "clipped": [],
+  "fonts": {
+   "Noto Sans TC": true,
+   "Noto Serif TC": false,
+   "JetBrains Mono": true
+  },
+  "svg": [],
+  "imgs": [],
+  "overlap": []
+ },
+ "50-reveal-q2": {
+  "overflow": [],
+  "clipped": [],
+  "fonts": {
+   "Noto Sans TC": true,
+   "Noto Serif TC": false,
+   "JetBrains Mono": true
+  },
+  "svg": [],
+  "imgs": [],
+  "overlap": []
+ },
+ "51-q3": {
+  "overflow": [],
+  "clipped": [],
+  "fonts": {
+   "Noto Sans TC": true,
+   "Noto Serif TC": false,
+   "JetBrains Mono": true
+  },
+  "svg": [],
+  "imgs": [],
+  "overlap": []
+ },
+ "52-lesson": {
+  "overflow": [],
+  "clipped": [],
+  "fonts": {
+   "Noto Sans TC": true,
+   "Noto Serif TC": false,
+   "JetBrains Mono": true
+  },
+  "svg": [],
+  "imgs": [],
+  "overlap": []
+ },
+ "53-skill-trust": {
+  "overflow": [],
+  "clipped": [],
+  "fonts": {
+   "Noto Sans TC": true,
+   "Noto Serif TC": false,
+   "JetBrains Mono": true
+  },
+  "svg": [],
+  "imgs": [],
+  "overlap": []
+ },
+ "54-reveal-q3": {
+  "overflow": [],
+  "clipped": [],
+  "fonts": {
+   "Noto Sans TC": true,
+   "Noto Serif TC": false,
+   "JetBrains Mono": true
+  },
+  "svg": [],
+  "imgs": [],
+  "overlap": []
+ },
+ "55-easiest": {
+  "overflow": [],
+  "clipped": [],
+  "fonts": {
+   "Noto Sans TC": true,
+   "Noto Serif TC": false,
+   "JetBrains Mono": true
+  },
+  "svg": [],
+  "imgs": [],
+  "overlap": []
+ },
+ "56-same-answer": {
+  "overflow": [],
+  "clipped": [],
+  "fonts": {
+   "Noto Sans TC": true,
+   "Noto Serif TC": false,
+   "JetBrains Mono": true
+  },
+  "svg": [],
+  "imgs": [],
+  "overlap": []
+ },
+ "57-sunny-reply": {
+  "overflow": [],
+  "clipped": [],
+  "fonts": {
+   "Noto Sans TC": true,
+   "Noto Serif TC": false,
+   "JetBrains Mono": true
+  },
+  "svg": [],
+  "imgs": [],
+  "overlap": []
+ },
+ "58-showcase": {
+  "overflow": [],
+  "clipped": [],
+  "fonts": {
+   "Noto Sans TC": true,
+   "Noto Serif TC": false,
+   "JetBrains Mono": true
+  },
+  "svg": [],
+  "imgs": [],
+  "overlap": []
+ },
+ "59-four-answers": {
+  "overflow": [],
+  "clipped": [],
+  "fonts": {
+   "Noto Sans TC": true,
+   "Noto Serif TC": false,
+   "JetBrains Mono": true
+  },
+  "svg": [],
+  "imgs": [],
+  "overlap": []
+ },
+ "60-q4": {
+  "overflow": [],
+  "clipped": [],
+  "fonts": {
+   "Noto Sans TC": true,
+   "Noto Serif TC": false,
+   "JetBrains Mono": true
+  },
+  "svg": [],
+  "imgs": [],
+  "overlap": []
+ },
+ "61-next": {
+  "overflow": [],
+  "clipped": [],
+  "fonts": {
+   "Noto Sans TC": true,
+   "Noto Serif TC": false,
+   "JetBrains Mono": true
+  },
+  "svg": [],
+  "imgs": [],
+  "overlap": []
+ }
+}

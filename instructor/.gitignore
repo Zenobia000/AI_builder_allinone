@@ -1,0 +1,8 @@
+# 可重新產生的中間檔（python3 deck_v2/build/render.py 會重建）
+one_day_ai_native_workshop/deck_v2/build/shots/
+one_day_ai_native_workshop/deck_v2/build/tmp/
+one_day_ai_native_workshop/deck_v2/build/pdf/
+one_day_ai_native_workshop/deck/build/shots/
+
+# 第三方演講的完整逐字稿：著作權屬原講者，不公開散布
+one_day_ai_native_workshop/research/transcripts/
