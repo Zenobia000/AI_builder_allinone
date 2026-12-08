@@ -13,6 +13,7 @@
 3. 業界對新鮮人的期待，有哪些可以查證的數字。
 4. 今天的三個疑問（Q1–Q3），以及它們在一天結束時的答案。
 5. 貫穿全天的四個動作：**拆解流程 → 跟 AI 對話 → 迭代修正 → 沉澱成 Skill**（細節在 [four-moves.md](./four-moves.md)）。
+6. 為什麼要用 Claude Code 這種「會動手的 AI」，而不只是聊天？見 [why-coding-agent.md](./why-coding-agent.md)。
 
 ## 開始前要有
 
