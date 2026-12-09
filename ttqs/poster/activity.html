@@ -1,0 +1,154 @@
+<!DOCTYPE html>
+<html lang="zh-Hant">
+<head>
+<meta charset="utf-8">
+<title>AI Builder 一日工作坊｜活動說明</title>
+<style>
+  @page { size: A4; margin: 13mm 16mm 13mm; }
+  :root { --navy: #1147B8; --navy-d: #0B2F80; --ink: #1B2440; --muted: #5A6480; --orange: #F59A23; --line: #DCE6F4; }
+  * { box-sizing: border-box; margin: 0; padding: 0; }
+  html { overflow-x: hidden; }
+  body { font-family: "Noto Sans CJK TC", "Noto Sans TC", sans-serif; color: var(--ink); font-size: 10pt; line-height: 1.65;
+         -webkit-print-color-adjust: exact; print-color-adjust: exact; }
+  .top { display: flex; align-items: center; justify-content: space-between; padding-bottom: 10px; border-bottom: 2px solid var(--line); }
+  .logos { display: flex; align-items: center; gap: 10px; }
+  .logos .tku { height: 28px; } .logos .fdn { height: 42px; }
+  .logos span { font-size: 9.5pt; font-weight: 700; line-height: 1.3; }
+  .badge { background: var(--orange); color: #fff; font-weight: 800; font-size: 10pt; padding: 5px 13px; border-radius: 999px; }
+
+  .hero { margin-top: 14px; padding: 14px 20px; border-radius: 12px; background: linear-gradient(135deg, #EAF2FD, #F6FAFF); }
+  .series { font-size: 13pt; font-weight: 900; color: var(--navy); }
+  h1 { font-size: 24pt; line-height: 1.3; font-weight: 900; color: var(--navy-d); margin-top: 2px; }
+  .subt { font-size: 15pt; font-weight: 900; margin-top: 4px; }
+  .subt em { font-style: normal; color: var(--orange); }
+  .outcome { margin-top: 12px; display: grid; gap: 6px; }
+  .outcome p { background: #fff; border-radius: 8px; padding: 7px 12px; border-left: 4px solid var(--orange); }
+  .outcome b { color: var(--navy); }
+
+  h2 { margin-top: 16px; font-size: 13.5pt; font-weight: 900; color: var(--navy-d); display: flex; align-items: center; gap: 8px; break-after: avoid; }
+  h2::before { content: ""; width: 5px; height: 17px; background: var(--orange); border-radius: 3px; }
+  p.body { margin-top: 8px; text-align: justify; }
+  .lead { font-weight: 800; color: var(--navy); }
+
+  ol.goals { margin: 8px 0 0 1.4em; } ol.goals li { margin-top: 3px; }
+  .outline { margin-top: 8px; display: grid; gap: 7px; }
+  .outline div { display: grid; grid-template-columns: 30px 1fr; gap: 8px; break-inside: avoid; }
+  .outline .n { width: 26px; height: 26px; border-radius: 50%; background: var(--navy); color: #fff; font-weight: 800; font-size: 10pt;
+                display: grid; place-items: center; margin-top: 2px; }
+  .outline b { color: var(--navy-d); }
+
+  table.info { margin-top: 8px; width: 100%; border-collapse: collapse; }
+  table.info th, table.info td { border-bottom: 1px solid var(--line); padding: 6px 8px; vertical-align: top; text-align: left; }
+  table.info th { width: 88px; color: var(--navy); font-weight: 800; white-space: nowrap; }
+  table.info tr { break-inside: avoid; }
+
+  .teacher { margin-top: 8px; display: grid; grid-template-columns: 96px 1fr; gap: 16px; break-inside: avoid; }
+  .teacher img { width: 96px; height: 96px; border-radius: 50%; object-fit: cover; object-position: center 20%; border: 3px solid #E3EDFC; }
+  .teacher .name { font-size: 13pt; font-weight: 900; color: var(--navy-d); }
+  .teacher .name small { font-size: 10pt; color: var(--navy); margin-left: 4px; }
+  .teacher ul { margin: 4px 0 0 1.2em; }
+  .teacher .quote { margin-top: 8px; padding: 8px 12px; background: #FFF4E3; border-radius: 8px; font-weight: 700; }
+
+  .contact { margin-top: 8px; display: grid; grid-template-columns: 88px 1fr; row-gap: 3px; }
+  .contact dt { color: var(--navy); font-weight: 800; }
+  .slogan { margin-top: 14px; text-align: center; font-size: 15pt; font-weight: 900; color: var(--navy-d);
+            background: #FFF1DE; border-radius: 10px; padding: 8px 0; }
+  .slogan span { color: #E07E00; }
+  .keep { break-inside: avoid; }
+  .two { display: grid; grid-template-columns: 1fr 1.4fr; gap: 24px; }
+</style>
+</head>
+<body>
+  <div class="top">
+    <div class="logos">
+      <img class="tku" src="assets/logo_tku_econ.png" alt="淡江經濟">
+      <img class="fdn" src="assets/logo_foundation.png" alt="教育興革文教基金會">
+      <span>財團法人<br>教育興革文教基金會</span>
+    </div>
+    <div class="badge">免費報名・限額 30 名</div>
+  </div>
+
+  <div class="hero">
+    <div class="series">AI Builder 一日工作坊</div>
+    <h1>不會寫程式也能帶 AI 做事</h1>
+    <div class="subt">成為 <em>1%</em> 的超級強者</div>
+    <div class="outcome">
+      <p><b>上完可以做出：</b>一個能傳給朋友的網站網址、一支 60 秒中文字幕短影片，以及 2 份換了工具也能用的做法筆記。</p>
+      <p><b>上完可以接著學：</b>用自己的做法筆記，做一份求職作品集網站（課後寶典附步驟）。</p>
+    </div>
+  </div>
+
+  <h2>活動內容</h2>
+  <p class="body"><span class="lead">別再只會問 ChatGPT！</span>同一個 AI，有人交出一份作業，有人做出一件作品。差別不在誰的工具比較新，而在誰先想清楚自己要什麼。</p>
+  <p class="body">荀子說：「君子生非異也，善假於物也。」厲害的人天生沒什麼不同，只是更懂得借力。AI 是這個時代最大的一股力：動手可以交給 AI，判斷只能留給自己。</p>
+  <p class="body">這是一堂 6 小時的 AI 導論課，不追最新工具，也不背提示詞口訣。課堂上有兩次親手練習：替巷口小店做一頁網站，把 20 分鐘的國外 AI 學者訪談剪成 60 秒中文短片。透過這兩次練習，你會走一遍業界帶 AI 做事的 4 個動作：先想清楚、說清楚、自己檢查、把做法存下來。</p>
+  <p class="body">不會寫程式沒關係，念什麼科系也沒關係。商管、人文、語言、傳播或理工，你本科累積的深度，正是指揮 AI 的本錢。工具三個月一換，這 4 個動作，你用得了一輩子。</p>
+
+  <h2>課程目標</h2>
+  <ol class="goals">
+    <li>看清 AI 對第一份工作的真實影響：企業不是不需要新鮮人，而是不需要只會做 AI 也會做的事的人。</li>
+    <li>建立帶 AI 做事的心法：拆解問題、交代清楚、檢查成果、沉澱做法。</li>
+    <li>透過兩次親手練習，體會為什麼「判斷」與「負責」始終是人的工作。</li>
+    <li>把自己的做法寫成筆記，日後換了工具也帶得走。</li>
+  </ol>
+
+  <h2>課程大綱</h2>
+  <div class="outline">
+    <div><span class="n">1</span><p><b>當企業不再搶著要新鮮人</b>：從國內外的調查與研究，看清 AI 對年輕人第一份工作的影響，以及機會還在哪裡。</p></div>
+    <div><span class="n">2</span><p><b>科系不是包袱，是專攻</b>：不同領域的人，在 AI 時代各有自己站得住的位置。</p></div>
+    <div><span class="n">3</span><p><b>同一個 AI，為什麼結果相反</b>：使用 AI 的九項基本素養，包括什麼時候該用、先想再問、怎麼檢查它做得對不對。</p></div>
+    <div><span class="n">4</span><p><b>練習一：替巷口小店做一頁網站</b>：從只說一句話，到先拆解需求、再借專家的方法，親眼看見三種做法的差距，最後拿到一個能傳給朋友的網址。</p></div>
+    <div><span class="n">5</span><p><b>練習二：把國外訪談剪成 60 秒短片</b>：剪接交給 AI，「該剪哪一段、會不會扭曲原意」留給自己判斷。</p></div>
+    <div><span class="n">6</span><p><b>工具會換，你不會過期</b>：把兩次練習的做法整理成自己的筆記，帶到往後任何一個工具。</p></div>
+    <div><span class="n">7</span><p><b>收尾：你要讓 AI 放大什麼？</b></p></div>
+  </div>
+
+  <div class="keep">
+  <h2>工作坊資訊</h2>
+  <table class="info">
+    <tr><th>上課時間</th><td>115 年 12 月 19 日（六）9:00–16:00（12:00–13:00 午餐休息）</td></tr>
+    <tr><th>上課地點</th><td>淡江大學商管大樓 B1012 電腦教室</td></tr>
+    <tr><th>課程時數</th><td>6 小時</td></tr>
+    <tr><th>招生名額</th><td>限額 30 名，免費報名，額滿為止</td></tr>
+    <tr><th>報名方式</th><td>請至淡江活動報名系統報名</td></tr>
+    <tr><th>課前準備</th><td>錄取後將以 Email 寄送課前準備信與課前問卷，內含 VS Code 與 Claude Code 的安裝教學（約 30 分鐘，附圖文說明）。</td></tr>
+    <tr><th>自備物品</th><td>筆記型電腦（Windows 或 Mac 皆可）</td></tr>
+    <tr><th>結訓證書</th><td>完成全天課程者，頒發結訓證書。</td></tr>
+    <tr><th>附註</th><td>為因應不可預期之突發狀況，主辦單位保留本工作坊內容調整之權利。</td></tr>
+  </table>
+  </div>
+
+  <h2>講師</h2>
+  <div class="teacher">
+    <img src="assets/headshot.png" alt="翁維揚老師">
+    <div>
+      <div class="name">翁維揚 老師<small>Sunny</small></div>
+      <ul>
+        <li>學歷：台灣大學電子工程研究所畢</li>
+        <li>經歷：台達電子資料科學家／AI 架構師、知名外商半導體 RD、上市企業資料科學家、上市櫃企業內訓講師</li>
+        <li>專業領域：資料分析、資料科學、機器學習、深度學習、自然語言處理、大型語言模型</li>
+      </ul>
+      <p class="body">電機背景出身，經歷橫跨外商半導體研發、上市企業資料科學，到台達電子的 AI 架構。疫情那幾年在家自學資料分析，之後靠著 AI 一次次跨進新的產業。從大學兼家教起，他就沒離開過講台；現在的工作，大半時間是在指揮 AI。</p>
+      <p class="quote">他想送給學生的一句話：「自己領域的知識，才是指揮 AI 的優勢。」</p>
+    </div>
+  </div>
+
+  <div class="keep two">
+    <div>
+      <h2>主辦單位</h2>
+      <p class="body">淡江大學經濟學系<br>財團法人教育興革文教基金會</p>
+    </div>
+    <div>
+      <h2>聯絡資訊</h2>
+      <dl class="contact">
+        <dt>聯絡單位</dt><dd>淡江大學經濟學系</dd>
+        <dt>聯絡人</dt><dd>林朕陞 老師</dd>
+        <dt>聯絡電話</dt><dd>(02) 2621-5656 #3878</dd>
+        <dt>電子信箱</dt><dd>165190@o365.tku.edu.tw</dd>
+        <dt>活動對象</dt><dd>學生</dd>
+      </dl>
+    </div>
+  </div>
+  <div class="slogan">AI 負責動手，<span>你負責判斷！</span></div>
+</body>
+</html>
