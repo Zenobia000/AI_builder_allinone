@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html lang="zh-Hant">
+<head>
+<meta charset="UTF-8">
+<title>P30 第二輪：給說明書</title>
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin><link href="https://fonts.googleapis.com/css2?family=Noto+Sans+TC:wght@400;500;700;900&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="../shared/tokens.css">
+<style>
+  /* D4: working page. Title small, prompt framed by a single hairline */
+  .title {
+    position: absolute; left: var(--margin-x); top: 136px;
+    font-size: 72px; font-weight: 700; letter-spacing: 0.01em; line-height: 1.2;
+  }
+  .prompt-label {
+    position: absolute; left: var(--margin-x); top: 300px;
+    font-size: 22px; color: var(--ink-3); letter-spacing: 0.06em;
+  }
+  .prompt {
+    position: absolute; left: var(--margin-x); top: 344px;
+    border: 1.5px solid var(--hair);
+    padding: 56px 64px;
+    font-family: var(--sans); font-size: 42px; font-weight: 500; line-height: 1.75; white-space: nowrap;
+  }
+  .prompt u { text-decoration: none; border-bottom: 3px solid var(--ink); padding-bottom: 4px; }
+  .prompt code { font-family: var(--mono); font-size: 40px; font-weight: 500; padding: 0 0.15em; }
+  .note {
+    position: absolute; left: var(--margin-x); top: 680px;
+    font-size: 30px; color: var(--ink-2); line-height: 1.6;
+  }
+  .note b { color: var(--ink); font-weight: 700; }
+  .note { font-feature-settings: "palt" 1; }
+</style>
+</head>
+<body>
+  <h1 class="title">第二輪：給它說明書，並要它先提方案</h1>
+
+  <div class="prompt-label">提示詞</div>
+  <div class="prompt">請讀 <code>brief.md</code> 和 <code>assets</code> 資料夾。<br>先提出版面和配色方案，<u>等我確認後再開始寫</u>。</div>
+
+  <p class="note">重點在<b>『等我確認後再寫』</b>：AI 會反問你，你負責回答。</p>
+
+  <div class="section"><b>C</b><span>實作一：做網站</span></div>
+
+  <div class="turn">
+    <div class="turn-text">
+      <div class="turn-call">換你了</div>
+      <div class="turn-what">跟著做</div>
+      <div class="turn-time"><em>15</em>分鐘</div>
+    </div>
+    <div class="seal">跟</div>
+  </div>
+</body>
+</html>

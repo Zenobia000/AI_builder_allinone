@@ -1,0 +1,80 @@
+<!DOCTYPE html>
+<html lang="zh-Hant">
+<head>
+<meta charset="UTF-8">
+<title>P09｜頂尖的少數向來都在；AI 拉平基本功之後，差距落在判斷</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Noto+Sans+TC:wght@400;500;700;900&family=Noto+Serif+TC:wght@700;900&family=JetBrains+Mono:wght@400;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="../shared/tokens.css">
+<style>
+.fx9 { display:grid; grid-template-columns: 1fr 1fr; column-gap:80px; margin-top:28px; align-items:start; }
+.fx9 figure { margin:0; }
+.fx9 .imgbox { position:relative; }
+.fx9 img { width:100%; display:block; border-radius:12px; }
+.fx9 .hl { position:absolute; border:5px solid var(--signal); border-radius:10px; }
+.fx9 figcaption { font-size:20px; color:var(--ink-2); margin-top:10px; }
+.fx9 .top { display:grid; grid-template-columns: 440px 1fr; column-gap:32px; align-items:center; }
+.fx9 .k { display:flex; align-items:baseline; gap:20px; padding:10px 0; border-bottom:1px solid var(--rule); }
+.fx9 .k b { font-size:52px; font-weight:900; line-height:1; }
+.fx9 .k span { font-size:26px; font-weight:700; }
+.fx9 .k.on b { color:var(--signal); }
+.fx9 .k.dim b, .fx9 .k.dim span { color:var(--ink-2); }
+.fx9 .ks { display:grid; grid-template-columns: 1fr 1fr; column-gap:32px; margin-top:8px; }
+.fx9 .cite.sm { margin-top:18px; }
+.fx9 .sub { font-size:26px; font-weight:700; margin:0 0 6px; }
+.fx9 .share { width:100%; display:block; }
+.fx9 .share .rowlab { font-size:28px; font-weight:900; fill:var(--ink); }
+.fx9 .share .s1 { fill:var(--signal); } .fx9 .share .s2 { fill:#FFB48F; } .fx9 .share .s3 { fill:#D9D5CC; }
+.fx9 .share .lab { font-size:24px; font-weight:900; fill:var(--ink); }
+.fx9 .share .s1-t { fill:#fff; font-size:22px; }
+.fx9 .share .lk { stroke:var(--signal); stroke-width:2; stroke-dasharray:6 5; }
+.fx9 .share .ann { font-size:24px; font-weight:700; fill:var(--signal); }
+.fx9 .share .key { font-size:20px; fill:var(--ink-2); }
+.fx9 .share .k1 { fill:var(--signal); } .fx9 .share .k2 { fill:#FFB48F; } .fx9 .share .k3 { fill:#D9D5CC; }
+.fx9 .lbl { display:grid; grid-template-columns: 1fr 1fr; margin-bottom:6px; padding-left:9%; }
+.fx9 .lbl div { font-size:24px; font-weight:900; color:var(--ink-2); }
+.fx9 .lbl .on { color:var(--signal); }
+</style>
+</head>
+<!-- notes: 這頁的數據陪著上一句話，但不是 1% 的出處。兩張都是原文的圖。左邊是 2012 年 O'Boyle 和 Aguinis 論文裡的原圖：49 萬名研究者的期刊發表數，絕大多數人只有 0 到 2 篇，橘框裡那條貼著地面、一路拖到 20 篇以上的長尾，就是頂尖的少數。作者用這個分布算出來：前 1% 的人貢獻 10% 的產出，前 5% 貢獻 26%；如果人人一樣，只會是 1% 和 5%。右邊是哈佛商學院 × BCG 顧問實驗的原圖：橘框是原本表現較弱的一半的人，從 4.05 分到 5.79 分，進步 43%；旁邊前半段的人，從 5.20 到 6.06，進步 17%。AI 把新手往上拉。我不說「AI 造成 1%」。我說：「AI 把新手往上拉，所以決定你在不在 1% 的，是 AI 拉不平的東西：判斷、品味、領域、責任。」接著我說：「那麼今天全場要講的，只有一句話。」我提醒自己：這篇 2012 研究有五個子研究、198 組樣本、63 萬人，但 10%／26% 是用子研究一（學者發表量）推算的示例，不是 63 萬人的總平均；它也不是 AI 研究，Sackett 2013 批評過樣本多是學者、藝人、運動員，所以我只拿它說「頂尖的少數向來都在」。BCG 的 43%／17% 是和自己在基準任務的分數比，樣本是單一顧問公司、2023 年的 GPT-4。（O'Boyle & Aguinis, Personnel Psychology, 2012, Figure 2 Panel a；Dell'Acqua, Mollick et al., HBS Working Paper 24-013, 2023, Figure 5） 波士頓顧問公司就是 BCG。 -->
+<body data-density="D3" data-layer="道">
+  <header class="band"><div class="seg"><b>A</b>道｜當企業已經不需要新鮮人</div><div class="quest">1% 落在哪裡</div><div class="layer" data-on="道"><span>道</span><span>術</span><span>法</span><span>器</span></div><div class="map"><span class="on">A</span><span>B</span><span>C</span><span>D</span><span>E</span><span>F</span><span>G</span></div></header>
+  <main class="frame">
+    <h1 class="h small"><span class="lead-src">63 萬人的績效研究，與哈佛商學院 × 波士頓顧問公司 758 位顧問的實驗</span>頂尖的少數向來都在；AI 拉平基本功之後，差距落在判斷</h1>
+    <div class="fx9">
+      <div>
+        <p class="sub">如果人人一樣，前 1% 只該做出 1%；實際上是 10%。</p>
+        <svg viewBox="0 0 820 330" class="share" role="img" aria-label="人數占比與產出占比：前 1% 的人做出 10% 的產出，前 5% 做出 26%">
+<text x="0" y="74" class="rowlab">人數</text><rect x="150.0" y="36" width="6.7" height="64" class="s1"/><rect x="156.7" y="36" width="26.8" height="64" class="s2"/><rect x="183.5" y="36" width="636.5" height="64" class="s3"/><text x="501.8" y="78" text-anchor="middle" class="lab s3-t">其餘 95% 的人</text>
+<text x="0" y="214" class="rowlab">產出</text><rect x="150.0" y="176" width="67.0" height="64" class="s1"/><text x="183.5" y="218" text-anchor="middle" class="lab s1-t">10%</text><rect x="217.0" y="176" width="107.2" height="64" class="s2"/><text x="270.6" y="218" text-anchor="middle" class="lab s2-t">16%</text><rect x="324.2" y="176" width="495.8" height="64" class="s3"/><text x="572.1" y="218" text-anchor="middle" class="lab s3-t">74%</text>
+<line x1="156.7" y1="100" x2="217.0" y2="176" class="lk"/>
+<line x1="150.0" y1="100" x2="150.0" y2="176" class="lk"/>
+<text x="229.0" y="150" class="ann">前 1% 的人 → 10% 的產出</text>
+<text x="150" y="276" class="key"><tspan class="k1">■</tspan> 前 1%　<tspan class="k2">■</tspan> 第 2–5%　<tspan class="k3">■</tspan> 其餘 95%</text>
+<text x="150" y="312" class="key">前 5% 合計：26% 的產出</text>
+</svg>
+        <div class="ks">
+          <div class="k on"><b>10 倍</b><span>前 1% 的人均產出</span></div>
+          <div class="k on"><b>26%</b><span>產出來自前 5%</span></div>
+        </div>
+        <blockquote class="cite sm"><p class="en">"Ten percent of productivity comes from the top percentile and 26% of output derives from the top 5% of workers."</p><p class="zh">「10% 的產出來自前 1%，26% 來自前 5%。」</p></blockquote>
+      </div>
+      <div>
+        <figure>
+          <div class="lbl"><div class="on">原本表現較弱的一半</div><div>原本表現較強的一半</div></div>
+          <div class="imgbox"><img src="../assets/jagged-frontier-fig5-bottom-top-half.png" alt="原文 Figure 5：原本表現較弱的一半 4.05 → 5.79（+43%），較強的一半 5.20 → 6.06（+17%）">
+          <div class="hl" style="left:9%;width:39%;top:0;height:87%"></div></div>
+          <figcaption>綠：不用 AI 的分數　藍：用 AI 後的分數｜原圖 Figure 5，波士頓顧問公司實驗</figcaption>
+        </figure>
+        <div class="ks">
+          <div class="k on"><b>+43%</b><span>原本較弱的一半</span></div>
+          <div class="k dim"><b>+17%</b><span>原本較強的一半</span></div>
+        </div>
+        <blockquote class="cite sm"><p class="en">"the bottom-half-skill performers exhibited the most substantial surge in performance, 43%, compared to the top-half-skill subjects, 17%"</p><p class="zh">「原本較弱的一半進步 43%，較強的一半進步 17%。」</p></blockquote>
+      </div>
+    </div>
+  </main>
+  <p class="src-foot">來源：O'Boyle &amp; Aguinis〈The Best and the Rest〉，Personnel Psychology，2012（數據取自原文）｜Dell'Acqua, Mollick et al.，哈佛商學院工作論文 24-013，2023（圖為原文 Figure 5）</p>
+</body>
+</html>

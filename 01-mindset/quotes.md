@@ -44,7 +44,7 @@
 | Q7 | "Before asking for more Headcount and resources, teams must demonstrate why they cannot get what they want done using AI." | 要加人之前，先證明為什麼 AI 做不到。 | Tobi Lütke，同上 | 原話（官方全文） | 同上 |
 | Q8 | "Stagnation is almost certain, and stagnation is slow-motion failure." | 停滯幾乎是必然的，而停滯就是慢動作的失敗。 | Tobi Lütke，同上 | 原話（官方全文） | 同上 |
 | Q9 | "In Frontier Firms, even entry-level employees are managers from day one—because they're managing AI." | 在前沿企業裡，新人第一天就是主管，因為他們管的是 AI。 | Microsoft《Work Trend Index 2025》，2025-04-23 | 原話（官方報告） | https://www.microsoft.com/en-us/worklab/work-trend-index/2025-the-year-the-frontier-firm-is-born |
-| Q16 | 「RPA 是 AI 時代的基礎工具，就像 Word 和 Excel。」 | RPA：自動幫你重複點滑鼠、填表格的小程式 | 蔡祈岩（台灣大哥大總經理），數位時代，2026-02 | 原話（媒體） | https://www.bnext.com.tw/article/90175/taiwanmobile-ai-transformation-culture-rpa |
+| Q16 | 「RPA 是 AI 時代的基礎工具，就像 Word 和 Excel。」 | RPA：自動幫你重複點滑鼠、填表格的小程式 | 蔡祈岩（台灣大哥大資訊長），數位時代，2026-02 | 原話（媒體） | https://www.bnext.com.tw/article/90175/taiwanmobile-ai-transformation-culture-rpa |
 
 ### 這五年發生了什麼
 

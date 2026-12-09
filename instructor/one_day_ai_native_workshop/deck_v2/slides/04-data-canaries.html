@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html lang="zh-Hant">
+<head>
+<meta charset="UTF-8">
+<title>P04｜被少招的是新鮮人，缺口一年比一年大</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Noto+Sans+TC:wght@400;500;700;900&family=Noto+Serif+TC:wght@700;900&family=JetBrains+Mono:wght@400;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="../shared/tokens.css">
+<style>
+.fx { display:grid; grid-template-columns: 880px 1fr; column-gap:64px; margin-top:32px; align-items:start; }
+.fx figure { margin:0; }
+.fx .imgbox { position:relative; }
+.fx figure img { width:100%; display:block; border-radius:12px; }
+.fx .hl { position:absolute; border:5px solid var(--signal); border-radius:10px; }
+.fx .hl.dim { border:4px dashed var(--ink-2); }
+.fx figcaption { font-size:19px; white-space:nowrap; color:var(--ink-2); margin-top:10px; }
+.fx .k { display:grid; grid-template-columns: 200px 1fr; align-items:baseline; padding:14px 0; border-bottom:1px solid var(--rule); }
+.fx .k b { font-size:52px; font-weight:900; line-height:1; }
+.fx .k span { font-size:28px; font-weight:700; }
+.fx .k.dim b, .fx .k.dim span { color:var(--ink-2); }
+.fx .k.on b { color:var(--signal); }
+.fx .end { margin-top:26px; font-size:40px; font-weight:900; line-height:1.3; }
+.fx .cite { margin-top:22px; }
+.fx .cite .zh { font-size:30px; }
+</style>
+</head>
+<!-- notes: 這張是 Stanford 論文的原圖，美國薪資服務商 ADP 的資料，只看 22–25 歲。每條線是一組職業，顏色越深、AI 越做得來它的工作；2022 年 11 月 ChatGPT 上線那天，所有線都歸到 1.0。我請大家看橘框：最深的兩條線，一路往下掉，到 2026 年 6 月比起點少了約 11%；虛線框裡最淺的那幾條，反而多了約 10%。兩邊一拉開，跟「如果跟上低曝險組」相比，缺口是 19%。同一種算法，2025 年 7 月的資料是 15%，一年後變 19%，越拉越大。我提醒自己：2025-08 初版寫 13%、2025-11 版寫 16%，算法不同，不和 15%／19% 放在一起講。資深勞工沒有類似落差——我口頭帶，不放畫面。我也講清楚三件事：作者說這是相關，不是因果；控制教育程度後差距會縮小；主因是少招新鮮人，不是裁員。我問：「為什麼被少招的是新鮮人，不是老鳥？」讓他們自己說出來：AI 會做的，恰好是新鮮人從前拿來練功的事。接著我說：「這件事，我在職場上也看見了。」（Brynjolfsson, Chandar & Chen〈Canaries in the Coal Mine?〉，Stanford Digital Economy Lab，2026-08-12 修訂版，Figure 3 左上 Early Career 1 (22-25)；圖檔取自實驗室同日發布的說明頁，與論文該格相同） 畫面上把「AI 高曝險／低曝險」說成「AI 最做得來／最做不來的職業」，論文的正式說法是 AI exposure（AI 曝險度）。 -->
+<body data-density="D3" data-layer="道">
+  <header class="band"><div class="seg"><b>A</b>道｜當企業已經不需要新鮮人</div><div class="quest">缺口落在誰身上</div><div class="layer" data-on="道"><span>道</span><span>術</span><span>法</span><span>器</span></div><div class="map"><span class="on">A</span><span>B</span><span>C</span><span>D</span><span>E</span><span>F</span><span>G</span></div></header>
+  <main class="frame">
+    <h1 class="h small"><span class="lead-src">史丹佛數位經濟實驗室〈Canaries in the Coal Mine?〉，追蹤美國薪資資料</span>被少招的是新鮮人，缺口一年比一年大</h1>
+    <div class="fx">
+      <figure>
+        <div class="imgbox"><img src="../assets/canaries-fig3-age22-25.png" alt="Stanford Canaries 原圖：22–25 歲依 AI 曝險度分組的就業人數，2022 年 11 月為 1；最高曝險兩組降到約 0.88–0.91，低曝險組升到約 1.07–1.14">
+        <div class="hl dim" style="left:60%;width:38.5%;top:10.5%;height:19%"></div>
+        <div class="hl" style="left:60%;width:38.5%;top:44.5%;height:17.5%"></div></div>
+        <figcaption>原圖：Headcount Over Time By AI Exposure, Ages 22-25｜美國薪資資料，至 2026 年 6 月</figcaption>
+      </figure>
+      <div>
+        <div class="k on"><b>−11%</b><span>AI 最做得來的職業，22–25 歲</span></div>
+        <div class="k dim"><b>+10%</b><span>AI 最做不來的職業，22–25 歲</span></div>
+        <div class="k"><b>19%</b><span>兩者的缺口（2026 年 6 月）</span></div>
+        <blockquote class="cite"><p class="en">"… by this same measure, the shortfall was 15% at the July 2025 data vintage and is 19% as of June 2026."</p><p class="zh">「同一衡量方式，缺口在 2025 年 7 月的資料是 15%，2026 年 6 月是 19%。」</p></blockquote>
+        <p class="end">AI 會做的，正是新鮮人練功的事。</p>
+      </div>
+    </div>
+  </main>
+  <p class="src-foot">來源：Brynjolfsson, Chandar &amp; Chen〈Canaries in the Coal Mine?〉，Stanford Digital Economy Lab，2026（圖為原文 Figure 3）</p>
+</body>
+</html>

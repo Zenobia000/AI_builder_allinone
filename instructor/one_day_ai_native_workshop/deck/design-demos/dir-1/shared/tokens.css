@@ -1,0 +1,76 @@
+/* Direction 1 · White Swiss Grid — shared tokens and chrome */
+:root {
+  --paper: #FFFFFF;
+  --ink: #0A0A0A;
+  --ink-2: #5C5C5C;      /* secondary text, 6.4:1 on white */
+  --rule: #D4D4D4;
+  --box: #F2F2F0;        /* prompt box ground */
+  --signal: #FF5B14;     /* the ONLY color: interaction marker */
+
+  /* 12-col grid: 96px margins, 24px gutter, 122px column */
+  --m: 96px;
+  --g: 24px;
+  --c: 122px;
+
+  /* density type scale */
+  --d1: 160px;
+  --d2: 112px;
+  --d3: 80px;
+  --d4: 64px;
+
+  --sans: "Noto Sans TC", "PingFang TC", "Microsoft JhengHei", sans-serif;
+  --mono: "JetBrains Mono", "Noto Sans TC", monospace;
+}
+
+* { box-sizing: border-box; margin: 0; padding: 0; }
+html { background: var(--paper); }
+body {
+  width: 1920px; height: 1080px; overflow: hidden; position: relative;
+  background: var(--paper); color: var(--ink);
+  font-family: var(--sans); font-size: 28px; line-height: 1.5;
+  -webkit-font-smoothing: antialiased;
+  font-feature-settings: "palt" 0;
+}
+
+/* ---------- segment band (top) ---------- */
+.band {
+  position: absolute; left: var(--m); right: var(--m); top: 48px; height: 72px;
+  display: grid; grid-template-columns: repeat(12, var(--c)); column-gap: var(--g);
+  align-items: center; border-bottom: 2px solid var(--ink);
+}
+.band .seg   { grid-column: 1 / span 3; font-size: 24px; font-weight: 700; letter-spacing: .02em; }
+.band .seg b { display: inline-block; min-width: 32px; font-weight: 900; }
+.band .quest { grid-column: 4 / span 6; font-size: 22px; color: var(--ink-2); white-space: nowrap; }
+.band .map   { grid-column: 10 / span 3; justify-self: end; display: flex; gap: 6px; }
+.band .map span {
+  width: 36px; height: 36px; display: grid; place-items: center;
+  font-size: 18px; font-weight: 700; color: var(--ink-2); border: 1.5px solid var(--rule);
+}
+.band .map span.on { background: var(--ink); color: var(--paper); border-color: var(--ink); }
+
+/* ---------- content frame ---------- */
+.frame {
+  position: absolute; left: var(--m); right: var(--m); top: 120px; bottom: 0;
+  display: grid; grid-template-columns: repeat(12, var(--c)); column-gap: var(--g);
+  align-content: start;
+}
+
+/* ---------- 換你了 marker (bottom, full-bleed) ----------
+   Five types fit the fixed type slot: 舉手 / 想一想 / 聊一聊 / 跟著做 / 自己做 */
+.turn {
+  position: absolute; left: 0; right: 0; bottom: 0; height: 208px;
+  background: var(--signal); color: var(--ink);
+  padding: 0 var(--m);
+  display: grid; grid-template-columns: repeat(12, var(--c)); column-gap: var(--g);
+  align-items: center;
+}
+/* .time margin-top nudges the big number baseline toward 換你了 */
+.turn .say  { grid-column: 1 / span 3; font-size: 80px; font-weight: 900; line-height: 1; letter-spacing: .02em; }
+.turn .what { grid-column: 4 / span 6; border-left: 3px solid var(--ink); padding-left: 40px;
+              display: flex; flex-direction: column; justify-content: center; min-height: 112px; }
+.turn .kind { font-size: 56px; font-weight: 900; line-height: 1.1; }
+.turn .ask  { font-size: 30px; font-weight: 500; line-height: 1.3; margin-top: 10px; }
+.turn .time { grid-column: 10 / span 3; justify-self: end; display: flex; align-items: baseline; gap: 12px; margin-top: -8px;
+              font-weight: 900; line-height: 1; }
+.turn .time .n { font-size: 112px; letter-spacing: -.02em; font-family: var(--sans); }
+.turn .time .u { font-size: 40px; font-weight: 700; }

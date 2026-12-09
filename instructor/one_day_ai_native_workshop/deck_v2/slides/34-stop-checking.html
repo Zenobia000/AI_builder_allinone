@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html lang="zh-Hant">
+<head>
+<meta charset="UTF-8">
+<title>P34｜AI 產出越快，你越容易忘了檢查；品質，最後仍由你負責</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Noto+Sans+TC:wght@400;500;700;900&family=Noto+Serif+TC:wght@700;900&family=JetBrains+Mono:wght@400;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="../shared/tokens.css">
+<style>
+.band { z-index:2; }
+.lit { display:inline-block; font-size:20px; font-weight:700; padding:2px 10px; border:1.5px solid var(--shu); color:var(--shu); border-radius:3px; margin-right:8px; }
+.fx { display:grid; grid-template-columns: 1140px 1fr; column-gap:56px; margin-top:32px; align-items:start; }
+.fx figure { margin:0; }
+.fx .imgbox { position:relative; }
+.fx figure img { width:100%; display:block; border-radius:12px; }
+.fx .hl { position:absolute; border:5px solid var(--signal); border-radius:10px; }
+.fx figcaption { font-size:20px; color:var(--ink-2); margin-top:10px; }
+.fx .k { display:grid; grid-template-columns: 170px 1fr; align-items:baseline; padding:8px 0; border-bottom:1px solid var(--rule); }
+.fx .k b { font-size:46px; font-weight:900; line-height:1; color:var(--signal); }
+.fx .k span { font-size:28px; font-weight:700; }
+.fx .k small { display:block; font-size:20px; font-weight:400; color:var(--ink-2); margin-top:4px; }
+.fx .end { margin-top:18px; font-size:34px; font-weight:900; line-height:1.3; }
+.fx .cite { margin-top:16px; padding-top:4px; padding-bottom:4px; }
+.fx .cite .en { font-size:24px; }
+.fx .cite .zh { font-size:28px; margin-top:10px; }
+img.lg, .ca img.lg { display:inline; width:auto; height:1.1em; vertical-align:-0.18em; margin-right:.25em; border-radius:0; }
+.lgw { display:inline !important; white-space:nowrap; font:inherit !important; color:inherit !important; margin:0 !important; padding:0 !important; border:0 !important; }
+</style>
+</head>
+<!-- notes: 三個指標的原文：Fact-checking（查核事實）、Questioning reasoning（質疑它的推理）、Identifying missing context（指出它漏掉的背景）。我先講自己的經驗：有一陣子我用 AI 用到走火入魔——它產出太快，驗收反而成了瓶頸，事實查核、方案取捨，都沒有好好咀嚼。這張是 Anthropic 自己發表的原圖：同一批 9,830 段對話裡，有做出成品（網站、程式、文件）的 1,209 段，和沒有的 8,621 段相比。左邊四組，有成品時講目標、給範例、指定格式、反覆修改都比較多——指揮得很勤。我請大家看橘框這三組：查核事實從 9.2% 掉到 5.5%，質疑推理從 16.2% 掉到 13%，指出缺漏的脈絡從 21% 掉到 15.8%。深綠是有成品，淺綠是沒有，三組都是深綠比較矮。原文自己的推測是：作品看起來完成了，人就當它完成了。我提醒自己：這是相關不是因果，作者也說使用者可能在對話外驗收，例如自己跑程式、測網站。但它正好打中我們此刻：網站看起來很漂亮。我問：「你剛才有沒有點進去，看看店名和價格是不是 AI 編的？」接著我說：「所以接下來 22 分鐘，你的工作是驗收。」（Swanson et al., Anthropic〈The AI Fluency Index〉, 2026-02-23, Figure 3） -->
+<body data-density="D2" data-layer="術">
+  <header class="band"><div class="seg"><b>D</b>法｜匠人時代：AI＋專案</div><div class="quest">吾道一以貫之：AI 放大的，是你</div><div class="layer" data-on="術"><span>道</span><span>術</span><span>法</span><span>器</span></div><div class="map"><span>A</span><span>B</span><span>C</span><span class="on">D</span><span>E</span><span>F</span><span>G</span></div></header>
+  <main class="frame">
+    <h1 class="h small"><span class="lead-src">Anthropic〈The AI Fluency Index〉比較有、沒有做出成品的 <span class="lgw"><img class="lg" src="../assets/logos/claude.svg" alt="Claude.ai">Claude.ai</span> 對話</span>AI 產出越快，你越容易忘了檢查；<br>品質，最後仍由你負責</h1>
+    <div class="fx">
+      <figure>
+        <div class="imgbox"><img src="../assets/fluency-index-fig3-artifact.png" alt="Anthropic AI Fluency Index 原圖 The artifact effect：有成品的對話，查核事實、質疑推理、指出缺漏脈絡三項都比沒有成品的對話低">
+        <div class="hl" style="left:51%;width:36.2%;top:3%;height:96%"></div></div>
+        <figcaption>原圖：The artifact effect｜有成品的對話 1,209 段 vs 沒有的 8,621 段，2026 年 1 月</figcaption>
+      </figure>
+      <div>
+        <div class="k"><b>−3.7</b><span>查核事實<small>沒成品 9.2% → 有成品 5.5%</small></span></div>
+        <div class="k"><b>−3.1</b><span>質疑它的推理<small>沒成品 16.2% → 有成品 13%</small></span></div>
+        <div class="k"><b>−5.2</b><span>指出它漏掉的背景<small>沒成品 21% → 有成品 15.8%</small></span></div>
+        <blockquote class="cite"><p class="en">"if the work looks finished, users might treat it as such."</p><p class="zh">「作品看起來完成了，<br>人就可能當它完成了。」</p></blockquote>
+        <p class="end">產出太快，驗收成了我的瓶頸。</p>
+      </div>
+    </div>
+  </main>
+  <p class="src-foot">商標屬各公司所有，僅供識別｜<span class="lit">素養 ④ 查核</span><span class="lit">素養 ⑥ 負責</span>來源：Anthropic〈The AI Fluency Index〉，2026（圖為原文 Figure 3）</p>
+</body>
+</html>

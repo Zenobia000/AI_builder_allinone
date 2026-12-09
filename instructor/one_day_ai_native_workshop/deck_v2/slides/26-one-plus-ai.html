@@ -1,0 +1,55 @@
+<!DOCTYPE html>
+<html lang="zh-Hant">
+<head>
+<meta charset="UTF-8">
+<title>P26｜一個人＋AI，已追得上一支團隊</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Noto+Sans+TC:wght@400;500;700;900&family=Noto+Serif+TC:wght@700;900&family=JetBrains+Mono:wght@400;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="../shared/tokens.css">
+<style>
+.band { z-index:2; }
+.fx { display:grid; grid-template-columns: 660px 1fr; column-gap:72px; margin-top:28px; align-items:start; }
+.fx figure { margin:0; }
+.fx .imgbox { position:relative; background:#fff; border-radius:12px; padding:12px 16px 4px; }
+.fx figure img { width:100%; display:block; }
+.fx .hlwrap { position:absolute; inset:12px 16px 4px; }
+.fx .hl { position:absolute; border:5px solid var(--signal); border-radius:10px; }
+.fx figcaption { font-size:20px; color:var(--ink-2); margin-top:10px; }
+.fx .k { display:grid; grid-template-columns: 200px 1fr; align-items:baseline; padding:12px 0; border-bottom:1px solid var(--rule); }
+.fx .k b { font-size:52px; font-weight:900; line-height:1; }
+.fx .k span { font-size:28px; font-weight:700; }
+.fx .k.dim b, .fx .k.dim span { color:var(--ink-2); }
+.fx .k.on b { color:var(--signal); }
+.fx .unit { font-size:22px; color:var(--ink-2); margin-bottom:2px; }
+.fx .end { margin-top:24px; font-size:40px; font-weight:900; line-height:1.3; }
+.fx .cite { margin-top:20px; }
+img.lg, .ca img.lg { display:inline; width:auto; height:1.1em; vertical-align:-0.18em; margin-right:.25em; border-radius:0; }
+.lgw { display:inline !important; white-space:nowrap; font:inherit !important; color:inherit !important; margin:0 !important; padding:0 !important; border:0 !important; }
+</style>
+</head>
+<!-- notes: 「20 倍」是我的願景；這一頁是「個人＋AI」的真實證據，我不會說成研究證實 20 倍。左邊是論文的原圖：2024 年 5 到 7 月，P&G 776 位專業人士預先登記的實地實驗，縱軸是解決方案品質，以「一個人、沒有 AI」為 0，單位是標準差。我指兩個框：藍色那根，兩個人組隊、沒有 AI，高 0.24；黃色那根，一個人加 AI，高 0.37，和團隊差不多。最右邊團隊加 AI 是 0.39。我會說「追平」，不說「贏過團隊」——論文自己的說法是「comparable」，誤差線有重疊。接著我補 Anthropic 自己的數字：132 位工程師自評，一年內工作中用 Claude 的比例從 28% 升到 59%，產出從 +20% 升到 +50%——那是自評，不是測量；我最想講的是 27%：那是沒有 AI 根本不會去做的事。AI 擴大的，是你做得到的範圍。我問你：「如果一個人就能做一支團隊的事，你最想做什麼？」接著我說：「那我們就來做一個。」可以補一句：Anthropic 今年說，程式碼提交速度是半年前的 5 倍。（Dell'Acqua, Ayoubi et al., NBER w33641, 2025, Figure 2 與 Section 5.1；Anthropic, 2025-12-02；提交速度 5 倍：Anthropic, 2026-10-16） -->
+<body data-density="D3" data-layer="道">
+  <header class="band"><div class="seg"><b>D</b>法｜匠人時代：AI＋專案</div><div class="quest">吾道一以貫之：AI 放大的，是你</div><div class="layer" data-on="道"><span>道</span><span>術</span><span>法</span><span>器</span></div><div class="map"><span>A</span><span>B</span><span>C</span><span class="on">D</span><span>E</span><span>F</span><span>G</span></div></header>
+  <main class="frame">
+    <h1 class="h small"><span class="lead-src">哈佛 × P&amp;G 776 位專業人士的實地實驗，與 Anthropic 工程師調查</span>一個人＋AI，已追得上一支團隊</h1>
+    <div class="fx">
+      <figure>
+        <div class="imgbox"><img src="../assets/cybernetic-teammate-fig2-quality.png" alt="Cybernetic Teammate 原圖 Figure 2：四組的解決方案品質，個人無 AI 為 0，團隊無 AI 約 0.24，個人＋AI 約 0.37，團隊＋AI 約 0.39 個標準差">
+        <div class="hlwrap"><div class="hl" style="left:34.4%;width:16%;top:23.8%;height:42.2%"></div>
+        <div class="hl" style="left:56.9%;width:16%;top:11.4%;height:54.6%"></div></div></div>
+        <figcaption>原圖：Average Solution Quality｜P&amp;G 776 位專業人士，2024 年 5–7 月</figcaption>
+      </figure>
+      <div>
+        <p class="unit">解決方案品質，比「一個人・沒有 AI」高出（標準差）</p>
+        <div class="k dim"><b>+0.24</b><span>團隊・沒有 AI</span></div>
+        <div class="k on"><b>+0.37</b><span>一個人＋AI</span></div>
+        <blockquote class="cite"><p class="en">"individuals with AI matched the performance of teams without AI"</p><p class="zh">「有 AI 的個人，表現追平沒有 AI 的團隊。」</p></blockquote>
+        <div class="k dim" style="margin-top:20px;border-top:1px solid var(--rule)"><b>27%</b><span>Anthropic 工程師用 <span class="lgw"><img class="lg" src="../assets/logos/claude.svg" alt="Claude">Claude</span> 完成的工作，沒有它根本不會做</span></div>
+        <p class="end">AI 放大的，是一個人做得到的範圍。</p>
+      </div>
+    </div>
+  </main>
+  <p class="src-foot">商標屬各公司所有，僅供識別｜來源：Dell'Acqua, Ayoubi et al.〈The Cybernetic Teammate〉，NBER，2025（圖為原文 Figure 2）<br>Anthropic〈How AI Is Transforming Work at Anthropic〉，2025</p>
+</body>
+</html>

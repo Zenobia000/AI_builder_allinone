@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html lang="zh-Hant">
+<head>
+<meta charset="UTF-8">
+<title>P23｜只有一成的對話，在 AI 動手前先討論做法</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Noto+Sans+TC:wght@400;500;700;900&family=Noto+Serif+TC:wght@700;900&family=JetBrains+Mono:wght@400;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="../shared/tokens.css">
+<style>
+.fx { display:grid; grid-template-columns: 1140px 1fr; column-gap:56px; margin-top:36px; align-items:start; }
+.fx figure { margin:0; }
+.fx .imgbox { position:relative; }
+.fx figure img { width:100%; display:block; border-radius:12px; }
+.fx .hl { position:absolute; left:0; right:0; border:5px solid var(--signal); border-radius:10px; }
+.fx figcaption { font-size:20px; color:var(--ink-2); margin-top:10px; }
+.fx .k { display:grid; grid-template-columns: 220px 1fr; align-items:baseline; padding:14px 0; border-bottom:1px solid var(--rule); }
+.fx .k b { font-size:52px; font-weight:900; line-height:1; }
+.fx .k span { font-size:28px; font-weight:700; }
+.fx .k.dim b, .fx .k.dim span { color:var(--ink-2); }
+.fx .k.on b { color:var(--signal); }
+.fx .end { margin-top:28px; font-size:40px; font-weight:900; line-height:1.3; }
+.fx .cite { margin-top:22px; }
+img.lg, .ca img.lg { display:inline; width:auto; height:1.1em; vertical-align:-0.18em; margin-right:.25em; border-radius:0; }
+.lgw { display:inline !important; white-space:nowrap; font:inherit !important; color:inherit !important; margin:0 !important; padding:0 !important; border:0 !important; }
+</style>
+</head>
+<!-- notes: 這張圖是 Anthropic 自己發表的原圖：9,830 段 Claude.ai 對話，2026 年 1 月 20–26 日一週的資料，11 種行為各占多少。我指給大家看三條：最上面，85.7% 的對話會反覆修改；橘框那條，只有 10.1% 會在 AI 動手前先討論做法；最底下，只有 8.7% 會查核重要的事實。改得很勤，想得太少，也查得太少。我問你：「你上一次用 AI，是先討論做法，還是直接叫它做？」今天要練的，就是這一成人的習慣——「1% 的超級強者」，從這裡起步。這是觀察資料，不是因果；樣本偏向早期使用者。接著我說：「先想之後，還要決定一件事：交給它多少。」（Swanson et al., Anthropic Education Report: The AI Fluency Index, 2026-02-23, Figure 1） -->
+<body data-density="D3" data-layer="術">
+  <header class="band"><div class="seg"><b>C</b>術｜放大倍率從哪來</div><div class="quest">素養②　先想再問</div><div class="layer" data-on="術"><span>道</span><span>術</span><span>法</span><span>器</span></div><div class="map"><span>A</span><span>B</span><span class="on">C</span><span>D</span><span>E</span><span>F</span><span>G</span></div></header>
+  <main class="frame">
+    <h1 class="h small"><span class="lead-src">Anthropic〈The AI Fluency Index〉分析 9,830 段 <span class="lgw"><img class="lg" src="../assets/logos/claude.svg" alt="Claude.ai">Claude.ai</span> 對話</span>只有一成的對話，在 AI 動手前先討論做法</h1>
+    <div class="fx">
+      <figure>
+        <div class="imgbox"><img src="../assets/fluency-index-fig1.png" alt="Anthropic AI Fluency Index 原圖：11 種行為在 9,830 段對話中的占比">
+        <div class="hl" style="top:78%;height:9.8%"></div></div>
+        <figcaption>原圖：Behavioral indicator prevalence｜9,830 段 Claude.ai 對話，2026 年 1 月</figcaption>
+      </figure>
+      <div>
+        <div class="k dim"><b>85.7%</b><span>反覆修改</span></div>
+        <div class="k on"><b>10.1%</b><span>動手前先討論做法</span></div>
+        <div class="k dim"><b>8.7%</b><span>查核重要的事實</span></div>
+        <blockquote class="cite"><p class="en">"85.7% of the conversations in our sample exhibited iteration and refinement"</p><p class="zh">「樣本中 85.7% 的對話，都有反覆修改。」</p></blockquote>
+        <p class="end">改得很勤，想得太少。</p>
+      </div>
+    </div>
+  </main>
+  <p class="src-foot">商標屬各公司所有，僅供識別｜來源：Anthropic〈The AI Fluency Index〉，2026（圖為原文 Figure 1）</p>
+</body>
+</html>

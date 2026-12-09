@@ -1,0 +1,60 @@
+<!DOCTYPE html>
+<html lang="zh-Hant">
+<head>
+<meta charset="UTF-8">
+<title>P30 · 指令：第二輪</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Noto+Sans+TC:wght@400;500;700;900&family=JetBrains+Mono:wght@400;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="../shared/tokens.css">
+<style>
+  /* D4: work page — title, prompt box is the hero, one-line note */
+  h1 {
+    grid-column: 1 / span 12; margin-top: 104px;
+    font-size: var(--d4); font-weight: 900; line-height: 1.2;
+  }
+  .prompt {
+    grid-column: 1 / span 10; margin-top: 64px;
+    background: var(--box); padding: 48px 56px 56px;
+  }
+  .prompt .tag { font-size: 20px; font-weight: 700; color: var(--ink-2); margin-bottom: 20px; }
+  .prompt code {
+    display: block; font-family: var(--mono); font-size: 40px; line-height: 1.6; font-weight: 400;
+    white-space: normal;
+  }
+  .prompt mark { background: none; color: inherit; font-weight: 700;
+                 text-decoration: underline; white-space: nowrap; text-decoration-thickness: 4px; text-underline-offset: 10px; }
+  .note {
+    grid-column: 1 / span 10; margin-top: 48px;
+    font-size: 32px; line-height: 1.5;
+  }
+  .note b { font-weight: 700; }
+</style>
+</head>
+<body data-density="D4">
+
+  <header class="band">
+    <div class="seg"><b>C</b>實作一：做網站</div>
+    <div class="quest">Q1　天天用 AI，為什麼業界說你不會用？</div>
+    <div class="map"><span>A</span><span>B</span><span class="on">C</span><span>D</span><span>E</span><span>F</span></div>
+  </header>
+
+  <main class="frame">
+    <h1>第二輪：給它說明書，並要它先提方案</h1>
+    <div class="prompt">
+      <div class="tag">指令</div>
+      <code>請讀 brief.md 和 assets 資料夾。先提出版面和配色方案，<mark>等我確認後再開始寫。</mark></code>
+    </div>
+    <p class="note">重點在<b>「等我確認後再寫」</b>：AI 會反問你，你負責回答。</p>
+  </main>
+
+  <aside class="turn">
+    <div class="say">換你了</div>
+    <div class="what">
+      <div class="kind">跟著做</div>
+    </div>
+    <div class="time"><span class="n">15</span><span class="u">分鐘</span></div>
+  </aside>
+
+</body>
+</html>

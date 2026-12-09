@@ -1,0 +1,59 @@
+<!DOCTYPE html>
+<html lang="zh-Hant">
+<head>
+<meta charset="UTF-8">
+<title>P28c｜Claude Code、Codex、Copilot……本質一樣：工具會換，四個動作不會</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Noto+Sans+TC:wght@400;500;700;900&family=Noto+Serif+TC:wght@700;900&family=JetBrains+Mono:wght@400;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="../shared/tokens.css">
+<style>
+.tl { margin-top:30px; }
+.tl .cards { display:grid; grid-template-columns: repeat(4, 1fr); gap:20px; }
+.tl .cards span { display:flex; align-items:center; gap:16px; font-size:28px; font-weight:800; padding:16px 22px; border:2px solid var(--rule); border-radius:12px; background:#fff; }
+.tl .cards img { width:56px; height:56px; object-fit:contain; flex:none; }
+.tl .cards span.on { border:3px solid var(--signal); }
+.tl .same { margin-top:18px; font-size:28px; }
+.tl .same b { font-weight:900; }
+.tl .row { display:grid; grid-template-columns: 1fr 1.25fr; column-gap:56px; margin-top:34px; align-items:start; }
+.tl h3 { font-size:26px; font-weight:900; margin:0 0 12px; color:var(--ink-2); }
+.tl .diff { display:grid; grid-template-columns: repeat(3,1fr); gap:14px; }
+.tl .diff div { font-size:30px; font-weight:900; text-align:center; padding:22px 0; background:var(--box); border-radius:10px; }
+.tl .like { margin-top:18px; font-size:28px; line-height:1.45; }
+.tl .why { border:5px solid var(--signal); border-radius:12px; padding:20px 28px; }
+.tl .why h3 { color:var(--signal); }
+.tl .why ol { margin:0; padding-left:1.4em; font-size:28px; line-height:1.55; }
+.tl .like img.lg { height:1.1em; width:auto; vertical-align:-0.18em; margin-right:.25em; }
+.tl-end { margin-top:30px; font-size:34px; font-weight:900; line-height:1.35; }
+</style>
+</head>
+<!-- notes: 2 分鐘。Claude Code、Codex、GitHub Copilot、Antigravity……名字一大堆，本質一樣：看懂你的檔案、動手修改、留下每一版、照你的說明書做事，大家都會。真正的差別只有三個：用哪家的 AI、價錢、介面。就像 iPhone 和 Android，打電話、傳訊息都一樣，差在手感和價錢。（備忘：2026 年工具改名頻繁，例如 Cursor 改名 Grok Build、Windsurf 改名 Devin Desktop、Gemini CLI 個人版轉為 Antigravity CLI；有人問再口頭補，不上畫面。）2026 年的評比也都這麼說：主流工具已經收斂到同一套模式，日常工作差距很小（The New Stack，2026-06-01；WWT，2026-06-26）。這堂課我們用 Claude Code，理由有四個：Skill 這套標準是從它開始的；在 VS Code 裡一個畫面就看完；上課有課程贊助的額度，你不用付錢；而且這是我每天在用的工具。誠實說：Claude Code 沒有免費方案，Pro 每月 20 美金起；Codex、Copilot 有免費額度，課後想省錢可以換，Skill 照樣帶得走（支援清單見 agentskills.io）。但你今天學的不是 Claude Code，是拆解、對話、修改、存下來。工具會換，這四個動作不會——這也是 Q3 的答案。接著我說：「好，打開 VS Code，開工。」 -->
+<body data-density="D3" data-layer="器">
+  <header class="band"><div class="seg"><b>D</b>法｜匠人時代：AI＋專案</div><div class="quest">Q1　天天用 AI，為什麼業界說你不會用？</div><div class="layer" data-on="器"><span>道</span><span>術</span><span>法</span><span>器</span></div><div class="map"><span>A</span><span>B</span><span>C</span><span class="on">D</span><span>E</span><span>F</span><span>G</span></div></header>
+  <main class="frame">
+    <h1 class="h small">Claude Code、Codex、Copilot……本質一樣：<br>工具會換，四個動作不會</h1>
+    <div class="tl">
+      <div class="cards">
+        <span class="on"><img src="../assets/logos/claude.svg" alt="">Claude Code</span>
+        <span><img src="../assets/logos/openai.svg" alt="">OpenAI Codex</span>
+        <span><img src="../assets/logos/github-copilot.svg" alt="">GitHub Copilot</span>
+        <span><img src="../assets/logos/antigravity.png" alt="">Google Antigravity</span>
+      </div>
+      <p class="same">看懂你的檔案、動手修改、留下每一版、照你的說明書做事——<b>大家都會。</b></p>
+      <div class="row">
+        <div>
+          <h3>真正的差別，只有三個</h3>
+          <div class="diff"><div>哪家的 AI</div><div>價錢</div><div>介面</div></div>
+          <p class="like">就像 <img class="lg" src="../assets/logos/apple.svg" alt="Apple">iPhone 和 <img class="lg" src="../assets/logos/android.svg" alt="Android">Android：<br>功能都一樣，差在手感和價錢。</p>
+        </div>
+        <div class="why">
+          <h3>這堂課，我們用 Claude Code</h3>
+          <ol><li>「做法說明書」（Skill）這套做法，從這裡開始</li><li>AI 改了什麼，同一個畫面看得到</li><li>上課用課程贊助額度，你不必付費</li><li>我每天都在用</li></ol>
+        </div>
+      </div>
+      <p class="tl-end">你學的不是 Claude Code，是拆解 → 對話 → 修改 → 存下來。換了工具，照樣帶得走。</p>
+    </div>
+  </main>
+  <p class="src-foot">商標屬各公司所有，僅供識別｜來源：The New Stack〈Claude Code vs Cursor vs Codex vs Antigravity〉，2026｜WWT〈AI-Native Engineer Playbook: Tool Convergence〉，2026</p>
+</body>
+</html>

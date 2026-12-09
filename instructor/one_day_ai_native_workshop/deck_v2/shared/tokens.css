@@ -1,0 +1,406 @@
+/* deck_v2 · 由 deck/shared/tokens.css 複製並擴充（Direction 1 · Swiss Grid，改米白底）
+   v1 的 class 全部保留；v2 新增的東西都在檔尾「deck_v2 擴充」一節。 */
+:root {
+  --paper: #FAF7F2;      /* v2：米白底 */
+  --ink: #0A0A0A;
+  --ink-2: #5C5C5C;      /* secondary text, 6.4:1 on white */
+  --rule: #D9D3C7;      /* v2：配米白底的暖灰 */
+  --box: #EFEAE0;        /* prompt box ground（v2 配米白） */
+  --signal: #FF5B14;     /* the ONLY color: interaction marker */
+
+  /* 12-col grid: 96px margins, 24px gutter, 122px column */
+  --m: 96px;
+  --g: 24px;
+  --c: 122px;
+
+  /* density type scale */
+  --d1: 160px;
+  --d2: 112px;
+  --d3: 80px;
+  --d4: 64px;
+
+  --sans: "Noto Sans TC", "PingFang TC", "Microsoft JhengHei", sans-serif;
+  --mono: "JetBrains Mono", "Noto Sans TC", monospace;
+}
+
+* { box-sizing: border-box; margin: 0; padding: 0; }
+html { background: var(--paper); }
+body {
+  width: 1920px; height: 1080px; overflow: hidden; position: relative;
+  background: var(--paper); color: var(--ink);
+  font-family: var(--sans); font-size: 28px; line-height: 1.5;
+  -webkit-font-smoothing: antialiased;
+  font-feature-settings: "palt" 0;
+}
+
+/* ---------- segment band (top) ---------- */
+.band {
+  position: absolute; left: var(--m); right: var(--m); top: 48px; height: 72px;
+  display: grid; grid-template-columns: repeat(12, var(--c)); column-gap: var(--g);
+  align-items: center; border-bottom: 2px solid var(--ink);
+}
+.band .seg   { grid-column: 1 / span 3; font-size: 24px; font-weight: 700; letter-spacing: .02em; }
+.band .seg b { display: inline-block; min-width: 32px; font-weight: 900; }
+.band .quest { grid-column: 4 / span 6; font-size: 22px; color: var(--ink-2); white-space: nowrap; }
+.band .map   { grid-column: 10 / span 3; justify-self: end; display: flex; gap: 6px; }
+.band .map span {
+  width: 36px; height: 36px; display: grid; place-items: center;
+  font-size: 18px; font-weight: 700; color: var(--ink-2); border: 1.5px solid var(--rule);
+}
+.band .map span.on { background: var(--ink); color: var(--paper); border-color: var(--ink); }
+
+/* ---------- content frame ---------- */
+.frame {
+  position: absolute; left: var(--m); right: var(--m); top: 120px; bottom: 0;
+  display: grid; grid-template-columns: repeat(12, var(--c)); column-gap: var(--g);
+  align-content: start;
+}
+
+/* ---------- 換你了 marker (bottom, full-bleed) ----------
+   Five types fit the fixed type slot: 舉手 / 想一想 / 聊一聊 / 跟著做 / 自己做 */
+.turn {
+  position: absolute; left: 0; right: 0; bottom: 0; height: 208px;
+  background: var(--signal); color: var(--ink);
+  padding: 0 var(--m);
+  display: grid; grid-template-columns: repeat(12, var(--c)); column-gap: var(--g);
+  align-items: center;
+}
+/* .time margin-top nudges the big number baseline toward 換你了 */
+.turn .say  { grid-column: 1 / span 3; font-size: 80px; font-weight: 900; line-height: 1; letter-spacing: .02em; }
+.turn .what { grid-column: 4 / span 6; border-left: 3px solid var(--ink); padding-left: 40px;
+              display: flex; flex-direction: column; justify-content: center; min-height: 112px; }
+.turn .kind { font-size: 56px; font-weight: 900; line-height: 1.1; }
+.turn .ask  { font-size: 30px; font-weight: 500; line-height: 1.3; margin-top: 10px; }
+.turn .time { grid-column: 10 / span 3; justify-self: end; display: flex; align-items: baseline; gap: 12px; margin-top: -8px;
+              font-weight: 900; line-height: 1; }
+.turn .time .n { font-size: 112px; letter-spacing: -.02em; font-family: var(--sans); }
+.turn .time .u { font-size: 40px; font-weight: 700; }
+
+/* ===================== full-deck layouts (v1) ===================== */
+.frame > * { grid-column: 1 / span 12; }
+.ink2 { color: var(--ink-2); }
+.todo { color: var(--ink-2); font-weight: 500; }
+
+/* D1 */
+.d1 { font-weight: 900; line-height: 1.14; letter-spacing: -.01em; margin-top: 96px; }
+.d1 .setup { display: block; color: var(--ink-2); font-weight: 700; }
+.d1-q { font-size: 64px; font-weight: 900; color: var(--ink-2); margin-top: 96px; line-height: 1; }
+.d1-q + .d1 { margin-top: 40px; }
+.d1-sub { font-size: 36px; font-weight: 500; color: var(--ink-2); margin-top: 56px; }
+
+/* D2 */
+.d2-pre  { font-size: 48px; font-weight: 700; margin-top: 104px; line-height: 1.3; }
+.d2-num  { font-size: 300px; font-weight: 900; line-height: .95; letter-spacing: -.04em; margin-top: 24px; }
+.d2-big  { font-size: 96px; font-weight: 900; line-height: 1.2; margin-top: 32px; }
+.d2-post { font-size: 48px; font-weight: 700; margin-top: 32px; line-height: 1.35; }
+.d2-src  { font-size: 22px; color: var(--ink-2); margin-top: 48px; }
+.d2-quote { font-size: 76px; font-weight: 900; line-height: 1.32; margin-top: 104px; }
+.d2-who  { font-size: 32px; font-weight: 500; color: var(--ink-2); margin-top: 40px; }
+.d2-gloss { font-size: 26px; color: var(--ink-2); margin-top: 16px; }
+.pair { display: grid; grid-template-columns: repeat(2, 1fr); column-gap: var(--g); margin-top: 48px; }
+.pair .d2-num { font-size: 260px; margin-top: 0; }
+.pair .cap { font-size: 48px; font-weight: 700; margin-top: 16px; }
+.pair .dim { color: var(--ink-2); }
+
+/* D3 / D4 titles */
+.h { font-size: var(--d4); font-weight: 900; line-height: 1.22; margin-top: 96px; }
+.h.small { font-size: 56px; }
+.lede { font-size: 32px; color: var(--ink-2); margin-top: 20px; }
+
+/* list */
+.list { margin-top: 56px; display: grid; row-gap: 28px; list-style: none; }
+.list li { display: grid; grid-template-columns: 96px 1fr; align-items: baseline;
+           font-size: 44px; font-weight: 700; line-height: 1.35; }
+.list li .k { font-size: 36px; font-weight: 900; color: var(--ink-2); }
+.list li .b { display: block; font-size: 30px; font-weight: 400; color: var(--ink-2); margin-top: 4px; }
+.list.tight li { font-size: 38px; }
+.list.wide li { grid-template-columns: 220px 1fr; }
+
+/* compare */
+.cmp { margin-top: 64px; display: grid; grid-template-columns: repeat(2, 1fr); column-gap: 72px; }
+.cmp > div { border-top: 6px solid var(--ink); padding-top: 28px; }
+.cmp > div.dim { border-top-color: var(--rule); }
+.cmp .tag { font-size: 24px; font-weight: 700; color: var(--ink-2); }
+.cmp .hd  { font-size: 48px; font-weight: 900; margin-top: 12px; line-height: 1.3; }
+.cmp p    { font-size: 32px; margin-top: 16px; line-height: 1.5; }
+
+/* columns: timeline / steps */
+.cols { margin-top: 80px; display: grid; column-gap: var(--g); }
+.cols > div { border-top: 2px solid var(--ink); padding-top: 24px; }
+.cols .yr { font-size: 72px; font-weight: 900; line-height: 1; }
+.cols .tx { font-size: 36px; font-weight: 700; margin-top: 20px; line-height: 1.35; }
+.cols .sm { font-size: 26px; color: var(--ink-2); margin-top: 16px; line-height: 1.45; }
+.cols .arrow { font-size: 36px; color: var(--ink-2); }
+
+/* four moves */
+.moves { margin-top: 72px; display: flex; align-items: baseline; gap: 40px; flex-wrap: nowrap; }
+.moves b { font-size: 120px; font-weight: 900; line-height: 1; }
+.moves i { font-style: normal; font-size: 72px; color: var(--ink-2); }
+
+/* rows (60-second structure) */
+.rows { margin-top: 56px; display: grid; row-gap: 22px; }
+.rows .r { display: grid; grid-template-columns: 220px 1fr 480px; column-gap: 40px; align-items: center; }
+.rows .t { font-size: 40px; font-weight: 900; }
+.rows .d { font-size: 34px; font-weight: 700; }
+.rows .bar { height: 20px; background: var(--box); position: relative; }
+.rows .bar i { position: absolute; top: 0; bottom: 0; background: var(--ink); }
+
+/* prompt box (D4) */
+.prompt { grid-column: 1 / span 11; margin-top: 48px; background: var(--box); padding: 40px 56px 48px; }
+.prompt .tag { font-size: 20px; font-weight: 700; color: var(--ink-2); margin-bottom: 16px; }
+.prompt code { display: block; font-family: var(--mono); font-size: 38px; line-height: 1.6; white-space: normal; }
+.prompt code.sm { font-size: 32px; }
+.prompt mark { background: none; color: inherit; font-weight: 700; text-decoration: underline;
+               text-decoration-thickness: 4px; text-underline-offset: 10px; }
+.note { margin-top: 36px; font-size: 32px; line-height: 1.5; }
+.note b { font-weight: 700; }
+.steps { margin-top: 48px; display: grid; row-gap: 24px; list-style: none; }
+.steps li { display: grid; grid-template-columns: 72px 1fr; font-size: 40px; font-weight: 700; line-height: 1.4; }
+.steps li .k { color: var(--ink-2); font-weight: 900; }
+.crit { margin-top: 40px; font-size: 30px; color: var(--ink-2); line-height: 1.5; border-left: 4px solid var(--ink); padding-left: 24px; }
+.crit b { color: var(--ink); }
+
+/* placeholders for screenshots */
+.ph { border: 2px dashed var(--rule); display: grid; place-items: center; text-align: center;
+      font-size: 26px; color: var(--ink-2); padding: 24px; }
+.shots { margin-top: 48px; display: grid; grid-template-columns: repeat(3, 1fr); column-gap: var(--g); }
+.shots .ph { height: 340px; }
+.shots .cap { font-size: 32px; font-weight: 900; margin-top: 16px; }
+
+/* vertical-video diagram (P47) */
+.vv { margin-top: 48px; display: flex; gap: 96px; align-items: flex-end; }
+.vv figure { display: grid; justify-items: start; gap: 20px; }
+.vv .phone { width: 240px; height: 426px; border: 4px solid var(--ink); position: relative; overflow: hidden; background: var(--paper); }
+.vv .face { position: absolute; width: 160px; height: 160px; border-radius: 50%; background: var(--ink-2); top: 120px; }
+.vv .blur { position: absolute; inset: 0; background: repeating-linear-gradient(0deg, #E8E8E6 0 12px, #F2F2F0 12px 24px); }
+.vv .main { position: absolute; left: 0; right: 0; top: 145px; height: 135px; background: var(--paper); border-top: 3px solid var(--ink); border-bottom: 3px solid var(--ink); }
+.vv .main .face { width: 80px; height: 80px; top: 26px; left: 80px; }
+.vv figcaption { font-size: 32px; font-weight: 700; }
+.vv figcaption span { display: block; font-size: 26px; font-weight: 400; color: var(--ink-2); }
+.vv .to { font-size: 72px; color: var(--ink-2); align-self: center; }
+
+/* cover */
+.cover .frame { top: 0; }
+.cover .title { font-size: 240px; font-weight: 900; line-height: 1; letter-spacing: -.03em; margin-top: 300px; }
+.cover .sub   { font-size: 56px; font-weight: 700; margin-top: 40px; }
+.cover .by    { position: absolute; left: var(--m); bottom: 96px; font-size: 28px; color: var(--ink-2);
+                border-top: 2px solid var(--ink); padding-top: 20px; width: calc(100% - 2*var(--m)); }
+
+/* QR (P62) */
+.qr { display: flex; gap: 72px; align-items: center; margin-top: 64px; }
+.qr svg { width: 340px; height: 340px; }
+.qr .tx { font-size: 44px; font-weight: 900; line-height: 1.4; }
+.qr .url { font-family: var(--mono); font-size: 26px; color: var(--ink-2); margin-top: 16px; font-weight: 400; }
+
+
+/* =====================================================================
+   deck_v2 擴充
+   1. 道術法器四層標記   2. 金句頁   3. 圖表（大數字／長條／折線／對比）
+   4. 照片佔位框         5. 出處頁腳  6. 四層對照表
+   規則：橘色 --signal 仍然只給「換你了」。四層顏色只用在小標記和對照表，
+   圖表一律用墨色（焦點）＋暖灰（背景），不拿四層色當資料色。
+   ===================================================================== */
+:root {
+  /* 四層色：已用 dataviz validate_palette.js 檢查（light，四色皆 PASS）
+     標記上一定同時有文字「道／術／法／器」，顏色只是輔助辨識 */
+  --dao:  #4757C2;   /* 道：核心理念與價值 */
+  --shu:  #0E8A78;   /* 術：思維方法與心法 */
+  --fa:   #C27A12;   /* 法：流程、規則、步驟 */
+  --qi:   #A0507A;   /* 器：特定工具與操作 */
+
+  /* 圖表 */
+  --c-focus: var(--ink);    /* 焦點資料 */
+  --c-base:  #B9B1A3;       /* 背景／對照資料（一定配直接標籤） */
+  --c-neg:   #B23A2E;       /* 負向結果（一定配「−」號與文字） */
+  --c-grid:  #E4DED2;       /* 格線：hairline、實線 */
+  --serif: "Noto Serif TC", "Songti TC", "PMingLiU", serif;
+}
+
+/* ---------- 1. 道術法器四層標記（在 band 裡，讓學生知道現在在哪一層） ----------
+   用法：<div class="layer" data-on="道"><span>道</span><span>術</span><span>法</span><span>器</span></div>
+   亮哪一格由 data-on 決定；body 也寫 data-layer="道" 方便自動檢查。 */
+.band:has(.layer) .quest { grid-column: 4 / span 4; overflow: hidden; text-overflow: ellipsis; }
+.band .layer { grid-column: 8 / span 2; justify-self: center; display: flex; gap: 8px; }
+.band .layer span {
+  width: 52px; height: 44px; display: grid; place-items: center;
+  font-size: 24px; font-weight: 900; color: var(--ink-2);
+  border: 1.5px solid var(--rule); border-radius: 4px; background: transparent;
+}
+.band .layer[data-on="道"] span:nth-child(1) { background: var(--dao); border-color: var(--dao); color: #fff; }
+.band .layer[data-on="術"] span:nth-child(2) { background: var(--shu); border-color: var(--shu); color: #fff; }
+.band .layer[data-on="法"] span:nth-child(3) { background: var(--fa);  border-color: var(--fa);  color: #fff; }
+.band .layer[data-on="器"] span:nth-child(4) { background: var(--qi);  border-color: var(--qi);  color: #fff; }
+/* 段落地圖 v2 有 7 段（A–G），格子縮小一點 */
+.band .map span { width: 34px; height: 34px; font-size: 17px; }
+/* 頁面上的小色條：在 band 底線上方畫一條該層顏色，遠看也知道在哪層 */
+body[data-layer="道"] .band { border-bottom-color: var(--dao); }
+body[data-layer="術"] .band { border-bottom-color: var(--shu); }
+body[data-layer="法"] .band { border-bottom-color: var(--fa); }
+body[data-layer="器"] .band { border-bottom-color: var(--qi); }
+
+/* ---------- 2. 金句頁 ----------
+   <main class="frame quote-page"> <p class="q-mark">「</p> <p class="q-text">…</p>
+   <p class="q-who">—— 誰，場合 <span class="q-tag">原話</span></p> */
+.quote-page { align-content: center; bottom: 120px; }
+.quote-page .q-kicker { font-size: 32px; font-weight: 700; color: var(--ink-2); letter-spacing: .04em; }
+.quote-page .q-text { font-family: var(--serif); font-size: 128px; font-weight: 900; line-height: 1.25; letter-spacing: .01em; margin-top: 24px; }
+.quote-page .q-text.md { font-size: 88px; }
+.quote-page .q-text.sm { font-size: 64px; line-height: 1.4; }
+.quote-page .q-text em { font-style: normal; box-shadow: inset 0 -0.28em 0 rgba(71, 87, 194, .18); }
+.quote-page .q-sub { font-size: 40px; font-weight: 700; color: var(--ink-2); margin-top: 40px; line-height: 1.45; }
+.quote-page .q-who { font-size: 30px; color: var(--ink-2); margin-top: 48px; display: flex; gap: 16px; align-items: center; }
+.q-tag { display: inline-block; font-size: 20px; font-weight: 700; padding: 2px 10px; border: 1.5px solid var(--ink-2); border-radius: 3px; color: var(--ink-2); }
+.q-tag.para { border-style: dashed; }   /* 轉述 */
+.q-tag.todo { border-color: var(--signal); color: var(--signal); }  /* 待桑妮填 */
+
+/* ---------- 3. 圖表 ----------
+   3a 大數字：<div class="bignum"><span class="num">−19</span><span class="unit">%</span></div>
+   3b HTML 長條（橫向，最適合 2–5 根）：
+      <div class="hbars"><div class="hb" style="--v:48"><span class="lb">一般版 練習</span>
+        <span class="track"><i></i></span><span class="val">+48%</span></div>…</div>
+      --v 是 0–100 的長度比例；加 .neg / .base 換顏色。
+   3c SVG 圖：<svg class="chart" viewBox="…"> 內用 .c-grid .c-axis .c-bar(.base/.neg) .c-line .c-dot .c-lab .c-val
+   3d 對比：<div class="vs"><div class="vs-l">…</div><div class="vs-mid">vs</div><div class="vs-r">…</div></div>
+   規則：一張圖一個軸；焦點用墨色，對照用暖灰；每根長條直接標數字；不做雙軸。 */
+.bignum { display: flex; align-items: baseline; gap: 8px; line-height: .9; margin-top: 24px; }
+.bignum .num  { font-size: 320px; font-weight: 900; letter-spacing: -.04em; font-variant-numeric: tabular-nums; }
+.bignum .unit { font-size: 140px; font-weight: 900; }
+.bignum.neg .num, .bignum.neg .unit { color: var(--c-neg); }
+.bignum.md .num { font-size: 220px; } .bignum.md .unit { font-size: 96px; }
+
+.chart-title { font-size: 32px; font-weight: 900; margin-top: 8px; }
+.chart-sub   { font-size: 24px; color: var(--ink-2); margin-top: 4px; }
+
+.hbars { display: grid; row-gap: 28px; margin-top: 32px; }
+.hb { display: grid; grid-template-columns: 300px 1fr 160px; column-gap: 24px; align-items: center; }
+.hb .lb  { font-size: 30px; font-weight: 700; line-height: 1.25; }
+.hb .lb small { display: block; font-size: 22px; font-weight: 400; color: var(--ink-2); }
+.hb .track { position: relative; height: 24px; border-left: 1px solid var(--ink-2); }
+.hb .track i { position: absolute; left: 0; top: 0; bottom: 0; width: calc(var(--v) * 1%);
+               background: var(--c-focus); border-radius: 0 4px 4px 0; }
+.hb.base .track i { background: var(--c-base); }
+.hb.neg  .track i { background: var(--c-neg); }
+.hb .val { font-size: 40px; font-weight: 900; font-variant-numeric: tabular-nums; }
+.hb.neg .val { color: var(--c-neg); }
+.hb.base .val { color: var(--ink-2); }
+
+svg.chart { display: block; width: 100%; height: auto; overflow: visible; font-family: var(--sans); }
+svg.chart .c-grid { stroke: var(--c-grid); stroke-width: 1; }
+svg.chart .c-axis { stroke: var(--ink-2); stroke-width: 1.5; }
+svg.chart .c-bar  { fill: var(--c-focus); }
+svg.chart .c-bar.base { fill: var(--c-base); }
+svg.chart .c-bar.neg  { fill: var(--c-neg); }
+svg.chart .c-line { fill: none; stroke: var(--c-focus); stroke-width: 4; stroke-linecap: round; stroke-linejoin: round; }
+svg.chart .c-line.base { stroke: var(--c-base); }
+svg.chart .c-area { fill: var(--c-focus); opacity: .10; }
+svg.chart .c-dot  { fill: var(--c-focus); stroke: var(--paper); stroke-width: 3; }
+svg.chart .c-lab  { font-size: 26px; font-weight: 700; fill: var(--ink); }
+svg.chart .c-lab.dim { fill: var(--ink-2); font-weight: 500; }
+svg.chart .c-val  { font-size: 44px; font-weight: 900; fill: var(--ink); font-variant-numeric: tabular-nums; }
+svg.chart .c-val.neg { fill: var(--c-neg); }
+svg.chart .c-val.dim { fill: var(--ink-2); }
+svg.chart .c-tick { font-size: 20px; fill: var(--ink-2); }
+
+.charts2 { display: grid; grid-template-columns: repeat(2, 1fr); column-gap: 96px; margin-top: 48px; }
+.charts2 > figure { border-top: 4px solid var(--ink); padding-top: 20px; }
+.charts2 figcaption.take { font-size: 30px; font-weight: 700; margin-top: 20px; line-height: 1.4; }
+
+.vs { display: grid; grid-template-columns: 1fr 120px 1fr; align-items: stretch; margin-top: 56px; }
+.vs-l, .vs-r { border-top: 6px solid var(--ink); padding-top: 24px; }
+.vs-l.dim { border-top-color: var(--c-base); }
+.vs-mid { display: grid; place-items: center; font-size: 40px; font-weight: 900; color: var(--ink-2); }
+.vs .tag { font-size: 24px; font-weight: 700; color: var(--ink-2); }
+.vs .hd  { font-size: 52px; font-weight: 900; line-height: 1.25; margin-top: 12px; }
+.vs .arrow-up::before   { content: "▲ "; }
+.vs .arrow-down::before { content: "▼ "; color: var(--c-neg); }
+.vs p { font-size: 30px; line-height: 1.5; margin-top: 16px; }
+
+.take { font-size: 40px; font-weight: 900; line-height: 1.35; margin-top: 40px; }
+.take.small { font-size: 32px; }
+
+/* ---------- 4. 照片佔位框 ----------
+   <figure class="photo" style="height:560px"><figcaption>
+     【待補照片：桑妮疫情期間在家自學的書桌＋建議來源：桑妮本人（★）】</figcaption></figure>
+   .photo.full = 滿版背景（D1 停頓頁），文字壓在上面要加 .on-photo */
+.photo {
+  position: relative; display: grid; place-items: center; text-align: center;
+  background: repeating-linear-gradient(135deg, #EFEAE0 0 18px, #F5F1E9 18px 36px);
+  border: 2px dashed #B9B1A3; border-radius: 6px; padding: 32px; min-height: 240px;
+}
+.photo figcaption { font-size: 26px; line-height: 1.5; color: var(--ink-2); max-width: 90%; }
+.photo figcaption b { color: var(--ink); }
+.photo.star::after { content: "★ 只有講者有"; position: absolute; top: 12px; right: 16px;
+                     font-size: 20px; font-weight: 700; color: var(--signal); }
+.photo.full { position: absolute; inset: 0; border: 0; border-radius: 0; z-index: 0; align-items: end; padding-bottom: 260px; }
+.photo.full ~ .band, .photo.full ~ .frame { z-index: 1; }
+.split { display: grid; grid-template-columns: 7fr 5fr; column-gap: 72px; margin-top: 64px; align-items: start; }
+.split.rev { grid-template-columns: 5fr 7fr; }
+
+/* ---------- 5. 出處頁腳（固定位置；有「換你了」時自動上移） ---------- */
+.src-foot { position: absolute; left: var(--m); right: var(--m); bottom: 40px;
+            font-size: 20px; color: var(--ink-2); line-height: 1.4; }
+.src-foot b { color: var(--ink); font-weight: 700; }
+body:has(.turn) .src-foot { bottom: 224px; }
+
+/* ---------- 6. 道術法器對照表 ----------
+   <div class="layers4"><div class="L dao"><b>道</b><h3>…</h3><p>…</p><span class="q">Q4</span></div>…</div> */
+.layers4 { display: grid; grid-template-columns: repeat(4, 1fr); column-gap: var(--g); margin-top: 56px; }
+.layers4 .L { border-top: 10px solid var(--ink); padding: 24px 8px 0 0; }
+.layers4 .L > b { font-family: var(--serif); font-size: 96px; font-weight: 900; line-height: 1; display: block; }
+.layers4 .L .def { font-size: 22px; color: var(--ink-2); margin-top: 8px; }
+.layers4 .L h3 { font-size: 34px; font-weight: 900; line-height: 1.3; margin-top: 24px; }
+.layers4 .L p { font-size: 26px; line-height: 1.5; margin-top: 16px; color: var(--ink-2); }
+.layers4 .L .q { display: inline-block; margin-top: 24px; font-size: 22px; font-weight: 700; padding: 4px 12px; border: 1.5px solid currentColor; border-radius: 3px; }
+.layers4 .dao { border-top-color: var(--dao); } .layers4 .dao > b, .layers4 .dao .q { color: var(--dao); }
+.layers4 .shu { border-top-color: var(--shu); } .layers4 .shu > b, .layers4 .shu .q { color: var(--shu); }
+.layers4 .fa  { border-top-color: var(--fa); }  .layers4 .fa > b,  .layers4 .fa .q  { color: var(--fa); }
+.layers4 .qi  { border-top-color: var(--qi); }  .layers4 .qi > b,  .layers4 .qi .q  { color: var(--qi); }
+.core-line { font-size: 36px; font-weight: 900; margin-top: 48px; padding-top: 24px; border-top: 2px solid var(--ink); }
+.core-line span { color: var(--ink-2); font-weight: 500; }
+
+/* 待桑妮填：整塊佔位 */
+.todo-block { border: 2px dashed var(--signal); border-radius: 6px; padding: 32px 40px; font-size: 32px; color: var(--ink-2); line-height: 1.5; }
+.todo-block b { color: var(--signal); }
+
+/* ---------- 7. 數據頁＝圖表＋原文引述（講者規定：每個數據頁都要有） ----------
+   講者要求：只寫一個大數字說服力很低。數據頁一律「圖表（趨勢或對比）＋來源原文關鍵句」。
+   .bignum 只能當圖表裡的輔助標註，不可單獨成頁（不再使用 D2 單一大數字頁型）。
+   版型 A（一張圖）：
+   <div class="dq"><figure class="dq-chart">…svg…</figure>
+     <blockquote class="cite"><p class="en">"…"</p><p class="zh">「…」</p>
+       <footer>作者／機構，年份，頁碼或時間碼 <span class="q-tag">原文</span></footer></blockquote></div>
+   版型 B（兩張圖）：.charts2 的每個 figure 底下放 <blockquote class="cite sm">。
+   中文原文只寫 .zh，不用 .en。 */
+.dq { display: grid; grid-template-columns: 7fr 5fr; column-gap: 80px; margin-top: 48px; align-items: start; }
+.dq.wide { grid-template-columns: 8fr 4fr; }
+.dq-chart { border-top: 4px solid var(--ink); padding-top: 20px; }
+.cite { border-left: 6px solid var(--ink); padding: 8px 0 8px 32px; margin: 0; }
+.cite .en { font-size: 28px; line-height: 1.45; color: var(--ink-2); font-style: italic; }
+.cite .zh { font-family: var(--serif); font-size: 40px; font-weight: 900; line-height: 1.4; margin-top: 16px; }
+.cite .en + .zh { margin-top: 20px; }
+.cite footer { font-size: 22px; color: var(--ink-2); margin-top: 20px; display: flex; flex-wrap: wrap; gap: 12px; align-items: center; }
+.cite.sm { margin-top: 20px; padding-left: 20px; border-left-width: 4px; }
+.cite.sm .en { font-size: 22px; }
+.cite.sm .zh { font-size: 28px; margin-top: 8px; }
+.cite.sm footer { font-size: 18px; margin-top: 10px; }
+/* 斜率圖（兩個時間點）：兩端直接標值與時間，中間一條線；下降的線用 .neg */
+svg.chart .c-line.neg { stroke: var(--c-neg); }
+svg.chart .c-dot.neg  { fill: var(--c-neg); }
+svg.chart .c-ref { stroke: var(--ink-2); stroke-width: 2; stroke-dasharray: 8 8; }  /* 0 線或對照組參考線 */
+/* 2×2 設計圖（P5 這類沒有可畫數值、只有結論的實驗）：格子裡寫條件，用 ≈ 連結 */
+.grid22 { display: grid; grid-template-columns: 160px 1fr 1fr; grid-template-rows: 60px 1fr 1fr; gap: 12px; }
+.grid22 > div { display: grid; place-items: center; text-align: center; font-size: 28px; font-weight: 700; }
+.grid22 .cell { border: 2px solid var(--rule); border-radius: 6px; min-height: 150px; background: var(--paper); }
+.grid22 .cell.hl { border-color: var(--ink); border-width: 4px; }
+.grid22 .hd { font-size: 22px; color: var(--ink-2); }
+/* 有「換你了」色帶時，四層對照表改用 .compact，內容要在 y=850 以上結束 */
+.layers4.compact { margin-top: 36px; }
+.layers4.compact .L > b { font-size: 72px; }
+.layers4.compact .L h3 { font-size: 30px; margin-top: 16px; }
+.layers4.compact .L p { font-size: 24px; margin-top: 8px; }
+.layers4.compact .L .q { margin-top: 12px; font-size: 20px; }
+.layers4.compact + .core-line { margin-top: 28px; padding-top: 16px; font-size: 32px; }
+
+/* 數據頁標題前的研究說明：誰、研究了什麼 */
+.lead-src { display:block; font-size:28px; font-weight:700; color:var(--ink-2); line-height:1.3; margin-bottom:10px; letter-spacing:.01em; }
+.h:has(.lead-src) { margin-top:40px; }

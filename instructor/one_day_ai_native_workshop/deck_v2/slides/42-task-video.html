@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html lang="zh-Hant">
+<head>
+<meta charset="UTF-8">
+<title>P42｜專案二：把圖靈獎得主 Bengio 的 20 分鐘訪談，剪成 60 秒中文字幕短影片</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Noto+Sans+TC:wght@400;500;700;900&family=Noto+Serif+TC:wght@700;900&family=JetBrains+Mono:wght@400;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="../shared/tokens.css">
+<style>
+.band { z-index:2; }
+.lit { display:inline-block; font-size:20px; font-weight:700; padding:2px 10px; border:1.5px solid var(--shu); color:var(--shu); border-radius:3px; margin-right:8px; }
+.tc { display:grid; grid-template-columns:150px 1fr; align-items:baseline; border-top:2px solid var(--ink); padding:14px 0; }
+.tc span { font-size:24px; font-weight:700; color:var(--ink-2); }
+.tc b { font-size:34px; font-weight:900; line-height:1.35; }
+.flow6 { display:flex; align-items:center; gap:12px; margin-top:24px; font-size:28px; font-weight:900; }
+.flow6 span { background:var(--box); padding:10px 16px; border-radius:4px; white-space:nowrap; }
+.flow6 i { font-style:normal; color:var(--ink-2); }
+.sec60 { display:flex; gap:4px; margin-top:32px; }
+.sec60 > div { background:var(--ink); color:var(--paper); padding:12px 12px; font-size:22px; line-height:1.3; min-height:96px; overflow:hidden; }
+.sec60 > div:nth-child(2), .sec60 > div:nth-child(4) { background:var(--ink-2); }
+.sec60 b { display:block; font-size:24px; font-weight:900; white-space:nowrap; }
+.sec60 > div:first-child { flex:0 0 112px !important; }
+.sec60 > div { font-size:24px; min-height:110px; }
+.lg { height:1.1em; vertical-align:-0.18em; margin-right:.25em; }
+</style>
+</head>
+<!-- notes: （桌上發 A5 紙卡。）我為什麼挑 Bengio？他是圖靈獎得主，這段是他和 MILA 的學生討論研究，學界和業界剛好在這裡交會，授權也乾淨。六個步驟裡，真正花時間的是「選一個觀點」和「找金句」。下面那條長條，比例就是秒數比例。「前 3 秒定生死」是業界的經驗法則，不是研究，這點我先講清楚。完整步驟都在課程寶典，跟不上的可以回去看。你可能以為，剪片最難的是剪。不是。（做法筆記就是之前說的 lesson。） -->
+<body data-density="D3" data-layer="法">
+  <header class="band"><div class="seg"><b>E</b>法｜專案二：剪短影片</div><div class="quest">Q2　AI 都會做了，人還要會什麼？</div><div class="layer" data-on="法"><span>道</span><span>術</span><span>法</span><span>器</span></div><div class="map"><span>A</span><span>B</span><span>C</span><span>D</span><span class="on">E</span><span>F</span><span>G</span></div></header>
+  <main class="frame">
+    <h1 class="h small" style="margin-top:48px">專案二：把圖靈獎得主 Bengio 的 20 分鐘訪談，<br>剪成 60 秒中文字幕短影片</h1>
+    <div style="display:grid;grid-template-columns:8fr 4fr;column-gap:48px;margin-top:28px;align-items:start">
+      <div>
+        <div class="tc"><span>交付</span><b>60 秒影片＋出處＋第二份做法筆記</b></div>
+        <div class="tc"><span>完成標準</span><b>靜音也看得懂 · 前 3 秒抓住人 · 不扭曲原意 · 附出處</b></div>
+        <div class="flow6"><span>看懂</span><i>→</i><span>選一個觀點</span><i>→</i><span>找金句</span><i>→</i><span>排結構</span><i>→</i><span>剪</span><i>→</i><span>驗收</span></div>
+        <div class="sec60"><div style="flex:3"><b>0–3 秒</b>鉤子</div><div style="flex:12"><b>3–15</b>背景</div><div style="flex:35"><b>15–50</b>觀點與金句</div><div style="flex:10"><b>50–60</b>收尾＋出處</div></div>
+      </div>
+      <figure class="photo" style="height:470px"><figcaption>【待補截圖：<b>Bengio 訪談影片的一格畫面</b>＋來源：<img class="lg" src="../assets/logos/wikimedia-commons.svg" alt="Wikimedia Commons">Wikimedia Commons，VPRO《The Mind of the Universe》，CC BY-SA 3.0 NL（標作者與授權）】</figcaption></figure>
+    </div>
+  </main>
+  <p class="src-foot">商標屬各公司所有，僅供識別｜素材：Yoshua Bengio Extra Footage 1: Brainstorm with students，VPRO – The Mind of the Universe，CC BY-SA 3.0 NL</p>
+</body>
+</html>

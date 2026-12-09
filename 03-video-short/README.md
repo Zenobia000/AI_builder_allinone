@@ -202,8 +202,8 @@ Claude 會寫 ffmpeg 指令。你不用背指令，但要看得懂它說「這�
 
 | 狀況 | 怎麼辦 |
 |---|---|
-| 打 `ffmpeg` 說找不到指令 | 剛裝完的話，把終端機和 VS Code **整個關掉再開**。還是不行就看 [00-setup](../00-setup/) |
-| 打 `python` 跳出 Microsoft Store | 今天用不到 Python，可以先不管。課後要用再看 00-setup |
+| 打 `ffmpeg` 說找不到指令 | 剛裝完的話，把終端機和 VS Code **整個關掉再開**。還是不行就把錯誤訊息貼給 Claude，請它用白話教你修 |
+| 打 `python` 跳出 Microsoft Store | 今天用不到 Python，可以先不管。課後要用再請 Claude 幫你裝 |
 | 字幕燒不進去，錯誤訊息裡有 `subtitles` 或路徑 | 確認指令是在 `C:\shorts` 裡執行，用 `subtitles=zh.srt` 相對路徑 |
 | 字幕變成方塊或亂碼 | 跟 Claude 說「字型改用 Microsoft JhengHei」，並確認 `zh.srt` 是 UTF-8 編碼 |
 | 人臉被切掉 | 回到步驟 7，用「模糊背景＋原畫面置中」，不要用置中裁切 |
