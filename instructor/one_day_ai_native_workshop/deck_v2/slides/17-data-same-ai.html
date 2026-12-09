@@ -10,10 +10,18 @@
 <style>
 .fx { display:grid; grid-template-columns: 1140px 1fr; column-gap:56px; margin-top:32px; align-items:start; }
 .fx figure { margin:0; }
-.fx .imgbox { position:relative; }
-.fx figure img { width:100%; display:block; border-radius:12px; }
-.fx .hl { position:absolute; border:5px solid var(--signal); border-radius:10px; }
-.fx figcaption { font-size:20px; color:var(--ink-2); margin-top:10px; }
+.ch { background:#fff; border-radius:12px; padding:26px 34px 22px; }
+.ch h3 { font-size:26px; font-weight:900; margin:0 0 12px; }
+.ch h3 small { font-size:20px; font-weight:400; color:var(--ink-2); margin-left:10px; }
+.row { display:grid; grid-template-columns: 330px 1fr; align-items:center; column-gap:16px; margin:9px 0; }
+.row .lab { font-size:23px; font-weight:700; text-align:right; line-height:1.2; }
+.row .bar { height:34px; border-radius:6px; position:relative; }
+.row .bar i { position:absolute; left:calc(100% + 10px); top:50%; transform:translateY(-50%); font-style:normal; font-size:26px; font-weight:900; white-space:nowrap; }
+.good .bar { background:var(--shu); } .good .bar i { color:var(--shu); }
+.bad .bar { background:var(--signal); } .bad .bar i { color:var(--signal); }
+.mid .bar { background:#b9b4a8; } .mid .bar i { color:var(--ink-2); }
+.grp { font-size:20px; font-weight:700; color:var(--ink-2); margin:14px 0 2px 346px; }
+.sep { border-top:1px solid var(--rule); margin:16px 0 12px; }
 .fx .k { display:grid; grid-template-columns: 170px 1fr; align-items:baseline; padding:10px 0; border-bottom:1px solid var(--rule); }
 .fx .k b { font-size:46px; font-weight:900; line-height:1; }
 .fx .k span { font-size:28px; font-weight:700; }
@@ -27,26 +35,39 @@
 img.lg { height:1.1em; vertical-align:-0.18em; margin-right:.25em; }
 </style>
 </head>
-<!-- notes: （4 分鐘。） 我先問：「用 AI 寫作業的人，考試會比較好，還是比較差？」再翻圖。這張是 Anthropic 2026 年 1 月自己發表的原圖：52 位（多半資淺）的工程師隨機分兩組，學一個沒用過的 Python 套件，做完再考試。我先指橘框：藍點是 AI 組，平均約 50 分；橘點是沒用 AI 的組，約 65 分。左邊那格是完成時間，兩組差不多，AI 沒讓他們快多少。再看右半邊：同樣用 AI，「先讓 AI 生成，再追問理解」的人 86 分，全部丟給 AI 的人 39 分，一路叫 AI 修 bug 的人 24 分。用法不同，結果相反。右邊是另一個研究：Bastani 在 PNAS 2025 發表，近千名高中生學數學，都和沒用 AI 的對照組比：直接給答案的一般版 GPT，練習時好 48%，拿掉 AI 考試反而差 17%；只給提示的家教版，練習時好 127%，考試沒有變差。我提醒自己幾件事，不放上畫面：Anthropic 的部落格文字寫手寫組 67%，但原圖和論文（4.15 分差、27 分滿分，約 15.4 個百分點）對應約 65%，我以原圖為準；右半邊每種用法只有 2 到 7 人，是質性分群，不是因果；Bastani 是土耳其一所高中的實驗。講完我接自己的故事。（Shen &amp; Tamkin, Anthropic, 2026-01-29；Bastani et al., PNAS, 2025） 高中生實驗刊在美國國家科學院院刊（PNAS）；工程師那組是隨機對照實驗（RCT）。 -->
+<!-- notes: （4 分鐘。） 我先問：「用 AI 寫作業的人，考試會比較好，還是比較差？」再翻圖。這張是 Anthropic 2026 年 1 月自己發表的原圖：52 位（多半資淺）的工程師隨機分兩組，學一個沒用過的 Python 套件，做完再考試。畫面是我依原圖重繪的長條圖（原圖有 p 值與誤差線，一般觀眾不易讀）。原圖中藍點是 AI 組，平均約 50 分；橘點是沒用 AI 的組，約 65 分。左邊那格是完成時間，兩組差不多，AI 沒讓他們快多少。再看右半邊：同樣用 AI，「先讓 AI 生成，再追問理解」的人 86 分，全部丟給 AI 的人 39 分，一路叫 AI 修 bug 的人 24 分。用法不同，結果相反。右邊是另一個研究：Bastani 在 PNAS 2025 發表，近千名高中生學數學，都和沒用 AI 的對照組比：直接給答案的一般版 GPT，練習時好 48%，拿掉 AI 考試反而差 17%；只給提示的家教版，練習時好 127%，考試沒有變差。我提醒自己幾件事，不放上畫面：Anthropic 的部落格文字寫手寫組 67%，但原圖和論文（4.15 分差、27 分滿分，約 15.4 個百分點）對應約 65%，我以原圖為準；右半邊每種用法只有 2 到 7 人，是質性分群，不是因果；Bastani 是土耳其一所高中的實驗。講完我接自己的故事。（Shen &amp; Tamkin, Anthropic, 2026-01-29；Bastani et al., PNAS, 2025） 高中生實驗刊在美國國家科學院院刊（PNAS）；工程師那組是隨機對照實驗（RCT）。 -->
 <body data-density="D3" data-layer="術">
   <header class="band"><div class="seg"><b>C</b>術｜放大倍率從哪來</div><div class="quest">Q1　天天用 AI，為什麼業界說你不會用？</div><div class="layer" data-on="術"><span>道</span><span>術</span><span>法</span><span>器</span></div><div class="map"><span>A</span><span>B</span><span class="on">C</span><span>D</span><span>E</span><span>F</span><span>G</span></div></header>
   <main class="frame">
     <h1 class="h small"><span class="lead-src">Anthropic 52 位工程師的隨機分組實驗，與近千名高中生的實驗</span>同一個 AI，用法不同，結果相反</h1>
     <div class="fx">
       <figure>
-        <div class="imgbox"><img src="../assets/anthropic-coding-skills-quiz.png" alt="Anthropic 原圖：AI 組測驗約 50%，不用 AI 組約 65%；用 AI 的方式不同，分數從 24% 到 86%">
-        <div class="hl" style="left:21%;width:20%;top:14%;height:84%"></div></div>
-        <figcaption>原圖：How AI assistance impacts coding speed and skill formation｜52 位工程師隨機分組，2026 年 1 月</figcaption>
+        <div class="ch">
+          <h3>學完一套新工具後的測驗<small>滿分 100</small></h3>
+          <div class="row mid"><span class="lab">沒用 AI 的組</span><div class="bar" style="width:51%"><i>65 分</i></div></div>
+          <div class="row bad"><span class="lab">用 AI 的組</span><div class="bar" style="width:39%"><i>50 分</i></div></div>
+          <div class="sep"></div>
+          <h3>同樣用 AI，差在怎麼用</h3>
+          <p class="grp">自己動腦，讓 AI 幫忙</p>
+          <div class="row good"><span class="lab">AI 先寫，我追問到懂</span><div class="bar" style="width:67%"><i>86 分</i></div></div>
+          <div class="row good"><span class="lab">邊寫邊請 AI 解釋</span><div class="bar" style="width:53%"><i>68 分</i></div></div>
+          <div class="row good"><span class="lab">只問觀念，程式自己寫</span><div class="bar" style="width:51%"><i>65 分</i></div></div>
+          <p class="grp">把腦袋交給 AI</p>
+          <div class="row bad"><span class="lab">整個任務丟給 AI</span><div class="bar" style="width:30%"><i>39 分</i></div></div>
+          <div class="row bad"><span class="lab">越用越依賴</span><div class="bar" style="width:27%"><i>35 分</i></div></div>
+          <div class="row bad"><span class="lab">出錯就叫 AI 修</span><div class="bar" style="width:19%"><i>24 分</i></div></div>
+        </div>
+        <figcaption>依 Anthropic 原文附圖重繪｜52 位工程師隨機分兩組，2026 年 1 月</figcaption>
       </figure>
       <div>
-        <div class="k on"><b>50%</b><span>AI 組測驗分數<small>不用 AI 組約 65%｜工程師</small></span></div>
-        <div class="k on"><b>−17%</b><span>一般版 <img class="lg" src="../assets/logos/openai.svg" alt="OpenAI GPT">GPT：考試<small>直接給答案，拿掉 AI 後｜高中生</small></span></div>
-        <div class="k dim"><b>持平</b><span>家教版 GPT：考試<small>只給提示；練習時 +127%</small></span></div>
+        <div class="k on"><b>−15</b><span>工程師：用 AI 反而少 15 分<small>完成時間也沒有比較快</small></span></div>
+        <div class="k on"><b>−17%</b><span>直接給答案的 <img class="lg" src="../assets/logos/openai.svg" alt="OpenAI GPT">GPT<small>高中生：拿掉 AI 考試，比沒用過的同學差</small></span></div>
+        <div class="k dim"><b>持平</b><span>只給提示的家教版<small>高中生：考試不輸人；練習時進步一倍多</small></span></div>
         <blockquote class="cite"><p class="en">"when access is subsequently taken away, students actually perform worse than those who never had access"</p><p class="zh">「之後拿掉 AI，學生反而比<br>從沒用過的人考得差。」</p></blockquote>
         <p class="end">答案可以給 AI，<br>理解我自己留。</p>
       </div>
     </div>
   </main>
-  <p class="src-foot">商標屬各公司所有，僅供識別｜來源：Anthropic〈How AI assistance impacts the formation of coding skills〉，2026（圖為原文附圖）｜Bastani et al.，<i>PNAS</i>，2025</p>
+  <p class="src-foot">商標屬各公司所有，僅供識別｜來源：Anthropic〈How AI assistance impacts the formation of coding skills〉，2026（圖依原文附圖重繪）｜Bastani et al.，<i>PNAS</i>，2025</p>
 </body>
 </html>
