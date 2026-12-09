@@ -1,0 +1,176 @@
+<!DOCTYPE html>
+<html lang="zh-Hant">
+<head>
+<meta charset="utf-8">
+<title>AI Builder 一日工作坊｜海報</title>
+<style>
+  @page { size: 210mm 297mm; margin: 0; }
+  :root {
+    --navy: #1147B8; --navy-d: #0B2F80; --ink: #1B2440; --muted: #5A6480;
+    --orange: #F59A23; --orange-l: #FFF1DE; --bg: #F3F8FC; --card: #FFFFFF; --line: #DCE6F4;
+  }
+  * { box-sizing: border-box; margin: 0; padding: 0; }
+  html, body { width: 794px; height: 1123px; overflow: hidden; }
+  .page { position: relative; width: 794px; height: 1123px; overflow: hidden; }
+  body {
+    font-family: "Noto Sans CJK TC", "Noto Sans TC", sans-serif; color: var(--ink);
+    background: var(--bg); position: relative; overflow: hidden;
+    -webkit-print-color-adjust: exact; print-color-adjust: exact;
+  }
+  .deco { position: absolute; border-radius: 50%; pointer-events: none; }
+  .ring1 { width: 620px; height: 620px; right: -230px; top: -170px; border: 2px solid #C9DCF5; background: #E6F0FB; }
+  .ring2 { width: 380px; height: 380px; left: -190px; bottom: 130px; background: #FDEBD3; opacity: .55; }
+  .dot1 { width: 16px; height: 16px; background: var(--orange); left: 446px; top: 122px; }
+  .dot2 { width: 10px; height: 10px; background: #3B8BEB; left: 432px; top: 334px; }
+
+  .wrap { position: relative; padding: 34px 40px 0; height: 100%; }
+
+  header { display: flex; align-items: center; justify-content: space-between; }
+  .logos { display: flex; align-items: center; gap: 14px; }
+  .logos img.tku { height: 40px; }
+  .logos img.fdn { height: 62px; }
+  .fdn-name { font-size: 15px; font-weight: 700; line-height: 1.35; color: var(--ink); }
+  .badge { background: var(--orange); color: #fff; font-weight: 800; font-size: 16px;
+           padding: 9px 18px; border-radius: 999px; letter-spacing: .5px; }
+
+  .hero { display: flex; margin-top: 22px; }
+  .hero-l { width: 470px; position: relative; z-index: 2; }
+  .pill { display: inline-block; border: 2px solid var(--navy); color: var(--navy); font-weight: 800;
+          font-size: 16px; padding: 6px 16px; border-radius: 999px; background: #fff; }
+  .series { margin-top: 16px; font-size: 30px; font-weight: 900; color: var(--navy); letter-spacing: .5px; }
+  h1 { margin-top: 4px; font-size: 54px; line-height: 1.16; font-weight: 900; color: var(--navy-d); letter-spacing: 1px; }
+  h1 .ai { color: var(--navy); }
+  .sub { margin-top: 12px; font-size: 30px; font-weight: 900; color: var(--ink); }
+  .sub em { font-style: normal; color: var(--orange); font-size: 40px; }
+  .tags { margin-top: 16px; display: flex; gap: 8px; }
+  .tags span { background: var(--navy); color: #fff; font-size: 14.5px; font-weight: 700;
+               padding: 7px 13px; border-radius: 8px; }
+
+  .hero-r { position: absolute; right: 30px; top: 96px; width: 272px; z-index: 1; }
+  .photo { width: 236px; height: 236px; border-radius: 50%; overflow: hidden; margin: 0 auto;
+           background: #D6E7FB; border: 6px solid #fff; box-shadow: 0 6px 18px rgba(17,71,184,.15); }
+  .photo img { width: 100%; height: 100%; object-fit: cover; object-position: center 20%; }
+  .tcard { position: relative; margin-top: -26px; background: #fff; border-radius: 14px; padding: 13px 15px 12px;
+           box-shadow: 0 6px 18px rgba(17,71,184,.13); border-left: 5px solid var(--orange); }
+  .tcard .role { font-size: 12px; font-weight: 700; color: var(--orange); }
+  .tcard .name { font-size: 21px; font-weight: 900; color: var(--navy-d); }
+  .tcard .name small { font-size: 13px; font-weight: 700; color: var(--navy); margin-left: 4px; }
+  .tcard .t1 { margin-top: 3px; font-size: 12px; white-space: nowrap; font-weight: 700; color: var(--navy); }
+  .tcard .t2 { font-size: 12px; color: var(--muted); line-height: 1.5; }
+
+  h2 { display: flex; align-items: center; gap: 10px; font-size: 21px; font-weight: 900; color: var(--ink); }
+  h2::before { content: ""; width: 6px; height: 22px; background: var(--orange); border-radius: 3px; }
+
+  .made { margin-top: 18px; }
+  .grid4 { margin-top: 10px; display: grid; grid-template-columns: 1fr 1fr; gap: 9px; }
+  .item { display: flex; gap: 12px; align-items: center; background: var(--card); border-radius: 12px;
+          padding: 10px 14px; box-shadow: 0 2px 8px rgba(17,71,184,.07); }
+  .ico { flex: none; width: 42px; height: 42px; border-radius: 10px; display: grid; place-items: center; }
+  .ico svg { width: 24px; height: 24px; }
+  .b { background: #E3EDFC; color: var(--navy); } .o { background: var(--orange-l); color: #E07E00; }
+  .item .k { font-size: 16.5px; font-weight: 900; color: var(--ink); }
+  .item .k b { color: var(--navy); font-size: 19px; }
+  .item .d { font-size: 12.5px; color: var(--muted); margin-top: 1px; line-height: 1.45; }
+
+  .qs { margin-top: 14px; }
+  .grid3 { margin-top: 10px; display: grid; grid-template-columns: repeat(3, 1fr); gap: 10px; }
+  .q { background: var(--navy); color: #fff; border-radius: 12px; padding: 12px 14px; min-height: 78px; }
+  .q .n { font-size: 15px; font-weight: 900; color: #FFC777; }
+  .q .t { margin-top: 3px; font-size: 14.5px; font-weight: 700; line-height: 1.45; }
+
+  .slogan { margin-top: 12px; text-align: center; font-size: 25px; font-weight: 900; color: var(--navy-d);
+            background: linear-gradient(90deg, #FFF1DE, #FFE2B8 50%, #FFF1DE); border-radius: 12px; padding: 7px 0; letter-spacing: 1px; }
+  .slogan span { color: #E07E00; }
+
+  .info { margin-top: 12px; display: flex; gap: 16px; background: #fff; border-radius: 14px; padding: 12px 18px;
+          box-shadow: 0 2px 10px rgba(17,71,184,.08); border: 1px solid var(--line); }
+  .info dl { flex: 1; display: grid; grid-template-columns: 78px 1fr; row-gap: 5px; font-size: 14.5px; }
+  .info dt { color: var(--navy); font-weight: 700; display: flex; align-items: center; gap: 6px; }
+  .info dt::before { content: ""; width: 7px; height: 7px; border-radius: 50%; background: var(--orange); }
+  .info dd { font-weight: 700; color: var(--ink); }
+  .info dd .big { font-size: 16.5px; font-weight: 900; }
+  .qr { width: 108px; text-align: center; }
+  .qr .box { width: 108px; height: 108px; border: 2px dashed #9DB6DC; border-radius: 10px; display: grid;
+             place-items: center; font-size: 13px; color: var(--muted); background: #F7FAFE; }
+  .qr .cap { margin-top: 6px; font-size: 13px; font-weight: 900; color: var(--navy); }
+
+  footer { position: absolute; left: 40px; right: 40px; bottom: 16px; font-size: 14px; color: var(--ink);
+           border-top: 1px solid var(--line); padding-top: 10px; }
+  footer b { color: var(--navy); margin-right: 8px; }
+</style>
+</head>
+<body>
+<div class="page">
+  <div class="deco ring1"></div><div class="deco ring2"></div>
+  <div class="deco dot1"></div><div class="deco dot2"></div>
+
+  <div class="wrap">
+    <header>
+      <div class="logos">
+        <img class="tku" src="assets/logo_tku_econ.png" alt="淡江經濟">
+        <img class="fdn" src="assets/logo_foundation.png" alt="教育興革文教基金會">
+        <div class="fdn-name">財團法人<br>教育興革文教基金會</div>
+      </div>
+      <div class="badge">免費報名・限額 30 名</div>
+    </header>
+
+    <section class="hero">
+      <div class="hero-l">
+        <span class="pill">別再只會問 ChatGPT！</span>
+        <div class="series">AI Builder 一日工作坊</div>
+        <h1>不會寫程式<br>也能帶 <span class="ai">AI</span> 做事</h1>
+        <div class="sub">成為 <em>1%</em> 的超級強者</div>
+        <div class="tags"><span>6 小時導論</span><span>任何科系都可以</span><span>頒發結訓證書</span></div>
+      </div>
+      <div class="hero-r">
+        <div class="photo"><img src="assets/headshot.png" alt="翁維揚老師"></div>
+        <div class="tcard">
+          <div class="role">講師</div>
+          <div class="name">翁維揚 老師<small>Sunny</small></div>
+          <div class="t1">台達電子資料科學家／AI 架構師</div>
+          <div class="t2">知名外商半導體 RD<br>上市企業資料科學家<br>上市櫃企業內訓講師<br>台大電子工程研究所畢</div>
+        </div>
+      </div>
+    </section>
+
+    <section class="made">
+      <h2>上完可以做出</h2>
+      <div class="grid4">
+        <div class="item"><div class="ico b"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="4" width="18" height="16" rx="2"/><path d="M3 9h18M7 6.5h.01M10 6.5h.01"/></svg></div>
+          <div><div class="k"><b>1</b> 個上線的網站</div><div class="d">替巷口小店做一頁網站，拿到能傳給朋友的網址</div></div></div>
+        <div class="item"><div class="ico o"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="6" y="2.5" width="12" height="19" rx="2"/><path d="M10.5 9.5v5l4-2.5z"/></svg></div>
+          <div><div class="k"><b>1</b> 支 60 秒短片</div><div class="d">把 20 分鐘英文訪談，剪成中文字幕直式短片</div></div></div>
+        <div class="item"><div class="ico o"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="5" cy="6" r="2.2"/><circle cx="19" cy="6" r="2.2"/><circle cx="5" cy="18" r="2.2"/><circle cx="19" cy="18" r="2.2"/><path d="M7.2 6h9.6M19 8.2v7.6M16.8 18H7.2"/></svg></div>
+          <div><div class="k"><b>4</b> 個帶 AI 做事的動作</div><div class="d">先想清楚 → 說清楚 → 自己檢查 → 存下來</div></div></div>
+        <div class="item"><div class="ico b"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M6 3h9l4 4v14H6z"/><path d="M15 3v4h4M9 12h7M9 16h5"/></svg></div>
+          <div><div class="k"><b>2</b> 份做法筆記</div><div class="d">把這次的做法存下來，換了工具也用得上</div></div></div>
+      </div>
+    </section>
+
+    <section class="qs">
+      <h2>一天，解開三個疑問</h2>
+      <div class="grid3">
+        <div class="q"><div class="n">Q1</div><div class="t">天天用 AI，<br>為什麼業界還說你不會用？</div></div>
+        <div class="q"><div class="n">Q2</div><div class="t">AI 都會做了，<br>人還要會什麼？</div></div>
+        <div class="q"><div class="n">Q3</div><div class="t">工具一直換，<br>今天學的會不會過期？</div></div>
+      </div>
+    </section>
+
+    <div class="slogan">AI 負責動手，<span>你負責判斷！</span></div>
+
+    <section class="info">
+      <dl>
+        <dt>活動時間</dt><dd><span class="big">2026/12/19（六）09:00–16:00</span></dd>
+        <dt>課程時數</dt><dd>6 小時（12:00–13:00 午餐休息）</dd>
+        <dt>活動地點</dt><dd>淡江大學商管大樓 B1012（電腦教室）</dd>
+        <dt>招生名額</dt><dd>限額 30 名學生，額滿為止</dd>
+        <dt>聯絡資訊</dt><dd>(02) 2621-5656 #3878 林老師</dd>
+      </dl>
+      <div class="qr"><div class="box">報名 QR Code</div><div class="cap">掃碼報名</div></div>
+    </section>
+
+    <footer><b>主辦單位</b>淡江大學經濟學系、財團法人教育興革文教基金會</footer>
+  </div>
+</div>
+</body>
+</html>
