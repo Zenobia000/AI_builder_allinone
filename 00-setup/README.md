@@ -13,11 +13,11 @@
 | 順序 | 做什麼 | 教學 |
 |---|---|---|
 | 1 | 裝 VS Code | [vscode.md](vscode.md) |
-| 2 | 裝 Claude Code、用老師給的帳號登入 | [claude-code.md](claude-code.md) |
+| 2 | 裝 Claude Code、用自己的 Claude Pro 帳號登入 | [claude-code.md](claude-code.md) |
 | 3 | 把下面的提示詞貼給 Claude，讓它裝好其他東西 | 本頁 |
 | 4 | 註冊 Netlify 帳號（做網站用，要你自己來） | 本頁最下面 |
 
-已經有 ChatGPT 帳號、想用 Codex 的同學：[codex.md](codex.md)（選讀）。
+**AI 帳號請自備**：Claude Pro 以上（用 Claude Code），或 ChatGPT Plus 以上（用 Codex），兩者都約每月 20 美金，擇一即可。已經有 ChatGPT 付費帳號的同學，第 2 步改看 [codex.md](codex.md)。下面的提示詞貼給 Codex 也一樣能用。
 
 ---
 
@@ -95,4 +95,4 @@ Netlify 是一個免費把網頁放上網路的服務。註冊帳號要你本人
 
 ## 一個提醒
 
-如果有人或網頁叫你貼一串 `sk-ant-` 或 `sk-` 開頭的密碼，**先停下來問老師**。這堂課用老師給的帳號登入，你不需要碰任何密碼。
+如果有人或網頁叫你貼一串 `sk-ant-` 或 `sk-` 開頭的密碼，**先停下來問老師**。這堂課用你自己的帳號在瀏覽器登入就好，不需要碰任何密碼，也不要把你的帳號密碼借給別人。

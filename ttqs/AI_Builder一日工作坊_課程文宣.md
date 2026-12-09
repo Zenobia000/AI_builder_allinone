@@ -105,9 +105,9 @@
 
 (5) 報名方式：請至淡江活動報名系統報名
 
-(6) 錄取後將以 Email 寄送課前準備信與課前問卷，內含 VS Code 與 Claude Code 的安裝教學（約 30 分鐘，附圖文說明）。
+(6) 錄取後將以 Email 寄送課前準備信與課前問卷，內含 VS Code 與 Claude Code（或 Codex）的安裝教學（約 30 分鐘，附圖文說明）。
 
-(7) 請自備筆記型電腦（Windows 或 Mac 皆可）。
+(7) 請自備筆記型電腦（Windows 或 Mac 皆可），並建議自備以下其中一個 AI 付費帳號：Claude Pro 以上（使用 Claude Code），或 ChatGPT Plus 以上（使用 Codex）。兩者皆約每月 20 美元，可上課前一個月再訂閱。
 
 (8) 完成全天課程者，頒發結訓證書。
 

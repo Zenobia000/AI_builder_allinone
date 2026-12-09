@@ -68,7 +68,7 @@ Cowork 也是 Anthropic 出的。它適合「交辦一件事」：你給它一�
 
 ### 這堂課用 Claude Code，因為
 
-- **課程幫你出錢。** Claude Code 沒有免費版，但上課用的是課程準備的帳號，你不用付錢。
+- **Pro 一個月約 20 美金，就是全套。** 檔案、AI 對話、紅綠標記和版本記錄都在同一個畫面。已經有 ChatGPT 付費帳號的同學，用 Codex 上課也可以。
 - **一個畫面全看到。** 左邊是檔案、中間是內容、右邊是 AI，改了哪裡也一眼看得出來。
 - **「把做法存成說明書」（Skill）這個方法，就是 Claude Code 這家公司發明的。** 現在各家都在用。
 - **我每天都在用它工作。** 課後想繼續學，可以看我寫的[教學系列](https://sunnydatascience.com/learn/series/claude-code-2026)。
@@ -79,7 +79,7 @@ Cowork 也是 Anthropic 出的。它適合「交辦一件事」：你給它一�
 
 這四件事，換成哪一個工具都一樣。工具明年可能就換了，這四件事不會。
 
-課後想用免費的工具繼續練習，可以試試 Codex：[codex.md](../00-setup/codex.md)。
+已經有 ChatGPT 付費帳號？用 Codex 上課也可以：[codex.md](../00-setup/codex.md)。
 
 ---
 

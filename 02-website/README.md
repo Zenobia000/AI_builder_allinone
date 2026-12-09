@@ -37,7 +37,7 @@
 
 ## 開始前要有
 
-- [ ] 已完成 `00-setup`：VS Code 和 Claude Code 擴充套件裝好，並且已經登入課堂的 Console 帳號。
+- [ ] 已完成 `00-setup`：VS Code 和 Claude Code（或 Codex）裝好，並且已經用自己的付費帳號登入。
 - [ ] 已經註冊 Netlify 帳號（用 Google 或 GitHub 登入就好）。**一定要課前註冊**，原因在步驟 6。
 - [ ] 一支手機，用來驗收。
 - [ ] 這個 repo 已經下載到電腦上。
@@ -45,7 +45,7 @@
 **打開練習資料夾：** 在 VS Code 選「檔案 → 開啟資料夾」，選 `02-website/starter/`。
 資料夾路徑（檔案在電腦裡的位置，例如 `D:\AIbuilder\02-website\starter`）裡最好**不要有中文和空白**，可以少掉很多奇怪的錯誤。
 
-**確認模型：** 打開 Claude 面板，輸入下面兩個指令，確認帳號是 Console、模型是 Sonnet。
+**確認模型：** 打開 Claude 面板，輸入下面兩個指令，確認已登入、模型是 Sonnet。
 
 ```
 /status
@@ -55,7 +55,7 @@
 /model
 ```
 
-`starter/.claude/settings.json` 已經幫你設好 `{"model": "sonnet"}`。如果顯示的不是 Sonnet，輸入 `/model sonnet`。課堂額度有限，用 Sonnet 就夠了。
+`starter/.claude/settings.json` 已經幫你設好 `{"model": "sonnet"}`。如果顯示的不是 Sonnet，輸入 `/model sonnet`。Pro 方案每 5 小時有使用上限，用 Sonnet 比較省，一整天才夠用。
 
 ---
 
@@ -264,6 +264,7 @@ AI 做完不等於做好。業界的人每天都在做這件事：看成品、�
 | 狀況 | 怎麼辦 |
 |---|---|
 | Claude 面板沒有回應，或顯示沒登入 | 輸入 `/status` 看帳號狀態。還是不行就舉手找助教，不要自己貼 key。 |
+| 顯示「已達使用上限」 | Pro 每 5 小時有上限。先打 `/model sonnet`，再跟隔壁同學一起看他的畫面，等上限重置。 |
 | 顯示的模型不是 Sonnet | 輸入 `/model sonnet`。 |
 | `/plugin install` 失敗 | 先確認網路正常，再試一次。也可以輸入 `/plugins` 用選單安裝。還是不行就舉手，先用步驟 3 的版本繼續往下做。 |
 | AI 自己編了店名、價格或故事 | 回它：「文案只能用 content/copy.md，請把你自己編的內容換掉，缺的地方標【待提供】。」 |

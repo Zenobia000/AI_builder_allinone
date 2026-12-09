@@ -1,7 +1,6 @@
 # 選讀：用 Codex 也可以
 
-> 上課用 Claude Code 就好，這份**不看也沒關係**。
-> 給已經有 ChatGPT 帳號、課後想試試看的同學。
+> 這堂課可以用 Claude Code，也可以用 Codex。**已經有 ChatGPT 付費帳號（Plus 以上）的同學，用這份就好**，不用另外訂閱 Claude。
 
 ## Codex 是什麼？
 
@@ -9,7 +8,7 @@ Codex 是 **ChatGPT 那家公司（OpenAI）** 出的 AI 助手，做的事跟 C
 
 就像 iPhone 和 Android：牌子不同，打電話、傳訊息、拍照都會。**今天學的方法，換成 Codex 一樣能用。**
 
-用 ChatGPT 的**免費帳號**也能試，只是能用的次數比較少。
+上課建議用 **ChatGPT Plus 以上**（每月約 20 美金）。免費版和 Go 方案也能用 Codex，但額度很少，一整天的課可能撐不到下午。
 
 ---
 
