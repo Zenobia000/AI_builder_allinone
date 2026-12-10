@@ -8,23 +8,65 @@
 <link href="https://fonts.googleapis.com/css2?family=Noto+Sans+TC:wght@400;500;700;900&family=Noto+Serif+TC:wght@700;900&family=JetBrains+Mono:wght@400;700&display=swap" rel="stylesheet">
 <link rel="stylesheet" href="../shared/tokens.css">
 <style>
-.show { display:grid; grid-template-columns:repeat(3,1fr); column-gap:var(--g); margin-top:56px; }
-.show .photo { height:400px; }
-.say58 { margin-top:40px; font-size:44px; font-weight:900; }
-.say58 span { color:var(--ink-2); font-weight:500; font-size:32px; margin-left:24px; }
+.t58 { font-size:72px; font-weight:900; line-height:1.15; margin-top:40px; }
+.sub58 { font-size:30px; font-weight:500; color:var(--ink-2); margin-top:16px; }
+.works { display:grid; grid-template-columns:repeat(12,var(--c)); column-gap:var(--g); margin-top:36px; }
+.work { position:relative; }
+.work.web { grid-column:1 / span 7; }
+.work.vid { grid-column:8 / span 5; display:flex; gap:var(--g); align-items:stretch; }
+.web .photo { height:540px; align-items:start; padding-top:28px; }
+.vid .photo { width:304px; height:540px; flex:none; padding:16px; align-items:start; padding-top:28px; }
+.vid .photo figcaption { font-size:22px; }
+/* the "choice" marker: a ring on the screenshot + a numbered pin */
+.ring { position:absolute; border:4px solid var(--dao); border-radius:8px; }
+.pin { position:absolute; width:52px; height:52px; border-radius:50%; background:var(--dao); color:#fff;
+       font-size:28px; font-weight:900; display:grid; place-items:center; }
+.web .ring { left:56px; top:150px; width:330px; height:96px; }
+.web .pin  { left:30px; top:124px; }
+.vid .ring { left:12px; top:388px; width:280px; height:116px; }
+.vid .pin  { left:-14px; top:362px; }
+.note { background:#fff; border-left:8px solid var(--dao); padding:20px 24px; box-shadow:0 2px 0 var(--rule); }
+.web .note { position:absolute; right:24px; bottom:24px; width:520px; }
+.note .tag { font-size:20px; font-weight:700; color:var(--ink-2); }
+.note .pick { font-size:32px; font-weight:900; line-height:1.3; margin-top:6px; }
+.note .pick em { font-style:normal; color:var(--dao); }
+.note .why { font-size:24px; line-height:1.5; color:var(--ink-2); margin-top:10px; }
+.vid .note { align-self:end; }
+.demo { font-size:18px; color:var(--ink-2); margin-top:10px; }
+.say58 { margin-top:28px; font-size:40px; font-weight:900; }
+.say58 span { color:var(--ink-2); font-weight:500; font-size:28px; margin-left:24px; }
 </style>
 </head>
-<!-- notes: （約 12 分鐘，氣氛要熱。全班網站與短影片輪播，每件 15 秒；時間不夠我挑 6–8 件，沒有學員作品就用過去學員的 2–3 件。）請作者說一句「我選了什麼」：我選了這段話、我選了這個配色、我把那段刪掉了。我想講一個故事：AI 可以做出近乎完美的 MV，但十年後大家還吵著要再放一次的，是那支拍得晃晃的、不完美的同學 MV。我沒有標準答案，但我相信那是有意義的。每一件作品裡，都有一個 AI 做不出的選擇——那個選擇，就是你。（觀點受呂冠緯 2026 臺大演講啟發，口頭可提及） -->
+<!-- notes: （藍框和 1、2 號圓點要對準實際截圖裡的位置：網站圈第一屏的 LINE 按鈕，短影片圈開頭那句字幕。）（約 12 分鐘，氣氛要熱。全班網站與短影片輪播，每件 15 秒；時間不夠我挑 6–8 件，沒有學員作品就用過去學員的 2–3 件。）這一頁先用兩件作品示範「選擇」長什麼樣子：圈起來的地方，就是作者自己做的決定。網站：AI 給了三版首頁，作者把「加 LINE 訂豆」放到第一屏，刪掉 AI 寫的空話。短影片：20 分鐘的訪談，AI 能列出幾十句金句，開頭 3 秒放哪一句，是作者選的。（藍色說明框裡的字，當天換成作者自己的話。）接著輪播，請每位作者說一句：我選了＿＿＿，因為＿＿＿。我想講一個故事：AI 可以做出近乎完美的 MV，但十年後大家還吵著要再放一次的，是那支拍得晃晃的、不完美的同學 MV。我沒有標準答案，但我相信那是有意義的。每一件作品裡，都有一個 AI 做不出的選擇——那個選擇，就是你。（觀點受呂冠緯 2026 臺大演講啟發，口頭可提及） -->
 <body data-density="D1" data-layer="道">
   <header class="band"><div class="seg"><b>G</b>道｜你要讓 AI 放大什麼</div><div class="quest">Q4　你要讓 AI 放大什麼？</div><div class="layer" data-on="道"><span>道</span><span>術</span><span>法</span><span>器</span></div><div class="map"><span>A</span><span>B</span><span>C</span><span>D</span><span>E</span><span>F</span><span class="on">G</span></div></header>
   <main class="frame">
-    <p class="d1" style="font-size:96px; margin-top:64px">每一件作品裡，<br>都有一個 AI 做不出的選擇</p>
-    <div class="show">
-      <figure class="photo"><figcaption>【待補：<b>學員網站截圖</b>（當天輪播）｜備案：我過去學員的作品】</figcaption></figure>
-      <figure class="photo"><figcaption>【待補：<b>學員短影片直式畫面</b>｜備案：我過去學員的作品】</figcaption></figure>
-      <figure class="photo"><figcaption>【待補：<b>第三件作品</b>（網站或短影片）】</figcaption></figure>
+    <p class="t58">每一件作品裡，都有一個 AI 做不出的選擇</p>
+    <p class="sub58">AI 給你很多版本；留下哪一個、刪掉哪一個，是你決定的。</p>
+    <div class="works">
+      <div class="work web">
+        <figure class="photo"><figcaption>【待補：<b>學員網站截圖</b>（當天輪播）｜備案：我過去學員的作品】</figcaption></figure>
+        <div class="ring"></div><div class="pin">1</div>
+        <div class="note">
+          <div class="tag">網站｜巷口烘豆所</div>
+          <div class="pick">我選了：把<em>「加 LINE 訂豆」</em><br>放在第一屏</div>
+          <div class="why">AI 給了三版首頁。我刪掉「職人精神」那段空話，因為客人只想知道怎麼訂。</div>
+        </div>
+      </div>
+      <div class="work vid">
+        <div style="position:relative">
+          <figure class="photo"><figcaption>【待補：<b>學員短影片直式畫面</b>，停在開頭那句字幕｜備案：我過去學員的作品】</figcaption></figure>
+          <div class="ring"></div><div class="pin">2</div>
+        </div>
+        <div class="note">
+          <div class="tag">短影片｜Bengio 訪談</div>
+          <div class="pick">我選了：<br>用<em>這一句</em>當開頭</div>
+          <div class="why">20 分鐘的訪談，AI 能列出幾十句金句；前 3 秒放哪一句，是我選的。</div>
+          <div class="demo">示範文字，當天換成作者自己的話</div>
+        </div>
+      </div>
     </div>
-    <p class="say58">「我選了＿＿＿。」</p>
+    <p class="say58">「我選了＿＿＿，因為＿＿＿。」<span>輪播時，每位作者說一句</span></p>
   </main>
 </body>
 </html>
