@@ -142,6 +142,30 @@
   "imgs": [],
   "overlap": []
  },
+ "16d-next-token": {
+  "overflow": [],
+  "clipped": [],
+  "fonts": {
+   "Noto Sans TC": true,
+   "Noto Serif TC": true,
+   "JetBrains Mono": true
+  },
+  "svg": [],
+  "imgs": [],
+  "overlap": []
+ },
+ "16e-why-skill": {
+  "overflow": [],
+  "clipped": [],
+  "fonts": {
+   "Noto Sans TC": true,
+   "Noto Serif TC": true,
+   "JetBrains Mono": true
+  },
+  "svg": [],
+  "imgs": [],
+  "overlap": []
+ },
  "17-data-same-ai": {
   "overflow": [],
   "clipped": [],
