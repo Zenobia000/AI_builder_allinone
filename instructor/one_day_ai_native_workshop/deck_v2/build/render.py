@@ -5,6 +5,10 @@
     python3 build/render.py            # 全部：檢查＋截圖＋contact sheet＋PDF
     python3 build/render.py --only 03 17   # 只重出指定頁（截圖＋檢查），不重拼 PDF
     python3 build/render.py --no-pdf   # 不出 PDF
+    python3 build/render.py --offline-fonts   # 不連 Google Fonts，改用本機 Noto CJK（Chrome 抓字型卡住時用）
+
+頁序以 index.html 的 DECK_MANIFEST 為準：正文頁出 OUT_PDF，標 appendix: true 的頁出 OUT_APX。
+不在 MANIFEST 裡的 slides/*.html 不輸出。
 
 相依：google-chrome（headless）、Pillow、pdfunite（poppler-utils）。不需要 playwright／pypdf。
 
@@ -30,6 +34,8 @@ TMP = BUILD / "tmp"
 SHOTS = BUILD / "shots"
 PDFS = BUILD / "pdf"
 OUT_PDF = ROOT / "AI時代下成為1%的超級強者.pdf"
+OUT_APX = ROOT / "AI時代下成為1%的超級強者_附錄.pdf"
+INDEX = ROOT / "index.html"
 SHEET = BUILD / "contact-sheet.png"
 REPORT = BUILD / "check.json"
 W, H = 1920, 1080
@@ -85,8 +91,26 @@ CHECK_JS = r"""
 """
 
 
+MANIFEST_RE = re.compile(r'\{\s*file:\s*"slides/([^"]+)"[^}]*?\}')
+
+
+def manifest():
+    """回傳 [(Path, is_appendix)]，依 index.html DECK_MANIFEST 的順序。"""
+    out = []
+    for m in MANIFEST_RE.finditer(INDEX.read_text(encoding="utf-8")):
+        out.append((SLIDES / m.group(1), "appendix: true" in m.group(0)))
+    missing = [str(p) for p, _ in out if not p.exists()]
+    if missing:
+        sys.exit(f"manifest lists missing slides: {missing}")
+    return out
+
+
 def slide_files():
-    return sorted(SLIDES.glob("[0-9][0-9]*-*.html"))
+    return [p for p, _ in manifest()]
+
+
+OFFLINE_FONTS = False
+FONT_LINK_RE = re.compile(r'<link[^>]+fonts\.(?:googleapis|gstatic)\.com[^>]*>\s*')
 
 
 def prepare(src: pathlib.Path, with_check: bool) -> pathlib.Path:
@@ -94,6 +118,8 @@ def prepare(src: pathlib.Path, with_check: bool) -> pathlib.Path:
     inject = (f'<base href="{SLIDES.as_uri()}/">'
               f'<style>@page{{size:{W}px {H}px;margin:0}}html,body{{-webkit-print-color-adjust:exact;print-color-adjust:exact}}</style>')
     html = html.replace("<head>", "<head>" + inject, 1)
+    if OFFLINE_FONTS:
+        html = FONT_LINK_RE.sub("", html)
     if with_check:
         i = html.rfind("</body>")
         html = html[:i] + CHECK_JS + html[i:] if i >= 0 else html + CHECK_JS
@@ -159,7 +185,10 @@ def main():
     ap.add_argument("--only", nargs="*", help="頁碼前綴，例如 03 17")
     ap.add_argument("--no-pdf", action="store_true")
     ap.add_argument("-j", type=int, default=6)
+    ap.add_argument("--offline-fonts", action="store_true", help="移除 Google Fonts 連結，用本機字型")
     a = ap.parse_args()
+    global OFFLINE_FONTS
+    OFFLINE_FONTS = a.offline_fonts
 
     for d in (TMP, SHOTS, PDFS):
         d.mkdir(parents=True, exist_ok=True)
@@ -184,7 +213,7 @@ def main():
             if rep.get("overlap"): issues.append(f"overlap×{len(rep['overlap'])}: " + "; ".join(f"{o['el']}「{o['txt']}」↔{o['zone']} {o['iy']}px" for o in rep["overlap"][:3]))
             if rep["clipped"]: issues.append(f"clipped×{len(rep['clipped'])}: " + "; ".join(f"{o['el']}「{o['txt']}」h{o['sh']}/{o['ch']} w{o['sw']}/{o['cw']}" for o in rep["clipped"][:3]))
             nf = [k for k, v in rep["fonts"].items() if not v and k == "Noto Sans TC"]
-            if nf: issues.append("font not loaded: " + ",".join(nf))
+            if nf and not OFFLINE_FONTS: issues.append("font not loaded: " + ",".join(nf))
             if rep["svg"]: issues.append("svg: " + ",".join(rep["svg"]))
             if rep["imgs"]: issues.append("img broken: " + ",".join(map(str, rep["imgs"])))
         if issues:
@@ -197,12 +226,15 @@ def main():
     print("contact sheet:", SHEET)
 
     if want_pdf:
-        parts = [str(PDFS / f"{f.stem}.pdf") for f in slide_files()]
-        missing = [p for p in parts if not pathlib.Path(p).exists()]
-        if missing:
-            sys.exit(f"missing pdf parts: {missing}")
-        subprocess.run(["pdfunite", *parts, str(OUT_PDF)], check=True)
-        print("pdf:", OUT_PDF)
+        for apx, out in ((False, OUT_PDF), (True, OUT_APX)):
+            parts = [str(PDFS / f"{p.stem}.pdf") for p, is_apx in manifest() if is_apx == apx]
+            if not parts:
+                continue
+            missing = [q for q in parts if not pathlib.Path(q).exists()]
+            if missing:
+                sys.exit(f"missing pdf parts: {missing}")
+            subprocess.run(["pdfunite", *parts, str(out)], check=True)
+            print(f"pdf ({len(parts)} pages):", out)
 
 
 if __name__ == "__main__":

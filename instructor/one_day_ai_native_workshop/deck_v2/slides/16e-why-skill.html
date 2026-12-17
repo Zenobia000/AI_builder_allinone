@@ -1,0 +1,63 @@
+<!DOCTYPE html>
+<html lang="zh-Hant">
+<head>
+<meta charset="UTF-8">
+<title>P16e｜Skill 興起的背景</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Noto+Sans+TC:wght@400;500;700;900&family=Noto+Serif+TC:wght@700;900&family=JetBrains+Mono:wght@400;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="../shared/tokens.css">
+<style>
+.pr-end { margin-top:40px; padding-top:20px; border-top:2px solid var(--ink); font-size:40px; font-weight:900; line-height:1.3; }
+.pr-end span { display:block; font-size:30px; color:var(--shu); margin-top:8px; }
+.sk { display:grid; grid-template-columns: 1fr 640px 1fr; column-gap:48px; margin-top:36px; align-items:start; }
+.sk h3 { font-size:22px; font-weight:700; color:var(--ink-2); letter-spacing:.04em; margin:0 0 14px; }
+.sk .loop p { font-size:30px; font-weight:700; line-height:1.4; margin:0; padding:14px 0; border-bottom:1px solid var(--rule); }
+.sk .loop p.bad { color:var(--signal); }
+.sk .file { background:#1d1b18; color:#eee8dc; border-radius:14px; padding:24px 30px; font-family:var(--mono); font-size:22px; line-height:1.6; white-space:pre; }
+.sk .file b { color:#f2c230; font-weight:700; }
+.sk .file i { color:#9c968a; font-style:normal; }
+.sk .big { font-size:80px; font-weight:900; line-height:1; color:var(--shu); }
+.sk .big small { font-size:30px; margin-left:8px; color:var(--ink); }
+.sk .note { font-size:26px; line-height:1.45; margin-top:14px; }
+.sk .cite { font-size:20px; color:var(--ink-2); margin-top:14px; line-height:1.45; }
+</style>
+</head>
+<!-- notes: （3 分鐘。三頁原理的第三頁：為什麼現在都在談 Skill。）AI 有一個很實際的限制：它記不住你。每開一次新對話，它就從零開始，不記得你是誰、上次怎麼做、你喜歡什麼樣子；同一段對話太長，前面講過的東西也會被擠掉或變模糊。所以很多人每次都在重講一樣的要求，講漏一點，成品就差一點。解法是把做法寫下來：一份用一般文字寫的檔案，叫 SKILL.md，裡面寫三件事——什麼時候用、流程怎麼走、做到什麼程度才算好。AI 需要時就先讀它，照著做。中間這份是今天網站專案會存下來的樣子（簡化版）。為什麼現在大家都在談？因為它變成了各家共用的開放標準：Anthropic 2026 年 10 月把 Agent Skills 捐給 Agentic AI Foundation 時說，已經有超過 70 個平台整合，包括 ChatGPT、Cursor、GitHub Copilot、VS Code。意思是：你寫的做法筆記，換工具也帶得走。今天第四個動作「沉澱」，就是在每個專案最後，把這次的做法存成你自己的 Skill。接著我說：「原理講完了。那同一顆大腦，交辦的方式不同，結果會差多少？看實驗。」 -->
+<body data-density="D3" data-layer="術">
+  <header class="band"><div class="seg"><b>C</b>放大倍率從哪來</div><div class="quest">Q1　天天用 AI，為什麼業界說你不會用？</div><div class="map"><span>A</span><span>B</span><span class="on">C</span><span>D</span><span>E</span><span>F</span><span>G</span></div></header>
+  <main class="frame">
+    <h1 class="h small">Skill 興起的背景<span class="sub">AI 每次對話都從零開始，把做法寫成 Skill 才能重複使用</span></h1>
+    <div class="sk">
+      <div class="loop">
+        <h3>沒有 Skill</h3>
+        <p>開一個新對話</p>
+        <p class="bad">它不記得你、也不記得上次</p>
+        <p>你從頭再講一次要求</p>
+        <p class="bad">講漏一點，成品就差一點</p>
+      </div>
+      <div>
+        <h3>有 Skill：寫一次，每次照做</h3>
+        <div class="file"><i>landing-page/SKILL.md</i>
+<b>什麼時候用</b>
+  替小店做一頁式網站
+<b>流程</b>
+  1. 先訪談，整理成 Brief
+  2. 借範本定長相，再動手做
+  3. 用手機找問題，三段式退件
+<b>做到才算好</b>
+  手機一打開就看到主要按鈕
+  店名、價格、評價都是真的</div>
+      </div>
+      <div>
+        <h3>換工具也帶得走</h3>
+        <p class="big">70<small>個以上平台</small></p>
+        <p class="note">已整合 Agent Skills 開放標準，包括 ChatGPT、Cursor、GitHub Copilot、VS Code</p>
+        <p class="cite">Anthropic，捐給 Agentic AI Foundation 的公告，2026-10-22</p>
+      </div>
+    </div>
+    <p class="pr-end">做過一次的做法，寫下來就帶得走。<span>→ 沉澱：每個專案最後，存一份你的 Skill</span></p>
+  </main>
+  <p class="src-foot">商標屬各公司所有，僅供識別｜來源：Anthropic〈Donating Agent Skills to the Agentic AI Foundation〉，2026</p>
+</body>
+</html>

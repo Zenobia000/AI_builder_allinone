@@ -2,48 +2,55 @@
 <html lang="zh-Hant">
 <head>
 <meta charset="UTF-8">
-<title>P03｜Anthropic 技術職招募變化：新進技術人員中的資淺者，從 27% 降到 9%</title>
+<title>P03｜新鮮人招募缺口</title>
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Noto+Sans+TC:wght@400;500;700;900&family=Noto+Serif+TC:wght@700;900&family=JetBrains+Mono:wght@400;700&display=swap" rel="stylesheet">
 <link rel="stylesheet" href="../shared/tokens.css">
 <style>
-.fx { display:grid; grid-template-columns: 610px 1fr; column-gap:72px; margin-top:22px; align-items:start; }
-.fx figure { margin:0; }
-.fx .imgbox { position:relative; }
-.fx figure img { width:100%; display:block; border-radius:12px; }
-.fx .hl { position:absolute; border:5px solid var(--signal); border-radius:10px; }
-.fx figcaption { font-size:20px; color:var(--ink-2); margin-top:10px; }
-.fx .k { display:grid; grid-template-columns: 300px 1fr; align-items:baseline; padding:14px 0; border-bottom:1px solid var(--rule); }
-.fx .k b { font-size:52px; font-weight:900; line-height:1; }
-.fx .k span { font-size:28px; font-weight:700; }
-.fx .k.dim b, .fx .k.dim span { color:var(--ink-2); }
-.fx .k.on b { color:var(--signal); }
-.fx .end { margin-top:26px; font-size:40px; font-weight:900; line-height:1.3; }
-.fx .cite { margin-top:22px; }
+.gap3 { display:grid; grid-template-columns: 500px 620px 1fr; column-gap:48px; margin-top:30px; align-items:start; }
+.gap3 figure { margin:0; }
+.gap3 .who { font-size:26px; font-weight:900; margin-bottom:10px; }
+.gap3 .who small { display:block; font-size:19px; font-weight:500; color:var(--ink-2); margin-top:2px; }
+.gap3 .imgbox { position:relative; }
+.gap3 img { width:100%; display:block; border-radius:12px; }
+.gap3 .hl { position:absolute; border:5px solid var(--signal); border-radius:10px; }
+.gap3 .hl.dim { border-color:var(--ink-2); }
+.gap3 figcaption { font-size:18px; color:var(--ink-2); margin-top:8px; line-height:1.35; }
+.gap3 .k { padding:16px 0; border-bottom:1px solid var(--rule); }
+.gap3 .k b { display:block; font-size:56px; font-weight:900; line-height:1; color:var(--signal); }
+.gap3 .k span { display:block; font-size:24px; font-weight:700; line-height:1.35; margin-top:8px; }
+.gap3 .end { margin-top:24px; font-size:34px; font-weight:900; line-height:1.35; }
+.gap3 .end small { display:block; font-size:21px; font-weight:500; color:var(--ink-2); margin-top:10px; line-height:1.45; }
 </style>
 </head>
-<!-- notes: 這張是 Anthropic 自己發表的原圖，只看左邊技術部門，橫軸從 2025 年 3 月到 2026 年 6 月。我先指藍線，新進技術人員裡的資淺者：左上那個框，2025 年 5 月約 27%；右下那個框，掉到 9%。粉紅線是在職的資淺者，21% 降到 14%；橘線是開出來的職缺，資淺職缺只剩 6%。我不弱化，也不說「研究證實」。我要大家記住的是右邊那句：招募主管看的是「自主性與判斷力」，不是執行力。我問：「連造 AI 的公司都這樣挑人，你覺得它在挑什麼？」我順口提一句：這是 Anthropic 一家公司的內部統計，而且同期它的非技術部門資淺者占比沒有掉。接著我說：「這只是一家公司。再看全美國的薪資資料。」（Wilmers, Catipon, Massenkoff, McCrory, Anthropic〈How employment is changing at Anthropic〉, 2026-10-16, Figure 1） -->
+<!-- notes: （6 分鐘。原 P03＋P04 兩頁併成一頁；P04、P06b 的細節在附錄。）左邊是 Anthropic 自己發表的原圖，只看技術部門：新進技術人員裡的資淺者，2025 年 5 月約 27%，到 2026 年 6 月掉到 9%。原文說招募主管越來越看重「自主性與判斷力」，而不是執行力。我順口提：這是一家公司的內部統計，同期它的非技術部門資淺者占比沒有掉。右邊把鏡頭拉到全美國：Stanford 用 ADP 薪資資料看 22–25 歲，AI 最做得來的職業，人數比 2022 年 11 月少了約 11%；最做不來的反而多了約 10%，兩者缺口 19%，一年前同一算法是 15%，越拉越大。我講清楚：作者說這是相關不是因果；主因是少招新鮮人，不是裁員。（2025-08 初版 13%、2025-11 版 16%，算法不同，不混著講。）我問：「為什麼被少招的是新鮮人，不是老鳥？」讓台下說出來：AI 會做的，恰好是新鮮人從前拿來練功的事。接著我說：「但同一份研究，也看到另一面。」（Wilmers et al., Anthropic〈How employment is changing at Anthropic〉, 2026-10-16, Figure 1；Brynjolfsson, Chandar & Chen〈Canaries in the Coal Mine?〉, Stanford Digital Economy Lab, 2026-08-12 修訂版, Figure 3。畫面上的「AI 最做得來的職業」＝論文的 AI 曝險度最高。） -->
 <body data-density="D3" data-layer="道">
-  <header class="band"><div class="seg"><b>A</b>道｜當企業已經不需要新鮮人</div><div class="quest">造 AI 的公司，自己怎麼招人</div><div class="layer" data-on="道"><span>道</span><span>術</span><span>法</span><span>器</span></div><div class="map"><span class="on">A</span><span>B</span><span>C</span><span>D</span><span>E</span><span>F</span><span>G</span></div></header>
+  <header class="band"><div class="seg"><b>A</b>當企業已經不需要新鮮人</div><div class="quest">缺口落在誰身上</div><div class="map"><span class="on">A</span><span>B</span><span>C</span><span>D</span><span>E</span><span>F</span><span>G</span></div></header>
   <main class="frame">
-    <h1 class="h small"><span class="lead-src">Anthropic〈How Employment Is Changing at Anthropic〉統計自家的招聘與人力資料</span>Anthropic 技術職招募變化<span class="sub">新進技術人員中的資淺者，從 27% 降到 9%</span></h1>
-    <div class="fx">
+    <h1 class="h small"><span class="lead-src">Anthropic 自家招聘統計，與史丹佛〈Canaries in the Coal Mine?〉美國薪資資料</span>新鮮人招募缺口<span class="sub">AI 最做得來的職業，新鮮人缺口一年內由 15% 擴大至 19%</span></h1>
+    <div class="gap3">
       <figure>
-        <div class="imgbox"><img src="../assets/anthropic-employment-fig1-junior.png" alt="Anthropic 原圖：技術部門資淺者占比，新進人員約 27% 降到 9%，在職人員 21% 降到 14%，職缺降到 6%">
+        <div class="who">造 AI 的公司<small>Anthropic 技術部門，2025-03～2026-06</small></div>
+        <div class="imgbox"><img src="../assets/anthropic-employment-fig1-junior.png" alt="Anthropic 原圖：技術部門新進人員中的資淺者約 27% 降到 9%">
         <div class="hl" style="left:20.5%;width:8.2%;top:17.6%;height:7.6%"></div>
         <div class="hl" style="left:87.6%;width:11.4%;top:62.2%;height:7.6%"></div></div>
-        <figcaption>原圖：Decline of entry-level technical hiring at Anthropic｜<span style="white-space:nowrap">技術部門，2025 年 3 月–2026 年 6 月</span></figcaption>
+        <figcaption>原圖：Decline of entry-level technical hiring at Anthropic</figcaption>
+      </figure>
+      <figure>
+        <div class="who">全美國 22–25 歲<small>史丹佛，美國薪資資料，至 2026-06</small></div>
+        <div class="imgbox"><img src="../assets/canaries-fig3-age22-25.png" alt="Stanford Canaries 原圖：22–25 歲，AI 最做得來的職業人數下滑，最做不來的上升">
+        <div class="hl dim" style="left:60%;width:38.5%;top:10.5%;height:19%"></div>
+        <div class="hl" style="left:60%;width:38.5%;top:44.5%;height:17.5%"></div></div>
+        <figcaption>原圖：Headcount Over Time By AI Exposure, Ages 22-25</figcaption>
       </figure>
       <div>
-        <div class="k on"><b>27%→9%</b><span>新進技術人員中的資淺者</span></div>
-        <div class="k dim"><b>21%→14%</b><span>在職技術人員中的資淺者</span></div>
-        <div class="k dim"><b>6%</b><span>技術職缺中的資淺職缺</span></div>
-        <blockquote class="cite"><p class="en">"Hiring managers increasingly focus on applicants' autonomy and judgment, rather than execution and narrow expertise."</p><p class="zh" style="font-size:30px">「招募主管越來越看重應徵者的<u>自主性與判斷力</u>，而非執行力與狹窄的專業。」</p></blockquote>
-        <p class="end">它少招的，是只會執行的人。</p>
+        <div class="k"><b>27%→9%</b><span>Anthropic 新進技術人員中的資淺者</span></div>
+        <div class="k"><b>15%→19%</b><span>AI 最做得來 vs 最做不來的職業，新鮮人的缺口一年內擴大</span></div>
+        <p class="end">AI 會做的，正是新鮮人拿來練功的事。<small>招募主管越來越看重自主性與判斷力，而不是執行力。</small></p>
       </div>
     </div>
   </main>
-  <p class="src-foot">來源：Anthropic〈How Employment Is Changing at Anthropic〉，2026（圖為原文 Figure 1）</p>
+  <p class="src-foot">來源：Anthropic〈How Employment Is Changing at Anthropic〉，2026（Figure 1）｜Brynjolfsson, Chandar &amp; Chen〈Canaries in the Coal Mine?〉，Stanford Digital Economy Lab，2026（Figure 3）</p>
 </body>
 </html>

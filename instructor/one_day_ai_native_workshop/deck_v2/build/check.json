@@ -4,8 +4,8 @@
   "clipped": [],
   "fonts": {
    "Noto Sans TC": true,
-   "Noto Serif TC": false,
-   "JetBrains Mono": false
+   "Noto Serif TC": true,
+   "JetBrains Mono": true
   },
   "svg": [],
   "imgs": [],
@@ -27,8 +27,8 @@
   "clipped": [],
   "fonts": {
    "Noto Sans TC": true,
-   "Noto Serif TC": false,
-   "JetBrains Mono": false
+   "Noto Serif TC": true,
+   "JetBrains Mono": true
   },
   "svg": [],
   "imgs": [],
@@ -40,31 +40,7 @@
   "fonts": {
    "Noto Sans TC": true,
    "Noto Serif TC": true,
-   "JetBrains Mono": false
-  },
-  "svg": [],
-  "imgs": [],
-  "overlap": []
- },
- "04-data-canaries": {
-  "overflow": [],
-  "clipped": [],
-  "fonts": {
-   "Noto Sans TC": true,
-   "Noto Serif TC": true,
-   "JetBrains Mono": false
-  },
-  "svg": [],
-  "imgs": [],
-  "overlap": []
- },
- "05-two-voices": {
-  "overflow": [],
-  "clipped": [],
-  "fonts": {
-   "Noto Sans TC": true,
-   "Noto Serif TC": true,
-   "JetBrains Mono": false
+   "JetBrains Mono": true
   },
   "svg": [],
   "imgs": [],
@@ -76,31 +52,7 @@
   "fonts": {
    "Noto Sans TC": true,
    "Noto Serif TC": true,
-   "JetBrains Mono": false
-  },
-  "svg": [],
-  "imgs": [],
-  "overlap": []
- },
- "06b-data-occupations": {
-  "overflow": [],
-  "clipped": [],
-  "fonts": {
-   "Noto Sans TC": true,
-   "Noto Serif TC": false,
-   "JetBrains Mono": false
-  },
-  "svg": [],
-  "imgs": [],
-  "overlap": []
- },
- "06c-industry-demands": {
-  "overflow": [],
-  "clipped": [],
-  "fonts": {
-   "Noto Sans TC": true,
-   "Noto Serif TC": true,
-   "JetBrains Mono": false
+   "JetBrains Mono": true
   },
   "svg": [],
   "imgs": [],
@@ -111,32 +63,8 @@
   "clipped": [],
   "fonts": {
    "Noto Sans TC": true,
-   "Noto Serif TC": false,
-   "JetBrains Mono": false
-  },
-  "svg": [],
-  "imgs": [],
-  "overlap": []
- },
- "08-quote-one-percent": {
-  "overflow": [],
-  "clipped": [],
-  "fonts": {
-   "Noto Sans TC": true,
    "Noto Serif TC": true,
-   "JetBrains Mono": false
-  },
-  "svg": [],
-  "imgs": [],
-  "overlap": []
- },
- "09-data-top-and-leveling": {
-  "overflow": [],
-  "clipped": [],
-  "fonts": {
-   "Noto Sans TC": true,
-   "Noto Serif TC": true,
-   "JetBrains Mono": false
+   "JetBrains Mono": true
   },
   "svg": [],
   "imgs": [],
@@ -148,7 +76,7 @@
   "fonts": {
    "Noto Sans TC": true,
    "Noto Serif TC": true,
-   "JetBrains Mono": false
+   "JetBrains Mono": true
   },
   "svg": [],
   "imgs": [],
@@ -160,31 +88,7 @@
   "fonts": {
    "Noto Sans TC": true,
    "Noto Serif TC": true,
-   "JetBrains Mono": false
-  },
-  "svg": [],
-  "imgs": [],
-  "overlap": []
- },
- "12-question-major": {
-  "overflow": [],
-  "clipped": [],
-  "fonts": {
-   "Noto Sans TC": true,
-   "Noto Serif TC": false,
-   "JetBrains Mono": false
-  },
-  "svg": [],
-  "imgs": [],
-  "overlap": []
- },
- "13-data-taiwan-major": {
-  "overflow": [],
-  "clipped": [],
-  "fonts": {
-   "Noto Sans TC": true,
-   "Noto Serif TC": true,
-   "JetBrains Mono": false
+   "JetBrains Mono": true
   },
   "svg": [],
   "imgs": [],
@@ -196,19 +100,7 @@
   "fonts": {
    "Noto Sans TC": true,
    "Noto Serif TC": true,
-   "JetBrains Mono": false
-  },
-  "svg": [],
-  "imgs": [],
-  "overlap": []
- },
- "15-eight-fields": {
-  "overflow": [],
-  "clipped": [],
-  "fonts": {
-   "Noto Sans TC": true,
-   "Noto Serif TC": false,
-   "JetBrains Mono": false
+   "JetBrains Mono": true
   },
   "svg": [],
   "imgs": [],
@@ -219,8 +111,8 @@
   "clipped": [],
   "fonts": {
    "Noto Sans TC": true,
-   "Noto Serif TC": false,
-   "JetBrains Mono": false
+   "Noto Serif TC": true,
+   "JetBrains Mono": true
   },
   "svg": [],
   "imgs": [],
@@ -232,19 +124,31 @@
   "fonts": {
    "Noto Sans TC": true,
    "Noto Serif TC": true,
-   "JetBrains Mono": false
+   "JetBrains Mono": true
   },
   "svg": [],
   "imgs": [],
   "overlap": []
  },
- "16c-five-years": {
+ "16d-next-token": {
   "overflow": [],
   "clipped": [],
   "fonts": {
    "Noto Sans TC": true,
    "Noto Serif TC": true,
-   "JetBrains Mono": false
+   "JetBrains Mono": true
+  },
+  "svg": [],
+  "imgs": [],
+  "overlap": []
+ },
+ "16e-why-skill": {
+  "overflow": [],
+  "clipped": [],
+  "fonts": {
+   "Noto Sans TC": true,
+   "Noto Serif TC": true,
+   "JetBrains Mono": true
   },
   "svg": [],
   "imgs": [],
@@ -256,19 +160,7 @@
   "fonts": {
    "Noto Sans TC": true,
    "Noto Serif TC": true,
-   "JetBrains Mono": false
-  },
-  "svg": [],
-  "imgs": [],
-  "overlap": []
- },
- "17b-how-to-use-well": {
-  "overflow": [],
-  "clipped": [],
-  "fonts": {
-   "Noto Sans TC": true,
-   "Noto Serif TC": true,
-   "JetBrains Mono": false
+   "JetBrains Mono": true
   },
   "svg": [],
   "imgs": [],
@@ -280,31 +172,7 @@
   "fonts": {
    "Noto Sans TC": true,
    "Noto Serif TC": true,
-   "JetBrains Mono": false
-  },
-  "svg": [],
-  "imgs": [],
-  "overlap": []
- },
- "19-data-jagged-frontier": {
-  "overflow": [],
-  "clipped": [],
-  "fonts": {
-   "Noto Sans TC": true,
-   "Noto Serif TC": false,
-   "JetBrains Mono": false
-  },
-  "svg": [],
-  "imgs": [],
-  "overlap": []
- },
- "20-data-feel-vs-real": {
-  "overflow": [],
-  "clipped": [],
-  "fonts": {
-   "Noto Sans TC": true,
-   "Noto Serif TC": true,
-   "JetBrains Mono": false
+   "JetBrains Mono": true
   },
   "svg": [],
   "imgs": [],
@@ -316,31 +184,7 @@
   "fonts": {
    "Noto Sans TC": true,
    "Noto Serif TC": true,
-   "JetBrains Mono": false
-  },
-  "svg": [],
-  "imgs": [],
-  "overlap": []
- },
- "22-literacy-nine": {
-  "overflow": [],
-  "clipped": [],
-  "fonts": {
-   "Noto Sans TC": true,
-   "Noto Serif TC": false,
-   "JetBrains Mono": false
-  },
-  "svg": [],
-  "imgs": [],
-  "overlap": []
- },
- "23-data-think-first": {
-  "overflow": [],
-  "clipped": [],
-  "fonts": {
-   "Noto Sans TC": true,
-   "Noto Serif TC": true,
-   "JetBrains Mono": false
+   "JetBrains Mono": true
   },
   "svg": [],
   "imgs": [],
@@ -351,8 +195,8 @@
   "clipped": [],
   "fonts": {
    "Noto Sans TC": true,
-   "Noto Serif TC": false,
-   "JetBrains Mono": false
+   "Noto Serif TC": true,
+   "JetBrains Mono": true
   },
   "svg": [],
   "imgs": [],
@@ -364,19 +208,7 @@
   "fonts": {
    "Noto Sans TC": true,
    "Noto Serif TC": true,
-   "JetBrains Mono": false
-  },
-  "svg": [],
-  "imgs": [],
-  "overlap": []
- },
- "26-one-plus-ai": {
-  "overflow": [],
-  "clipped": [],
-  "fonts": {
-   "Noto Sans TC": true,
-   "Noto Serif TC": true,
-   "JetBrains Mono": false
+   "JetBrains Mono": true
   },
   "svg": [],
   "imgs": [],
@@ -387,8 +219,8 @@
   "clipped": [],
   "fonts": {
    "Noto Sans TC": true,
-   "Noto Serif TC": false,
-   "JetBrains Mono": false
+   "Noto Serif TC": true,
+   "JetBrains Mono": true
   },
   "svg": [],
   "imgs": [],
@@ -399,8 +231,8 @@
   "clipped": [],
   "fonts": {
    "Noto Sans TC": true,
-   "Noto Serif TC": false,
-   "JetBrains Mono": false
+   "Noto Serif TC": true,
+   "JetBrains Mono": true
   },
   "svg": [],
   "imgs": [],
@@ -411,8 +243,8 @@
   "clipped": [],
   "fonts": {
    "Noto Sans TC": true,
-   "Noto Serif TC": false,
-   "JetBrains Mono": false
+   "Noto Serif TC": true,
+   "JetBrains Mono": true
   },
   "svg": [],
   "imgs": [],
@@ -423,20 +255,8 @@
   "clipped": [],
   "fonts": {
    "Noto Sans TC": true,
-   "Noto Serif TC": false,
-   "JetBrains Mono": false
-  },
-  "svg": [],
-  "imgs": [],
-  "overlap": []
- },
- "28c-tools-converge": {
-  "overflow": [],
-  "clipped": [],
-  "fonts": {
-   "Noto Sans TC": true,
-   "Noto Serif TC": false,
-   "JetBrains Mono": false
+   "Noto Serif TC": true,
+   "JetBrains Mono": true
   },
   "svg": [],
   "imgs": [],
@@ -447,7 +267,7 @@
   "clipped": [],
   "fonts": {
    "Noto Sans TC": true,
-   "Noto Serif TC": false,
+   "Noto Serif TC": true,
    "JetBrains Mono": true
   },
   "svg": [],
@@ -459,7 +279,7 @@
   "clipped": [],
   "fonts": {
    "Noto Sans TC": true,
-   "Noto Serif TC": false,
+   "Noto Serif TC": true,
    "JetBrains Mono": true
   },
   "svg": [],
@@ -472,7 +292,7 @@
   "fonts": {
    "Noto Sans TC": true,
    "Noto Serif TC": true,
-   "JetBrains Mono": false
+   "JetBrains Mono": true
   },
   "svg": [],
   "imgs": [],
@@ -483,8 +303,8 @@
   "clipped": [],
   "fonts": {
    "Noto Sans TC": true,
-   "Noto Serif TC": false,
-   "JetBrains Mono": false
+   "Noto Serif TC": true,
+   "JetBrains Mono": true
   },
   "svg": [],
   "imgs": [],
@@ -495,7 +315,7 @@
   "clipped": [],
   "fonts": {
    "Noto Sans TC": true,
-   "Noto Serif TC": false,
+   "Noto Serif TC": true,
    "JetBrains Mono": true
   },
   "svg": [],
@@ -545,20 +365,8 @@
   ],
   "fonts": {
    "Noto Sans TC": true,
-   "Noto Serif TC": false,
-   "JetBrains Mono": false
-  },
-  "svg": [],
-  "imgs": [],
-  "overlap": []
- },
- "34-stop-checking": {
-  "overflow": [],
-  "clipped": [],
-  "fonts": {
-   "Noto Sans TC": true,
    "Noto Serif TC": true,
-   "JetBrains Mono": false
+   "JetBrains Mono": true
   },
   "svg": [],
   "imgs": [],
@@ -569,8 +377,8 @@
   "clipped": [],
   "fonts": {
    "Noto Sans TC": true,
-   "Noto Serif TC": false,
-   "JetBrains Mono": false
+   "Noto Serif TC": true,
+   "JetBrains Mono": true
   },
   "svg": [],
   "imgs": [],
@@ -581,8 +389,8 @@
   "clipped": [],
   "fonts": {
    "Noto Sans TC": true,
-   "Noto Serif TC": false,
-   "JetBrains Mono": false
+   "Noto Serif TC": true,
+   "JetBrains Mono": true
   },
   "svg": [],
   "imgs": [],
@@ -593,8 +401,8 @@
   "clipped": [],
   "fonts": {
    "Noto Sans TC": true,
-   "Noto Serif TC": false,
-   "JetBrains Mono": false
+   "Noto Serif TC": true,
+   "JetBrains Mono": true
   },
   "svg": [],
   "imgs": [],
@@ -605,8 +413,8 @@
   "clipped": [],
   "fonts": {
    "Noto Sans TC": true,
-   "Noto Serif TC": false,
-   "JetBrains Mono": false
+   "Noto Serif TC": true,
+   "JetBrains Mono": true
   },
   "svg": [],
   "imgs": [],
@@ -617,7 +425,7 @@
   "clipped": [],
   "fonts": {
    "Noto Sans TC": true,
-   "Noto Serif TC": false,
+   "Noto Serif TC": true,
    "JetBrains Mono": true
   },
   "svg": [],
@@ -629,8 +437,8 @@
   "clipped": [],
   "fonts": {
    "Noto Sans TC": true,
-   "Noto Serif TC": false,
-   "JetBrains Mono": false
+   "Noto Serif TC": true,
+   "JetBrains Mono": true
   },
   "svg": [],
   "imgs": [],
@@ -641,8 +449,8 @@
   "clipped": [],
   "fonts": {
    "Noto Sans TC": true,
-   "Noto Serif TC": false,
-   "JetBrains Mono": false
+   "Noto Serif TC": true,
+   "JetBrains Mono": true
   },
   "svg": [],
   "imgs": [],
@@ -653,8 +461,8 @@
   "clipped": [],
   "fonts": {
    "Noto Sans TC": true,
-   "Noto Serif TC": false,
-   "JetBrains Mono": false
+   "Noto Serif TC": true,
+   "JetBrains Mono": true
   },
   "svg": [],
   "imgs": [],
@@ -665,8 +473,8 @@
   "clipped": [],
   "fonts": {
    "Noto Sans TC": true,
-   "Noto Serif TC": false,
-   "JetBrains Mono": false
+   "Noto Serif TC": true,
+   "JetBrains Mono": true
   },
   "svg": [],
   "imgs": [],
@@ -677,7 +485,7 @@
   "clipped": [],
   "fonts": {
    "Noto Sans TC": true,
-   "Noto Serif TC": false,
+   "Noto Serif TC": true,
    "JetBrains Mono": true
   },
   "svg": [],
@@ -689,7 +497,7 @@
   "clipped": [],
   "fonts": {
    "Noto Sans TC": true,
-   "Noto Serif TC": false,
+   "Noto Serif TC": true,
    "JetBrains Mono": true
   },
   "svg": [],
@@ -701,7 +509,7 @@
   "clipped": [],
   "fonts": {
    "Noto Sans TC": true,
-   "Noto Serif TC": false,
+   "Noto Serif TC": true,
    "JetBrains Mono": true
   },
   "svg": [],
@@ -713,7 +521,7 @@
   "clipped": [],
   "fonts": {
    "Noto Sans TC": true,
-   "Noto Serif TC": false,
+   "Noto Serif TC": true,
    "JetBrains Mono": true
   },
   "svg": [],
@@ -725,7 +533,7 @@
   "clipped": [],
   "fonts": {
    "Noto Sans TC": true,
-   "Noto Serif TC": false,
+   "Noto Serif TC": true,
    "JetBrains Mono": true
   },
   "svg": [],
@@ -737,8 +545,8 @@
   "clipped": [],
   "fonts": {
    "Noto Sans TC": true,
-   "Noto Serif TC": false,
-   "JetBrains Mono": false
+   "Noto Serif TC": true,
+   "JetBrains Mono": true
   },
   "svg": [],
   "imgs": [],
@@ -749,8 +557,8 @@
   "clipped": [],
   "fonts": {
    "Noto Sans TC": true,
-   "Noto Serif TC": false,
-   "JetBrains Mono": false
+   "Noto Serif TC": true,
+   "JetBrains Mono": true
   },
   "svg": [],
   "imgs": [],
@@ -761,8 +569,8 @@
   "clipped": [],
   "fonts": {
    "Noto Sans TC": true,
-   "Noto Serif TC": false,
-   "JetBrains Mono": false
+   "Noto Serif TC": true,
+   "JetBrains Mono": true
   },
   "svg": [],
   "imgs": [],
@@ -773,7 +581,7 @@
   "clipped": [],
   "fonts": {
    "Noto Sans TC": true,
-   "Noto Serif TC": false,
+   "Noto Serif TC": true,
    "JetBrains Mono": true
   },
   "svg": [],
@@ -785,7 +593,7 @@
   "clipped": [],
   "fonts": {
    "Noto Sans TC": true,
-   "Noto Serif TC": false,
+   "Noto Serif TC": true,
    "JetBrains Mono": true
   },
   "svg": [],
@@ -798,7 +606,7 @@
   "fonts": {
    "Noto Sans TC": true,
    "Noto Serif TC": true,
-   "JetBrains Mono": false
+   "JetBrains Mono": true
   },
   "svg": [],
   "imgs": [],
@@ -809,8 +617,8 @@
   "clipped": [],
   "fonts": {
    "Noto Sans TC": true,
-   "Noto Serif TC": false,
-   "JetBrains Mono": false
+   "Noto Serif TC": true,
+   "JetBrains Mono": true
   },
   "svg": [],
   "imgs": [],
@@ -822,7 +630,7 @@
   "fonts": {
    "Noto Sans TC": true,
    "Noto Serif TC": true,
-   "JetBrains Mono": false
+   "JetBrains Mono": true
   },
   "svg": [],
   "imgs": [],
@@ -833,7 +641,7 @@
   "clipped": [],
   "fonts": {
    "Noto Sans TC": true,
-   "Noto Serif TC": false,
+   "Noto Serif TC": true,
    "JetBrains Mono": true
   },
   "svg": [],
@@ -845,8 +653,8 @@
   "clipped": [],
   "fonts": {
    "Noto Sans TC": true,
-   "Noto Serif TC": false,
-   "JetBrains Mono": false
+   "Noto Serif TC": true,
+   "JetBrains Mono": true
   },
   "svg": [],
   "imgs": [],
@@ -858,7 +666,7 @@
   "fonts": {
    "Noto Sans TC": true,
    "Noto Serif TC": true,
-   "JetBrains Mono": false
+   "JetBrains Mono": true
   },
   "svg": [],
   "imgs": [],
@@ -870,7 +678,7 @@
   "fonts": {
    "Noto Sans TC": true,
    "Noto Serif TC": true,
-   "JetBrains Mono": false
+   "JetBrains Mono": true
   },
   "svg": [],
   "imgs": [],
@@ -882,7 +690,7 @@
   "fonts": {
    "Noto Sans TC": true,
    "Noto Serif TC": true,
-   "JetBrains Mono": false
+   "JetBrains Mono": true
   },
   "svg": [],
   "imgs": [],
@@ -893,8 +701,8 @@
   "clipped": [],
   "fonts": {
    "Noto Sans TC": true,
-   "Noto Serif TC": false,
-   "JetBrains Mono": false
+   "Noto Serif TC": true,
+   "JetBrains Mono": true
   },
   "svg": [],
   "imgs": [],
@@ -906,7 +714,7 @@
   "fonts": {
    "Noto Sans TC": true,
    "Noto Serif TC": true,
-   "JetBrains Mono": false
+   "JetBrains Mono": true
   },
   "svg": [],
   "imgs": [],
@@ -917,14 +725,242 @@
   "clipped": [],
   "fonts": {
    "Noto Sans TC": true,
-   "Noto Serif TC": false,
-   "JetBrains Mono": false
+   "Noto Serif TC": true,
+   "JetBrains Mono": true
   },
   "svg": [],
   "imgs": [],
   "overlap": []
  },
  "61-next": {
+  "overflow": [],
+  "clipped": [],
+  "fonts": {
+   "Noto Sans TC": true,
+   "Noto Serif TC": true,
+   "JetBrains Mono": true
+  },
+  "svg": [],
+  "imgs": [],
+  "overlap": []
+ },
+ "90-appendix": {
+  "overflow": [],
+  "clipped": [],
+  "fonts": {
+   "Noto Sans TC": true,
+   "Noto Serif TC": true,
+   "JetBrains Mono": true
+  },
+  "svg": [],
+  "imgs": [],
+  "overlap": []
+ },
+ "08-quote-one-percent": {
+  "overflow": [],
+  "clipped": [],
+  "fonts": {
+   "Noto Sans TC": true,
+   "Noto Serif TC": true,
+   "JetBrains Mono": true
+  },
+  "svg": [],
+  "imgs": [],
+  "overlap": []
+ },
+ "04-data-canaries": {
+  "overflow": [],
+  "clipped": [],
+  "fonts": {
+   "Noto Sans TC": true,
+   "Noto Serif TC": true,
+   "JetBrains Mono": true
+  },
+  "svg": [],
+  "imgs": [],
+  "overlap": []
+ },
+ "05-two-voices": {
+  "overflow": [],
+  "clipped": [],
+  "fonts": {
+   "Noto Sans TC": true,
+   "Noto Serif TC": true,
+   "JetBrains Mono": true
+  },
+  "svg": [],
+  "imgs": [],
+  "overlap": []
+ },
+ "06b-data-occupations": {
+  "overflow": [],
+  "clipped": [],
+  "fonts": {
+   "Noto Sans TC": true,
+   "Noto Serif TC": true,
+   "JetBrains Mono": true
+  },
+  "svg": [],
+  "imgs": [],
+  "overlap": []
+ },
+ "06c-industry-demands": {
+  "overflow": [],
+  "clipped": [],
+  "fonts": {
+   "Noto Sans TC": true,
+   "Noto Serif TC": true,
+   "JetBrains Mono": true
+  },
+  "svg": [],
+  "imgs": [],
+  "overlap": []
+ },
+ "09-data-top-and-leveling": {
+  "overflow": [],
+  "clipped": [],
+  "fonts": {
+   "Noto Sans TC": true,
+   "Noto Serif TC": true,
+   "JetBrains Mono": true
+  },
+  "svg": [],
+  "imgs": [],
+  "overlap": []
+ },
+ "12-question-major": {
+  "overflow": [],
+  "clipped": [],
+  "fonts": {
+   "Noto Sans TC": true,
+   "Noto Serif TC": true,
+   "JetBrains Mono": true
+  },
+  "svg": [],
+  "imgs": [],
+  "overlap": []
+ },
+ "13-data-taiwan-major": {
+  "overflow": [],
+  "clipped": [],
+  "fonts": {
+   "Noto Sans TC": true,
+   "Noto Serif TC": true,
+   "JetBrains Mono": true
+  },
+  "svg": [],
+  "imgs": [],
+  "overlap": []
+ },
+ "15-eight-fields": {
+  "overflow": [],
+  "clipped": [],
+  "fonts": {
+   "Noto Sans TC": true,
+   "Noto Serif TC": true,
+   "JetBrains Mono": true
+  },
+  "svg": [],
+  "imgs": [],
+  "overlap": []
+ },
+ "16c-five-years": {
+  "overflow": [],
+  "clipped": [],
+  "fonts": {
+   "Noto Sans TC": true,
+   "Noto Serif TC": true,
+   "JetBrains Mono": true
+  },
+  "svg": [],
+  "imgs": [],
+  "overlap": []
+ },
+ "17b-how-to-use-well": {
+  "overflow": [],
+  "clipped": [],
+  "fonts": {
+   "Noto Sans TC": true,
+   "Noto Serif TC": true,
+   "JetBrains Mono": true
+  },
+  "svg": [],
+  "imgs": [],
+  "overlap": []
+ },
+ "19-data-jagged-frontier": {
+  "overflow": [],
+  "clipped": [],
+  "fonts": {
+   "Noto Sans TC": true,
+   "Noto Serif TC": true,
+   "JetBrains Mono": true
+  },
+  "svg": [],
+  "imgs": [],
+  "overlap": []
+ },
+ "20-data-feel-vs-real": {
+  "overflow": [],
+  "clipped": [],
+  "fonts": {
+   "Noto Sans TC": true,
+   "Noto Serif TC": true,
+   "JetBrains Mono": true
+  },
+  "svg": [],
+  "imgs": [],
+  "overlap": []
+ },
+ "22-literacy-nine": {
+  "overflow": [],
+  "clipped": [],
+  "fonts": {
+   "Noto Sans TC": true,
+   "Noto Serif TC": true,
+   "JetBrains Mono": true
+  },
+  "svg": [],
+  "imgs": [],
+  "overlap": []
+ },
+ "23-data-think-first": {
+  "overflow": [],
+  "clipped": [],
+  "fonts": {
+   "Noto Sans TC": true,
+   "Noto Serif TC": true,
+   "JetBrains Mono": true
+  },
+  "svg": [],
+  "imgs": [],
+  "overlap": []
+ },
+ "26-one-plus-ai": {
+  "overflow": [],
+  "clipped": [],
+  "fonts": {
+   "Noto Sans TC": true,
+   "Noto Serif TC": true,
+   "JetBrains Mono": true
+  },
+  "svg": [],
+  "imgs": [],
+  "overlap": []
+ },
+ "28c-tools-converge": {
+  "overflow": [],
+  "clipped": [],
+  "fonts": {
+   "Noto Sans TC": true,
+   "Noto Serif TC": true,
+   "JetBrains Mono": true
+  },
+  "svg": [],
+  "imgs": [],
+  "overlap": []
+ },
+ "34-stop-checking": {
   "overflow": [],
   "clipped": [],
   "fonts": {
