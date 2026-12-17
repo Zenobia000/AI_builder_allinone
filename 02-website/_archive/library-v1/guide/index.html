@@ -1,0 +1,374 @@
+<!doctype html>
+<html lang="zh-Hant">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>做一頁網站</title>
+<style>
+:root {
+  --bg: #faf8f4;
+  --panel: #ffffff;
+  --ink: #1f1d1a;
+  --sub: #6a655d;
+  --line: #e6e1d8;
+  --soft: #f2eee6;
+  --brand: #b45a2c;
+  --brand-ink: #ffffff;
+  --code-bg: #1f1d1a;
+  --code-ink: #f6f2ea;
+  --dao: #8a4b2a; --shu: #2f6b5a; --fa: #3d5a8a; --qi: #6b5a2f;
+  --ok: #2f6b3a;
+}
+@media (prefers-color-scheme: dark) {
+  :root:not([data-theme="light"]) {
+    --bg: #161513; --panel: #1f1d1a; --ink: #f1ede6; --sub: #a9a297; --line: #34312c; --soft: #26231f;
+    --brand: #e08a5c; --brand-ink: #1a0f08; --code-bg: #0e0d0c; --code-ink: #f1ede6;
+    --dao: #e3a07a; --shu: #7cc2ad; --fa: #9db5e0; --qi: #d2bd84; --ok: #8fd39a;
+  }
+}
+:root[data-theme="dark"] {
+  --bg: #161513; --panel: #1f1d1a; --ink: #f1ede6; --sub: #a9a297; --line: #34312c; --soft: #26231f;
+  --brand: #e08a5c; --brand-ink: #1a0f08; --code-bg: #0e0d0c; --code-ink: #f1ede6;
+  --dao: #e3a07a; --shu: #7cc2ad; --fa: #9db5e0; --qi: #d2bd84; --ok: #8fd39a;
+}
+* { box-sizing: border-box; margin: 0; padding: 0; }
+html { scroll-behavior: smooth; scroll-padding-top: 72px; }
+body { background: var(--bg); color: var(--ink); font-family: system-ui, "Noto Sans TC", "Microsoft JhengHei", sans-serif; font-size: 17px; line-height: 1.75; overflow-x: hidden; }
+a { color: var(--brand); }
+.wrap { width: min(920px, 100% - 32px); margin-inline: auto; }
+code { font-family: ui-monospace, "Cascadia Code", Consolas, monospace; font-size: .9em; background: var(--soft); padding: .1em .35em; border-radius: 4px; }
+
+/* top nav */
+.topnav { position: sticky; top: 0; z-index: 10; background: color-mix(in srgb, var(--bg) 92%, transparent); backdrop-filter: blur(8px); border-bottom: 1px solid var(--line); }
+.topnav .wrap { display: flex; align-items: center; gap: 6px; height: 56px; overflow-x: auto; scrollbar-width: none; }
+.topnav a { flex: none; text-decoration: none; color: var(--sub); font-size: .9rem; padding: 6px 10px; border-radius: 999px; }
+.topnav a:hover { background: var(--soft); color: var(--ink); }
+.topnav .home { color: var(--ink); font-weight: 700; margin-right: auto; padding-left: 0; }
+
+/* hero */
+.hero { padding: 56px 0 32px; }
+.kicker { color: var(--brand); font-weight: 700; font-size: .9rem; letter-spacing: .04em; }
+.hero h1 { font-size: clamp(2rem, 6vw, 3rem); line-height: 1.2; margin: 8px 0 14px; }
+.hero p { color: var(--sub); max-width: 38em; }
+
+/* compare table */
+.compare { margin: 28px 0 8px; border: 1px solid var(--line); border-radius: 14px; overflow: hidden; background: var(--panel); }
+.compare .row { display: grid; grid-template-columns: 3.2rem 1fr 1fr 1fr; border-top: 1px solid var(--line); }
+.compare .row:first-child { border-top: 0; background: var(--soft); font-weight: 700; font-size: .9rem; color: var(--sub); }
+.compare .row > div { padding: 10px 14px; }
+.compare .n { font-weight: 700; color: var(--sub); text-align: center; }
+.tag { display: inline-block; font-size: .78rem; font-weight: 700; padding: 1px 9px; border-radius: 999px; border: 1px solid currentColor; white-space: nowrap; }
+.tag.dao { color: var(--dao); } .tag.shu { color: var(--shu); } .tag.fa { color: var(--fa); } .tag.qi { color: var(--qi); }
+
+.four { display: grid; grid-template-columns: repeat(4, 1fr); gap: 12px; margin-top: 16px; }
+.four div { background: var(--panel); border: 1px solid var(--line); border-radius: 12px; padding: 14px; font-size: .92rem; color: var(--sub); }
+.four b { display: block; font-size: 1.05rem; margin-bottom: 2px; }
+.four .dao b { color: var(--dao); } .four .shu b { color: var(--shu); } .four .fa b { color: var(--fa); } .four .qi b { color: var(--qi); }
+
+h2.sec { font-size: 1.5rem; margin: 48px 0 12px; }
+.note { background: var(--soft); border-radius: 12px; padding: 14px 18px; color: var(--sub); font-size: .95rem; }
+.checklist { list-style: none; display: grid; gap: 6px; margin-top: 10px; }
+.checklist li { display: flex; gap: 10px; align-items: flex-start; }
+.checklist input { margin-top: .45em; width: 18px; height: 18px; accent-color: var(--ok); flex: none; }
+
+/* step card */
+.step { background: var(--panel); border: 1px solid var(--line); border-radius: 18px; padding: clamp(20px, 4vw, 32px); margin-top: 24px; }
+.step-head { display: flex; flex-wrap: wrap; align-items: center; gap: 10px; }
+.step-no { display: grid; place-items: center; width: 40px; height: 40px; border-radius: 50%; background: var(--ink); color: var(--bg); font-weight: 800; flex: none; }
+.step h3 { font-size: 1.35rem; line-height: 1.3; }
+.step .time { margin-left: auto; color: var(--sub); font-size: .9rem; }
+.why { margin: 12px 0 4px; font-size: 1.05rem; }
+.why::before { content: "為什麼："; color: var(--sub); }
+.meta { display: grid; grid-template-columns: 1fr 1fr; gap: 12px; margin: 16px 0; }
+.meta > div { background: var(--soft); border-radius: 10px; padding: 12px 14px; font-size: .95rem; }
+.meta b { display: block; font-size: .8rem; color: var(--sub); letter-spacing: .04em; }
+.label { font-size: .82rem; font-weight: 700; color: var(--sub); margin: 18px 0 6px; letter-spacing: .04em; }
+
+/* prompt box */
+.prompt { position: relative; background: var(--code-bg); color: var(--code-ink); border-radius: 12px; padding: 14px 92px 14px 16px; font-size: .98rem; line-height: 1.65; white-space: pre-wrap; margin-top: 8px; }
+.prompt + .prompt { margin-top: 10px; }
+.prompt .hint { display: block; font-size: .78rem; opacity: .6; margin-bottom: 2px; }
+.copy { position: absolute; top: 10px; right: 10px; border: 0; border-radius: 8px; padding: 6px 12px; background: var(--brand); color: var(--brand-ink); font: inherit; font-size: .85rem; font-weight: 700; cursor: pointer; }
+.copy.done { background: var(--ok); color: #fff; }
+.fill { color: #f3c68f; }
+
+details.stuck { margin-top: 14px; border-top: 1px dashed var(--line); padding-top: 10px; }
+details.stuck summary { cursor: pointer; color: var(--sub); font-size: .95rem; }
+details.stuck ul { margin: 8px 0 0 1.2em; font-size: .95rem; }
+details.adv { margin-top: 16px; background: var(--soft); border-radius: 12px; padding: 12px 16px; }
+details.adv summary { cursor: pointer; font-weight: 700; }
+details.adv ol { margin: 8px 0 0 1.3em; font-size: .95rem; }
+
+/* gallery */
+.gallery { display: grid; grid-template-columns: repeat(auto-fill, minmax(190px, 1fr)); gap: 12px; margin-top: 10px; }
+.gallery a { display: block; text-decoration: none; color: var(--ink); background: var(--soft); border: 1px solid var(--line); border-radius: 12px; overflow: hidden; }
+.gallery a:hover { border-color: var(--brand); }
+.gallery img { display: block; width: 100%; aspect-ratio: 4 / 3; object-fit: cover; object-position: top; background: var(--line); }
+.gallery span { display: block; padding: 8px 10px; font-size: .9rem; line-height: 1.4; }
+.gallery small { display: block; color: var(--sub); font-size: .8rem; }
+
+.pattern { display: grid; grid-template-columns: auto 1fr; gap: 6px 14px; font-size: .95rem; margin-top: 8px; }
+.pattern dt { font-weight: 700; }
+footer.end { margin: 64px 0 40px; color: var(--sub); font-size: .9rem; border-top: 1px solid var(--line); padding-top: 20px; }
+
+@media (max-width: 640px) {
+  .compare .row { grid-template-columns: 2.2rem 1fr 1fr; }
+  .compare .row > div:nth-child(4) { grid-column: 2 / -1; padding-top: 0; }
+  .compare .row:first-child > div:nth-child(4) { display: none; }
+  .four { grid-template-columns: 1fr 1fr; }
+  .meta { grid-template-columns: 1fr; }
+  .step .time { margin-left: 50px; width: 100%; }
+  .prompt { padding-right: 16px; padding-top: 46px; }
+}
+</style>
+</head>
+<body>
+
+<nav class="topnav" aria-label="步驟"><div class="wrap">
+  <a class="home" href="#top">做一頁網站</a>
+  <a href="#before">開始前</a>
+  <a href="#s1">1 需求單</a>
+  <a href="#s2">2 內容</a>
+  <a href="#s3">3 骨架</a>
+  <a href="#s4">4 風格</a>
+  <a href="#s5">5 修改驗收</a>
+  <a href="#s6">6 上線</a>
+</div></nav>
+
+<header class="hero wrap" id="top">
+  <div class="kicker">專案一・一頁式網站・約 100 分鐘</div>
+  <h1>做網站，就像做一份簡報</h1>
+  <p>做簡報時，你不會一打開 PowerPoint 就先挑配色。你會先想「給誰看」，再寫每一頁的內容，然後選版型，最後才套佈景主題。做網站也一樣。照這個順序，每一步只做一個決定，AI 就不會亂做。</p>
+
+  <div class="compare" role="table" aria-label="做簡報和做網站的對照">
+    <div class="row" role="row"><div class="n">步</div><div>做簡報</div><div>做網站</div><div>這一步在練</div></div>
+    <div class="row" role="row"><div class="n">1</div><div>這份簡報給誰看？</div><div>需求單 <code>brief.md</code></div><div><span class="tag dao">道</span> 為誰做、要他做什麼</div></div>
+    <div class="row" role="row"><div class="n">2</div><div>寫大綱和每頁文字</div><div>內容表 <code>content.md</code></div><div><span class="tag shu">術</span> 先想清楚再做</div></div>
+    <div class="row" role="row"><div class="n">3</div><div>選版型</div><div>挑一個骨架</div><div><span class="tag shu">術</span> 用挑的，不用寫</div></div>
+    <div class="row" role="row"><div class="n">4</div><div>選佈景主題</div><div>挑三個風格比一比</div><div><span class="tag shu">術</span> 看過再決定</div></div>
+    <div class="row" role="row"><div class="n">5</div><div>一頁一頁修</div><div>一次只改一區，再驗收</div><div><span class="tag fa">法</span> 照標準檢查</div></div>
+    <div class="row" role="row"><div class="n">6</div><div>匯出、存成範本</div><div>上線，整理成 skill</div><div><span class="tag qi">器</span>→<span class="tag fa">法</span> 工具會換，做法留下</div></div>
+  </div>
+
+  <div class="four">
+    <div class="dao"><b>道</b>為誰做。方向由你決定，AI 不能替你決定。</div>
+    <div class="shu"><b>術</b>先想、挑選。你的判斷決定作品能好到哪裡。</div>
+    <div class="fa"><b>法</b>驗收、沉澱。每做一次，就留下一份做法。</div>
+    <div class="qi"><b>器</b>工具。Claude Code 會換，你學到的不會過期。</div>
+  </div>
+</header>
+
+<main class="wrap">
+
+<h2 class="sec" id="before">開始前</h2>
+<ul class="checklist" data-save="before">
+  <li><input type="checkbox" id="b1"><label for="b1">在 VS Code 用「開啟資料夾」打開 <code>02-website/starter</code>（不是整個課程資料夾）。</label></li>
+  <li><input type="checkbox" id="b2"><label for="b2">打開 Claude Code，確認它看得到 <code>CLAUDE.md</code>、<code>brief.md</code>、<code>content.md</code>。</label></li>
+  <li><input type="checkbox" id="b3"><label for="b3">步驟 1 到 6 都在<strong>同一個對話</strong>裡做。如果不小心關掉了，貼上：「請先讀 CLAUDE.md、brief.md、content.md，我做到步驟 ＿」。</label></li>
+</ul>
+<p class="note" style="margin-top:14px">提示詞都寫好了，按「複製」貼進 Claude Code 就好。橘色的 <span style="color:var(--brand)">＿＿</span> 是要你換成自己答案的地方。AI 該怎麼做，已經寫在 <code>CLAUDE.md</code> 裡，所以你只要講很短的一句話。</p>
+
+<!-- STEP 1 -->
+<section class="step" id="s1">
+  <div class="step-head"><span class="step-no">1</span><h3>需求單：想清楚給誰看</h3><span class="tag dao">道</span><span class="time">15 分鐘</span></div>
+  <p class="why">不知道給誰看，AI 只能猜，做出來就是「看起來還行，但不是你要的」。</p>
+  <div class="meta">
+    <div><b>你做什麼</b>回答 AI 的 6 個問題，每題它會先給你幾個選項。</div>
+    <div><b>會得到</b>填好的 <code>brief.md</code></div>
+  </div>
+  <div class="label">複製這句</div>
+  <div class="prompt"><button class="copy">複製</button>步驟 1：我要幫一家店做一頁網站，請一題一題問我，填好 brief.md。</div>
+  <div class="label">過關檢查</div>
+  <ul class="checklist" data-save="s1">
+    <li><input type="checkbox" id="s1a"><label for="s1a">第 3 格只有<strong>一件</strong>事（例如「加 LINE 訂豆」，不是「加 LINE 和追 IG」）</label></li>
+    <li><input type="checkbox" id="s1b"><label for="s1b">第 4 格是事實，不是「用心」「品質好」</label></li>
+    <li><input type="checkbox" id="s1c"><label for="s1c">第 6 格至少寫了兩個「不要」</label></li>
+  </ul>
+  <details class="stuck"><summary>卡住怎麼辦</summary><ul>
+    <li>想不出店：就做咖啡豆店（照片已經準備好），你是老闆，店名和特色自己決定。</li>
+    <li>不知道怎麼回答：直接說「給我三個選項」。</li>
+  </ul></details>
+</section>
+
+<!-- STEP 2 -->
+<section class="step" id="s2">
+  <div class="step-head"><span class="step-no">2</span><h3>內容：先把每一區的字寫好</h3><span class="tag shu">術</span><span class="time">15 分鐘</span></div>
+  <p class="why">網頁上的字如果讓 AI 當場寫，它會編出不存在的價格和故事。先寫好，AI 只負責排版。</p>
+  <div class="meta">
+    <div><b>你做什麼</b>AI 一區一區問你要放什麼字、配哪張照片。</div>
+    <div><b>會得到</b>填好的 <code>content.md</code></div>
+  </div>
+  <div class="label">複製這句</div>
+  <div class="prompt"><button class="copy">複製</button>步驟 2：照 brief.md，一區一區問我，幫我填好 content.md。</div>
+  <div class="prompt"><span class="hint">時間不夠時改用這句</span><button class="copy">複製</button>步驟 2：用 examples/content-coffee.md 當底稿，只問我想改的地方。</div>
+  <div class="label">過關檢查</div>
+  <ul class="checklist" data-save="s2">
+    <li><input type="checkbox" id="s2a"><label for="s2a">每個商品都有價格（或標了【待提供】）</label></li>
+    <li><input type="checkbox" id="s2b"><label for="s2b">故事裡有具體的人、時間或做法</label></li>
+    <li><input type="checkbox" id="s2c"><label for="s2c">每張照片都說得出為什麼放這裡</label></li>
+  </ul>
+  <details class="stuck"><summary>卡住怎麼辦</summary><ul>
+    <li>不想要某一區（例如沒有常見問題）：直接說「不要 #info」。</li>
+    <li>覺得文字太硬：說「#story 改得像在跟朋友聊天」。</li>
+  </ul></details>
+</section>
+
+<!-- STEP 3 -->
+<section class="step" id="s3">
+  <div class="step-head"><span class="step-no">3</span><h3>骨架：挑一個版型</h3><span class="tag shu">術</span><span class="time">10 分鐘</span></div>
+  <p class="why">先用灰階確認「東西放對地方」。顏色會讓人分心，這一步先不看。</p>
+  <div class="meta">
+    <div><b>你做什麼</b>從下面 6 個挑一個，點圖可以打開來看。</div>
+    <div><b>會得到</b>灰階的 <code>index.html</code>，裡面是你的內容</div>
+  </div>
+  <div class="gallery">
+    <a href="../starter/library/skeletons/a-center.html" target="_blank"><img src="../starter/library/skeletons/previews/a-center.webp" alt="置中主視覺骨架" loading="lazy"><span>a-center 置中主視覺<small>最通用，不知道選什麼就選它</small></span></a>
+    <a href="../starter/library/skeletons/b-split.html" target="_blank"><img src="../starter/library/skeletons/previews/b-split.webp" alt="左右分割骨架" loading="lazy"><span>b-split 左右分割<small>有一張好照片，按鈕要第一眼看到</small></span></a>
+    <a href="../starter/library/skeletons/c-story.html" target="_blank"><img src="../starter/library/skeletons/previews/c-story.webp" alt="故事捲動骨架" loading="lazy"><span>c-story 故事捲動<small>有故事、照片好看，讓人慢慢讀</small></span></a>
+    <a href="../starter/library/skeletons/d-bento.html" target="_blank"><img src="../starter/library/skeletons/previews/d-bento.webp" alt="格狀拼貼骨架" loading="lazy"><span>d-bento 格狀拼貼<small>資訊多，想一眼看完重點</small></span></a>
+    <a href="../starter/library/skeletons/e-magazine.html" target="_blank"><img src="../starter/library/skeletons/previews/e-magazine.webp" alt="雜誌欄骨架" loading="lazy"><span>e-magazine 雜誌欄<small>要有質感，像生活風格雜誌</small></span></a>
+    <a href="../starter/library/skeletons/f-menu.html" target="_blank"><img src="../starter/library/skeletons/previews/f-menu.webp" alt="商品清單骨架" loading="lazy"><span>f-menu 商品清單<small>商品和價格是重點，像菜單</small></span></a>
+  </div>
+  <div class="label">複製這句</div>
+  <div class="prompt"><button class="copy">複製</button>步驟 3：我選骨架 <span class="fill">b-split</span>，照 content.md 做出 index.html。</div>
+  <div class="label">過關檢查</div>
+  <ul class="checklist" data-save="s3">
+    <li><input type="checkbox" id="s3a"><label for="s3a">雙擊 <code>index.html</code> 打得開，上面是<strong>你的</strong>內容，不是咖啡店範例</label></li>
+    <li><input type="checkbox" id="s3b"><label for="s3b">第一屏看得到按鈕</label></li>
+    <li><input type="checkbox" id="s3c"><label for="s3c">區塊順序是你要的（不對就說「把 #products 移到 #story 前面」）</label></li>
+  </ul>
+</section>
+
+<!-- STEP 4 -->
+<section class="step" id="s4">
+  <div class="step-head"><span class="step-no">4</span><h3>風格：挑三個，放在一起比</h3><span class="tag shu">術</span><span class="time">15 分鐘</span></div>
+  <p class="why">只看一個版本很難判斷好不好，三個放在一起比，馬上知道自己喜歡哪個。換風格只換一個檔案，內容和版面都不會亂。</p>
+  <div class="meta">
+    <div><b>你做什麼</b>從下面挑 3 個，對照 brief.md 第 5 格的形容詞。看完 v1～v3 選一個。</div>
+    <div><b>會得到</b><code>v1～v3.html</code> 比較，選定後留下 <code>tokens.css</code> 和 <code>DESIGN.md</code></div>
+  </div>
+  <div class="gallery">
+    <a href="../starter/library/skeletons/b-split.html?style=01-minimal" target="_blank"><img src="../starter/library/styles/01-minimal/preview.webp" alt="極簡風格" loading="lazy"><span>01-minimal 極簡<small>留白多、黑白、安靜</small></span></a>
+    <a href="../starter/library/skeletons/b-split.html?style=02-neubrutal" target="_blank"><img src="../starter/library/styles/02-neubrutal/preview.webp" alt="新粗獷風格" loading="lazy"><span>02-neubrutal 新粗獷<small>粗黑框、鮮豔、有個性</small></span></a>
+    <a href="../starter/library/skeletons/b-split.html?style=03-organic" target="_blank"><img src="../starter/library/styles/03-organic/preview.webp" alt="自然有機風格" loading="lazy"><span>03-organic 自然有機<small>米色、橄欖綠、溫暖</small></span></a>
+    <a href="../starter/library/skeletons/b-split.html?style=04-swiss" target="_blank"><img src="../starter/library/styles/04-swiss/preview.webp" alt="瑞士現代主義風格" loading="lazy"><span>04-swiss 瑞士現代主義<small>格線、大粗體、黑白紅</small></span></a>
+    <a href="../starter/library/skeletons/b-split.html?style=05-paper" target="_blank"><img src="../starter/library/styles/05-paper/preview.webp" alt="電子紙風格" loading="lazy"><span>05-paper 電子紙<small>像紙本書、全頁明體</small></span></a>
+    <a href="../starter/library/skeletons/b-split.html?style=06-editorial" target="_blank"><img src="../starter/library/styles/06-editorial/preview.webp" alt="雜誌感風格" loading="lazy"><span>06-editorial 雜誌感<small>細明體大標、大照片</small></span></a>
+    <a href="../starter/library/skeletons/b-split.html?style=07-dark" target="_blank"><img src="../starter/library/styles/07-dark/preview.webp" alt="深色風格" loading="lazy"><span>07-dark 深色<small>近黑底、琥珀按鈕</small></span></a>
+    <a href="../starter/library/skeletons/b-split.html?style=08-soft-clay" target="_blank"><img src="../starter/library/styles/08-soft-clay/preview.webp" alt="軟黏土風格" loading="lazy"><span>08-soft-clay 軟黏土<small>圓圓膨膨、暖色、可愛</small></span></a>
+  </div>
+  <div class="label">先複製這句，做出三個版本</div>
+  <div class="prompt"><button class="copy">複製</button>步驟 4：用 <span class="fill">02-neubrutal</span>、<span class="fill">03-organic</span>、<span class="fill">06-editorial</span> 做三個版本給我比較。</div>
+  <div class="label">看完再複製這句</div>
+  <div class="prompt"><button class="copy">複製</button>我選 <span class="fill">v2</span>，把它定下來。</div>
+  <div class="label">過關檢查</div>
+  <ul class="checklist" data-save="s4">
+    <li><input type="checkbox" id="s4a"><label for="s4a">三個版本的文字和版面都一樣，只有長相不同</label></li>
+    <li><input type="checkbox" id="s4b"><label for="s4b">說得出為什麼選這個（對應 brief.md 第 5 格的哪個形容詞）</label></li>
+    <li><input type="checkbox" id="s4c"><label for="s4c">資料夾最上層有 <code>tokens.css</code> 和 <code>DESIGN.md</code></label></li>
+  </ul>
+  <details class="adv"><summary>進階：用 Google Stitch 從你喜歡的網站抓風格</summary>
+    <p style="margin-top:8px;font-size:.95rem">素材庫沒有你要的感覺時再用。Stitch 是 Google 的免費設計工具，能從一個網站抓出它的配色和字體規則。</p>
+    <ol>
+      <li>到 <a href="https://stitch.withgoogle.com" target="_blank" rel="noopener">stitch.withgoogle.com</a> 用 Google 帳號登入。</li>
+      <li>貼上你喜歡的網站網址，請它整理出設計系統，匯出成 <code>DESIGN.md</code>，放進 starter 資料夾，改名成 <code>my-style.md</code>。</li>
+      <li>回到 Claude Code 說：「照 my-style.md 做一份 tokens.css，變數名稱跟 library/styles 一樣，當作第三個版本。」</li>
+    </ol>
+    <p style="margin-top:8px;font-size:.9rem;color:var(--sub)">Stitch 的功能常常更新，畫面可能跟這裡寫的不一樣；抓不到就回到素材庫挑。</p>
+  </details>
+</section>
+
+<!-- STEP 5 -->
+<section class="step" id="s5">
+  <div class="step-head"><span class="step-no">5</span><h3>一次只改一區，再驗收</h3><span class="tag fa">法</span><span class="time">20 分鐘</span></div>
+  <p class="why">說「整個再好看一點」，AI 會整頁重做，原本好的地方也會跟著變。指定區塊，它就只動那一塊。</p>
+  <div class="meta">
+    <div><b>你做什麼</b>打開 <code>index.html</code>，找出最不滿意的一區，用下面的句型改。滿意後驗收。</div>
+    <div><b>會得到</b>修好的網站，加上一份驗收結果</div>
+  </div>
+  <div class="label">萬用句型</div>
+  <div class="prompt"><button class="copy">複製</button>只改 #<span class="fill">hero</span>：<span class="fill">（看到什麼問題）</span>，我希望<span class="fill">（變成什麼樣子）</span>。</div>
+  <dl class="pattern">
+    <dt>#hero</dt><dd>第一眼：店名、一句話、按鈕、主照片</dd>
+    <dt>#story</dt><dd>故事</dd>
+    <dt>#products</dt><dd>商品或服務</dd>
+    <dt>#how</dt><dd>怎麼買、怎麼預約</dd>
+    <dt>#info</dt><dd>營業資訊、常見問題</dd>
+    <dt>#cta</dt><dd>最後再推一次的按鈕</dd>
+  </dl>
+  <p class="note" style="margin-top:12px">要改整站的顏色或字體，說：「整站：按鈕顏色改成深一點的綠」，AI 會改 <code>tokens.css</code>。</p>
+  <div class="label">改完了，複製這句驗收</div>
+  <div class="prompt"><button class="copy">複製</button>步驟 5 驗收：照 brief.md 的檢查表一條一條檢查，告訴我哪條沒過。</div>
+  <div class="label">自己也看一下手機版</div>
+  <p style="font-size:.95rem">用 Chrome 打開 <code>index.html</code> → 按 <code>F12</code> → 點左上角的手機圖示 → 上方寬度填 <code>375</code>。</p>
+  <ul class="checklist" data-save="s5">
+    <li><input type="checkbox" id="s5a"><label for="s5a">檢查表每一條都過了</label></li>
+    <li><input type="checkbox" id="s5b"><label for="s5b">手機版不會左右滑，按鈕第一屏就看得到</label></li>
+    <li><input type="checkbox" id="s5c"><label for="s5c">請旁邊同學看 5 秒，他說得出這是賣什麼的、要按哪裡</label></li>
+  </ul>
+  <details class="stuck"><summary>卡住怎麼辦</summary><ul>
+    <li>改壞了：說「#hero 回到上一個版本」。</li>
+    <li>不知道問題在哪：說「站在 brief.md 第 2 格那種客人的角度，這頁最讓人困惑的一個地方是哪裡？」</li>
+    <li>每次改都差不多：問題可能不在這一區，回頭看 brief.md 或 content.md。</li>
+  </ul></details>
+</section>
+
+<!-- STEP 6 -->
+<section class="step" id="s6">
+  <div class="step-head"><span class="step-no">6</span><h3>上線，把做法存起來</h3><span class="tag qi">器</span><span class="tag fa">法</span><span class="time">15 分鐘</span></div>
+  <p class="why">做完放在電腦裡，沒有人看得到；把做法整理成 skill，下次做作品集就不用從頭來。</p>
+  <div class="meta">
+    <div><b>你做什麼</b>把 <code>deploy</code> 資料夾拖進 Netlify Drop，再請 AI 整理 skill。</div>
+    <div><b>會得到</b>一個網址，加上 <code>skill/website/SKILL.md</code></div>
+  </div>
+  <div class="label">先複製這句</div>
+  <div class="prompt"><button class="copy">複製</button>步驟 6：幫我準備上線用的 deploy 資料夾。</div>
+  <p style="font-size:.95rem;margin-top:8px">打開 <a href="https://app.netlify.com/drop" target="_blank" rel="noopener">app.netlify.com/drop</a>，把 <code>deploy</code> 資料夾整個拖進虛線框，等一下就會拿到網址。用手機打開看看。</p>
+  <div class="label">最後複製這句</div>
+  <div class="prompt"><button class="copy">複製</button>把今天的做法整理成 skill。我學到的三件事是：<span class="fill">＿＿</span>、<span class="fill">＿＿</span>、<span class="fill">＿＿</span>。</div>
+  <ul class="checklist" data-save="s6">
+    <li><input type="checkbox" id="s6a"><label for="s6a">手機打得開網址，照片都有出來</label></li>
+    <li><input type="checkbox" id="s6b"><label for="s6b">SKILL.md 裡寫了你自己這次的決定，不只是通用的步驟</label></li>
+  </ul>
+  <details class="stuck"><summary>卡住怎麼辦</summary><ul>
+    <li>上線後照片破圖：檔名要全小寫、不能有中文和空白。說「檢查 deploy 裡的照片檔名」。</li>
+    <li>回家作業會用到這份 skill：見 <a href="../homework-portfolio.md">homework-portfolio.md</a>。</li>
+  </ul></details>
+</section>
+
+<footer class="end">
+  素材庫說明在 <code>starter/library/README.md</code>。想看 57 種風格：<a href="https://github.com/Zenobia000/webDesign_awesome_template" target="_blank" rel="noopener">webDesign_awesome_template</a>。
+</footer>
+</main>
+
+<script>
+// Copy buttons: copy the prompt text without the button label and hint line.
+document.querySelectorAll(".prompt").forEach(function (box) {
+  var btn = box.querySelector(".copy");
+  btn.addEventListener("click", function () {
+    var clone = box.cloneNode(true);
+    clone.querySelectorAll(".copy, .hint").forEach(function (n) { n.remove(); });
+    var text = clone.textContent.trim();
+    var done = function () { btn.textContent = "已複製"; btn.classList.add("done"); setTimeout(function () { btn.textContent = "複製"; btn.classList.remove("done"); }, 1500); };
+    if (navigator.clipboard && window.isSecureContext) {
+      navigator.clipboard.writeText(text).then(done, function () { fallback(text); done(); });
+    } else { fallback(text); done(); }
+  });
+});
+function fallback(text) {
+  var ta = document.createElement("textarea");
+  ta.value = text; ta.style.position = "fixed"; ta.style.opacity = "0";
+  document.body.appendChild(ta); ta.select();
+  try { document.execCommand("copy"); } catch (e) {}
+  ta.remove();
+}
+// Remember ticked checkboxes in this browser only (optional convenience).
+document.querySelectorAll(".checklist input").forEach(function (cb) {
+  try { cb.checked = localStorage.getItem("web-guide:" + cb.id) === "1"; } catch (e) {}
+  cb.addEventListener("change", function () {
+    try { localStorage.setItem("web-guide:" + cb.id, cb.checked ? "1" : "0"); } catch (e) {}
+  });
+});
+</script>
+</body>
+</html>

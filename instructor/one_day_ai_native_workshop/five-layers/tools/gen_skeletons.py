@@ -1,4 +1,4 @@
-"""Generate the six layout skeletons for 02-website/starter/library/skeletons.
+"""Generate the six layout skeletons for 02-website/_archive/library-v1/starter/library/skeletons.
 
 Each output file is self-contained: shared base CSS + layout CSS + demo content.
 Look (colors, fonts, radius...) comes only from tokens.css variables.
