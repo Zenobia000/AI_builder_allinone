@@ -53,7 +53,7 @@ AI 讀完的結論只是參考，最後以原文和老師說的為準。
 - 使用的工具：<例：Claude（Sonnet），透過 VS Code 的 Claude Code 擴充套件>
 - 使用日期：<年/月/日>
 - 用在哪些部分：
-  - <例：請 AI 整理訪談逐字稿的 5 個主題>
+  - <例：請 AI 讀完整份訪談字幕，整理出內容地圖>
   - <例：請 AI 寫 ffmpeg 剪接指令>
 - 沒有用 AI 的部分：
   - <例：選哪一段當重點、故事順序、結論>
@@ -66,7 +66,7 @@ AI 讀完的結論只是參考，最後以原文和老師說的為準。
 
 寫得好的揭露有兩個特徵：
 
-- **具體**：寫「請 AI 列出 5 個主題，我選了第 2 個」，不要只寫「有使用 AI 輔助」。
+- **具體**：寫「請 AI 列出內容地圖，我親自看畫面後選了第 2 段」，不要只寫「有使用 AI 輔助」。
 - **看得出你的判斷**：「沒有用 AI 的部分」和「我修改了什麼」這兩格，最能讓老師看到你的貢獻。
 
 ## 第三步：別人的素材也要標出處
@@ -76,8 +76,8 @@ AI 使用聲明講的是工具。如果作品裡用了別人的影片、圖片�
 以今天的實作二為例，素材是 CC BY-SA 授權，片尾或說明欄要放出處卡：
 
 ```
-Source: "Yoshua Bengio Extra Footage 1: Brainstorm with students", VPRO – The Mind of the Universe,
-Wikimedia Commons, CC BY-SA 3.0 NL. Edited (cut, cropped, Chinese subtitles) by <你的名字>. This Short: CC BY-SA.
+Source: "Yoshua Bengio: Extra footage 2", VPRO – The Mind of the Universe,
+themindoftheuniverse.org, CC BY-SA 3.0 NL. Edited (cut, cropped, Chinese subtitles) by <你的名字>. This Short: CC BY-SA.
 ```
 
 ## 三件不要做的事

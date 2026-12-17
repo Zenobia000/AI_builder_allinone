@@ -3,7 +3,7 @@
 ## 先講結論
 
 1. **素材從 Wikimedia Commons 下載，不要從 YouTube。** Commons 每個檔案頁都寫明授權，能直接下載原始檔，也不會碰到 YouTube 服務條款禁止下載的問題，Windows 上也不用另外裝 yt-dlp 和 Deno。
-2. **標準題建議用 Yoshua Bengio 跟 MILA 學生討論的那段（VPRO《The Mind of the Universe》，20 分鐘，CC BY-SA）。** 主題是 AI 大師怎麼帶學生，剛好對上「學界接業界」的課程定位。
+2. **標準題用 Yoshua Bengio: Extra footage 2（下表 A3，VPRO《The Mind of the Universe》，30 分鐘，CC BY-SA）。** 原本建議的 A（和 MILA 學生討論）官方字幕檔是空的；A3 有官方英文字幕，學生不用自己轉逐字稿。學生下載整支，不另外切段。
 3. **TED 不能用。** TED 官方寫明 CC BY-NC-ND 4.0，禁止剪接、截短、做片段。
 4. **工具只裝三樣：ffmpeg、Python、faster-whisper。** Claude 負責排故事大綱、翻譯中文字幕、寫 ffmpeg 指令。現成的 Shorts skill 留到課後再介紹；課堂上讓學生聊著聊著自己做出來，最後再整理成自己的 SKILL.md。這跟「拆解流程、迭代、沉澱」的教學方式一致。
 
@@ -32,9 +32,9 @@
 
 | # | 影片 | 長度 | 授權 | 適合做什麼 | 注意 |
 |---|---|---|---|---|---|
-| **A（建議當標準題）** | [Yoshua Bengio Extra Footage 1: Brainstorm with students（VPRO）](https://commons.wikimedia.org/wiki/File:Yoshua_Bengio_Extra_Footage_1-_Brainstorm_with_students-VPRO-The_Mind_of_the_Universe.ogv) | 20:08 | CC BY-SA 3.0 NL | 圖靈獎得主在 MILA 跟學生討論 backpropagation 怎麼推廣，跟「學界 vs 業界」主題直接相關 | 原檔是 1080p ogv，約 1GB。老師要先轉成 mp4 再發給學生，見第 4 節 |
+| A（原本的標準題，沒有字幕） | [Yoshua Bengio Extra Footage 1: Brainstorm with students（VPRO）](https://commons.wikimedia.org/wiki/File:Yoshua_Bengio_Extra_Footage_1-_Brainstorm_with_students-VPRO-The_Mind_of_the_Universe.ogv) | 20:08 | CC BY-SA 3.0 NL | 圖靈獎得主在 MILA 跟學生討論 backpropagation 怎麼推廣，跟「學界 vs 業界」主題直接相關 | 原檔是 1080p ogv，約 1GB。老師要先轉成 mp4 再發給學生，見第 4 節 |
 | A2（備案） | [Yoshua Bengio Extra Footage 3](https://commons.wikimedia.org/wiki/File:Yoshua_Bengio-_Extra_Footage_3-VPRO-The_Mind_of_the_Universe.ogv) | 10:30 | CC BY-SA 3.0 NL | 解釋他用的方程式，也聊他喜歡的歌，有反差感，好下 hook | 395MB |
-| A3（內容最好但太長） | [Yoshua Bengio Extra footage 2](https://commons.wikimedia.org/wiki/File:Yoshua_Bengio-_Extra_footage_2-VPRO-The_Mind_of_the_Universe.ogv) | 30:21 | CC BY-SA 3.0 NL | deep learning 和 AI 的未來 | 老師要先挑一段約 10 分鐘的區間 |
+| **A3（現在的標準題）** | [Yoshua Bengio Extra footage 2](https://commons.wikimedia.org/wiki/File:Yoshua_Bengio-_Extra_footage_2-VPRO-The_Mind_of_the_Universe.ogv) | 30:21 | CC BY-SA 3.0 NL | deep learning 和 AI 的未來 | 只有它有官方英文字幕；學生從官網下載整支 mp4 和 SRT |
 | **B（學生自選或暖身題）** | [Wikimedia CEO Maryana Iskander Interview（Wikimania 2025）](https://commons.wikimedia.org/wiki/File:Wikimedia_CEO_Maryana_Iskander_Interview_by_Delwar.webm) | 3:04 | **CC BY 4.0** | 2025 年的新素材，提到「human at the center of the technology」 | 短、轉錄快，也適合當備案 |
 | C（話題性高） | [We caught up with AMD's CEO Lisa Su to talk about AI!（極客灣 Geekerwan）](https://commons.wikimedia.org/wiki/File:We_caught_up_with_AMD's_CEO_Lisa_Su_to_talk_about_AI!.webm) | 10:06 | CC BY 3.0（來源：[YouTube](https://www.youtube.com/watch?v=UA_oGpM7Mtc)） | 台灣學生對蘇姿丰有共鳴 | ⚠️ Commons 頁寫「License review needed」，授權還沒經管理員複核。⚠️ 片中講什麼語言、有沒有 AMD 活動畫面，我都沒確認。建議只當老師示範，不要列為標準題 |
 | D | [Pascale Fung on building robots with empathy（VPRO，港科大）](https://commons.wikimedia.org/wiki/File:Pascale_Fung_on_building_robots_with_empathy-VPRO-The_Mind_of_the_Universe.ogv) | 43:41 | CC BY-SA 3.0 NL | 亞洲女性 AI 研究者，主題是同理心機器人 | 太長，要先挑區間 |
@@ -44,8 +44,8 @@
 
 **CC BY-SA 素材的片尾出處卡範本**（Short 最後 2 秒，或寫在上傳說明欄）：
 ```
-Source: "Yoshua Bengio Extra Footage 1: Brainstorm with students", VPRO – The Mind of the Universe,
-Wikimedia Commons, CC BY-SA 3.0 NL. Edited (cut, cropped, Chinese subtitles) by <學生名>. This Short: CC BY-SA.
+Source: "Yoshua Bengio: Extra footage 2", VPRO – The Mind of the Universe,
+themindoftheuniverse.org, CC BY-SA 3.0 NL. Edited (cut, cropped, Chinese subtitles) by <學生名>. This Short: CC BY-SA.
 ```
 
 ### 1.3 台灣法規（已開全國法規資料庫，現行條文為 111 年 6 月 15 日修正版）

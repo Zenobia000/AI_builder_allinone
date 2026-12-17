@@ -28,7 +28,7 @@
 
 就算影片是 CC BY，YouTube 的服務條款也禁止下載內容，除非 YouTube 明確提供下載功能，或你事先取得 YouTube 和著作權人的書面許可。來源：[YouTube 服務條款](https://www.youtube.com/static?template=terms)
 
-所以用下載工具抓 YouTube 影片，即使影片本身是 CC，也還是在條款的灰色地帶。今天的素材改從 **Wikimedia Commons** 下載，Commons 本來就提供原始檔下載，沒有這個問題。
+因此，用下載工具抓 YouTube 影片，即使影片本身是 CC，也還是在條款的灰色地帶。今天的素材從製作單位 VPRO 的官網 **themindoftheuniverse.org** 下載，官網本身就提供影片和字幕下載，沒有這個問題。
 
 ---
 
@@ -57,11 +57,12 @@ CC 是 Creative Commons（創用 CC）的縮寫，是作者事先公開說好「
 
 | 項目 | 內容 |
 |---|---|
-| 影片 | Yoshua Bengio Extra Footage 1: Brainstorm with students |
+| 影片 | Yoshua Bengio: Extra footage 2 |
 | 製作 | VPRO《The Mind of the Universe》 |
-| 長度 | 20:08 |
+| 長度 | 30:21 |
 | 授權 | Commons 上標 **CC BY-SA 3.0 NL**（VPRO 官網寫「Remix, re-use and edit under CC-BY-SA」） |
-| Commons 檔案頁 | <https://commons.wikimedia.org/wiki/File:Yoshua_Bengio_Extra_Footage_1-_Brainstorm_with_students-VPRO-The_Mind_of_the_Universe.ogv> |
+| 官網影片頁 | <https://themindoftheuniverse.org/play?id=Yoshua_Bengio__ex3> |
+| Commons 檔案頁 | <https://commons.wikimedia.org/wiki/File:Yoshua_Bengio-_Extra_footage_2-VPRO-The_Mind_of_the_Universe.ogv> |
 | VPRO 官網說明 | <https://themindoftheuniverse.org/about> |
 
 ---
@@ -90,15 +91,15 @@ CC 是 Creative Commons（創用 CC）的縮寫，是作者事先公開說好「
 放在 Short 最後 2 秒，或寫在上傳時的說明欄。兩個地方都放最保險。
 
 ```
-Source: "Yoshua Bengio Extra Footage 1: Brainstorm with students", VPRO – The Mind of the Universe,
-Wikimedia Commons, CC BY-SA 3.0 NL. Edited (cut, cropped, Chinese subtitles) by <你的名字>. This Short: CC BY-SA.
+Source: "Yoshua Bengio: Extra footage 2", VPRO – The Mind of the Universe,
+themindoftheuniverse.org, CC BY-SA 3.0 NL. Edited (cut, cropped, Chinese subtitles) by <你的名字>. This Short: CC BY-SA.
 ```
 
 中文版（可以放在說明欄）：
 
 ```
-素材：〈Yoshua Bengio Extra Footage 1: Brainstorm with students〉，VPRO《The Mind of the Universe》，
-來源 Wikimedia Commons，授權 CC BY-SA 3.0 NL。
+素材：〈Yoshua Bengio: Extra footage 2〉，VPRO《The Mind of the Universe》，
+來源 themindoftheuniverse.org，授權 CC BY-SA 3.0 NL。
 <你的名字> 剪輯、轉直式、加上中文字幕。本影片以 CC BY-SA 授權釋出。
 ```
 

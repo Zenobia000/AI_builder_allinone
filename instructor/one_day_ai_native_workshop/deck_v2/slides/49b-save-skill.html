@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html lang="zh-Hant">
+<head>
+<meta charset="UTF-8">
+<title>P49b｜步驟 7：把踩過的坑存成做法筆記，再開新對話試用</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Noto+Sans+TC:wght@400;500;700;900&family=Noto+Serif+TC:wght@700;900&family=JetBrains+Mono:wght@400;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="../shared/tokens.css">
+<style>
+.band { z-index:2; }
+.lit { display:inline-block; font-size:20px; font-weight:700; padding:2px 10px; border:1.5px solid var(--shu); color:var(--shu); border-radius:3px; margin-right:8px; }
+.tri { display:grid; grid-template-columns:1fr 34px 1fr 34px 1fr; gap:14px; align-items:stretch; margin-top:40px; }
+.st { background:#FFFFFF; border:2px solid var(--fa); border-top:6px solid var(--fa); border-radius:8px; padding:26px 30px; display:flex; flex-direction:column; gap:14px; }
+.st .k { font-family:var(--mono); font-size:24px; font-weight:700; color:var(--fa); }
+.st b { font-size:38px; font-weight:900; line-height:1.25; }
+.st p { font-size:28px; line-height:1.45; color:var(--ink-2); }
+.arr { display:grid; place-items:center; font-size:36px; font-weight:900; color:var(--ink-2); }
+.rules { display:grid; grid-template-columns:repeat(3, 1fr); gap:28px; margin-top:36px; }
+.rule { background:var(--box); border-top:4px solid var(--ink); padding:24px 28px; font-size:30px; font-weight:900; line-height:1.35; color:var(--ink); }
+.rule span { color:var(--fa); margin-right:8px; }
+</style>
+</head>
+<!-- notes: 寫 skill 不是叫 AI 把整段對話抄一遍，而是把下次還用得上的經驗挑出來。分三步：7-1 先請 AI 列出所有碰到的問題，你逐條過濾「換支影片還會發生嗎？AI 自己發現不了嗎？」兩個都是才留下；7-2 照五個問題與六格流程寫成 .claude/skills/interview-to-short/SKILL.md，不確定的先問你、不要自己編，也不要把這次的秒數寫死；7-3 開一個新對話「不提 skill 名字」，測試 AI 會不會自己觸發它、會不會先問你為什麼選這段。底下三條是寫好 skill 的關鍵：第一，AI 跑錯自己修好的不用寫，寫它自己不知道的坑；第二，每個坑寫上「為什麼會發生」，換影片時 AI 才知道怎麼調整；第三，開頭 description 寫清楚觸發時機，新對話才叫得出來。寫完可以打開教材的 example-skill 對照。 -->
+<body data-density="D3" data-layer="法">
+  <header class="band"><div class="seg"><b>E</b>法｜專案二：剪短影片</div><div class="quest">Q2　AI 都會做了，人還要會什麼？</div><div class="layer" data-on="法"><span>道</span><span>術</span><span>法</span><span>器</span></div><div class="map"><span>A</span><span>B</span><span>C</span><span>D</span><span class="on">E</span><span>F</span><span>G</span></div></header>
+  <main class="frame">
+    <h1 class="h small" style="margin-top:44px">步驟 7：把踩過的坑存成做法筆記，再開新對話試用</h1>
+    <div class="tri">
+      <div class="st"><span class="k">7-1 挑問題</span><b>過濾經驗</b><p>只留「換影片還會發生、AI 自己發現不了」的坑</p></div>
+      <div class="arr">→</div>
+      <div class="st"><span class="k">7-2 寫成筆記</span><b>產出 SKILL.md</b><p>答五個問題、寫明分工；不確定先問，不寫死秒數</p></div>
+      <div class="arr">→</div>
+      <div class="st"><span class="k">7-3 試用</span><b>開新對話測試</b><p>不提名字，看 AI 會不會自己用、會先問觀點嗎</p></div>
+    </div>
+    <div class="rules">
+      <div class="rule"><span>①</span>寫 AI 自己不知道的坑</div>
+      <div class="rule"><span>②</span>每個坑寫上發生原因</div>
+      <div class="rule"><span>③</span>description 寫清觸發時機</div>
+    </div>
+  </main>
+  <p class="src-foot"><span class="lit">素養 ⑤ 沉澱做法</span></p>
+  <aside class="turn"><div class="say">換你了</div><div class="what"><div class="kind">自己做</div><div class="ask">挑問題、存成 SKILL.md，開新對話試用前兩則</div></div><div class="time"><span class="n">15</span><span class="u">分鐘</span></div></aside>
+</body>
+</html>

@@ -1,0 +1,87 @@
+<!DOCTYPE html>
+<html lang="zh-Hant">
+<head>
+<meta charset="UTF-8">
+<title>P43b｜今天怎麼剪：七步流程與人機分工</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Noto+Sans+TC:wght@400;500;700;900&family=Noto+Serif+TC:wght@700;900&family=JetBrains+Mono:wght@400;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="../shared/tokens.css">
+<style>
+.band { z-index:2; }
+.legend { display:flex; gap:32px; margin-top:30px; margin-bottom:28px; font-size:24px; font-weight:700; color:var(--ink-2); }
+.legend span { display:inline-flex; align-items:center; gap:10px; }
+.legend i { display:inline-block; width:20px; height:20px; border-radius:4px; }
+.legend i.ai { background:var(--box); border:2px solid var(--rule); }
+.legend i.you { background:var(--fa); }
+.flow-row { display:grid; grid-template-columns:1fr 34px 1fr 34px 1fr 34px 1fr; gap:12px; align-items:stretch; }
+.flow-row + .flow-row { margin-top:34px; }
+.step { background:var(--box); border:2px solid var(--rule); border-radius:8px; padding:24px 26px 28px; display:flex; flex-direction:column; gap:12px; }
+.step.you { background:#FFFFFF; border:2px solid var(--fa); border-top:6px solid var(--fa); padding-top:20px; }
+.step .top { display:flex; justify-content:space-between; align-items:center; }
+.step .num { font-family:var(--mono); font-size:22px; font-weight:700; color:var(--ink-2); }
+.step.you .num { color:var(--fa); }
+.step .ref { font-size:19px; font-weight:700; padding:3px 12px; border-radius:4px; border:1.5px solid var(--ink-2); color:var(--ink-2); }
+.step.you .ref { background:var(--fa); border-color:var(--fa); color:#FFFFFF; }
+.step b { font-size:36px; font-weight:900; line-height:1.25; color:var(--ink); }
+.step p { font-size:25px; line-height:1.45; color:var(--ink-2); }
+.arr { display:grid; place-items:center; font-size:34px; font-weight:900; color:var(--ink-2); }
+</style>
+</head>
+<!-- notes: 這就是剛剛四條心法落到今天實作的七個步驟。看邊框就知道分工：淺暖灰是 AI 主力執行，白底橘框是你決定和把關；每格右上角也標回了對應的心法編號。步驟 1 我們剛剛已經先啟動背景下載了；等一下直接從步驟 2 開始，先讓 AI 讀字幕做內容地圖，再換你自己看畫面挑段落。 -->
+<body data-density="D3" data-layer="法">
+  <header class="band"><div class="seg"><b>E</b>法｜專案二：剪短影片</div><div class="quest">Q2　AI 都會做了，人還要會什麼？</div><div class="layer" data-on="法"><span>道</span><span>術</span><span>法</span><span>器</span></div><div class="map"><span>A</span><span>B</span><span>C</span><span>D</span><span class="on">E</span><span>F</span><span>G</span></div></header>
+  <main class="frame">
+    <h1 class="h small" style="margin-top:48px">今天怎麼剪：七步流程與人機分工</h1>
+    <div class="legend">
+      <span><i class="ai"></i>AI 主力執行</span>
+      <span><i class="you"></i>你決定與把關</span>
+    </div>
+    <div class="flow-row">
+      <div class="step">
+        <div class="top"><span class="num">01 · AI</span><span class="ref">準備</span></div>
+        <b>工具與素材</b>
+        <p>裝 ffmpeg，背景下載影片與字幕</p>
+      </div>
+      <div class="arr">→</div>
+      <div class="step">
+        <div class="top"><span class="num">02 · AI</span><span class="ref">心法 01</span></div>
+        <b>AI 內容整理</b>
+        <p>讀完整份字幕，列內容地圖</p>
+      </div>
+      <div class="arr">→</div>
+      <div class="step you">
+        <div class="top"><span class="num">03 · 你</span><span class="ref">心法 01</span></div>
+        <b>挑段落</b>
+        <p>跳到 2～3 段自己看畫面再選</p>
+      </div>
+      <div class="arr">→</div>
+      <div class="step you">
+        <div class="top"><span class="num">04 · 你＋AI</span><span class="ref">心法 02</span></div>
+        <b>寫稿</b>
+        <p>你定觀點，AI 挑原句排稿</p>
+      </div>
+    </div>
+    <div class="flow-row">
+      <div class="step">
+        <div class="top"><span class="num">05 · AI</span><span class="ref">心法 03</span></div>
+        <b>剪輯</b>
+        <p>寫清單 → 3 格圖 → 預覽 → 正式版</p>
+      </div>
+      <div class="arr">→</div>
+      <div class="step you">
+        <div class="top"><span class="num">06 · 你</span><span class="ref">心法 03</span></div>
+        <b>驗收</b>
+        <p>自己看成品，不對就退件重改</p>
+      </div>
+      <div class="arr">→</div>
+      <div class="step you">
+        <div class="top"><span class="num">07 · 你＋AI</span><span class="ref">心法 04</span></div>
+        <b>存成 skill</b>
+        <p>把會再犯的坑寫成做法筆記</p>
+      </div>
+    </div>
+  </main>
+  <p class="src-foot">每一步的提示詞與詳細說明，見教材 03-video-short/README.md</p>
+</body>
+</html>
