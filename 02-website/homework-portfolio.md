@@ -43,7 +43,7 @@
 
 ### 1. 拆解：用 Atlas 整理你的 Brief
 
-跟課堂一樣用 Live Server 打開 [`atlas/index.html`](atlas/index.html)，在「需求」選 **個人作品集**，填三題：
+跟課堂一樣打開 [Atlas](https://zenobia000.github.io/webDesign_awesome_template/atlas/index.html#start)，在「需求」選 **個人作品集**，填三題：
 
 | 題目 | 問自己 |
 |---|---|

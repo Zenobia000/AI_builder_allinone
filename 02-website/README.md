@@ -4,6 +4,13 @@
 
 **順序：** 先談內容，再談長相，最後才動手做。內容（需求 → 訪談 → Brief）和視覺（風格 → 設計提示詞 → 畫面）分開處理，AI 才不會一開始就替你決定配色。
 
+## 會用到的兩個網頁
+
+| 網頁 | 在哪裡 | 做什麼 |
+|---|---|---|
+| 學生講義 | 這個資料夾的 [`guide/index.html`](guide/index.html)，雙擊打開 | 步驟、可複製的範例、驗收 |
+| Atlas | **https://zenobia000.github.io/webDesign_awesome_template/atlas/** | 需求、風格研究、設計生成、專案成果。講義裡的按鈕會直接帶你過去 |
+
 ## 跟 01 的四個動作怎麼對上
 
 | [四個動作](../01-mindset/four-moves.md) | 在這一章做什麼 | 講義步驟 |
@@ -15,21 +22,15 @@
 
 ## 從這裡開始
 
-1. **用 VS Code 的 Live Server 打開講義。** 在 VS Code 開啟整份課程資料夾，對 `02-website/guide/index.html` 按右鍵 →「Open with Live Server」。Atlas 要讀同一個網站裡的提示詞和素材，直接雙擊開檔會讀不到。老師有提供站址時，用老師的站址就好。
-2. **照講義做 Atlas 的 01–06。** 從 Claude Design 匯出定稿 ZIP 後，回 Atlas「專案成果」查看。
-3. **用 Claude Code 建站。** 開一個自己的工作資料夾（例如 `coffee-workshop`），依定稿做出網站，上線用的檔案放在 `site/`。互測、上線，最後存成 skill。
-
-> Live Server 是 VS Code 的擴充套件。沒裝的話，在 VS Code 左側「擴充功能」搜尋 Live Server 安裝即可。
+1. 雙擊打開 [`guide/index.html`](guide/index.html)，保留在一個分頁。
+2. 照講義在 Atlas 做 01–06。從 Claude Design 匯出定稿 ZIP 後，回 Atlas「專案成果」查看。
+3. 開一個自己的工作資料夾（例如 `coffee-workshop`），把定稿解壓到 `design/`，再放進 `starter/` 的 `CLAUDE.md`、文案和照片。用 Claude Code 建站，上線用的檔案放在 `site/`。互測、上線，最後存成 skill。
 
 ## 資料夾地圖
 
 | 位置 | 是什麼 |
 |---|---|
-| [`guide/index.html`](guide/index.html) | 學生講義，**上課看這個**：步驟、連結、可複製的範例與驗收 |
-| [`atlas/index.html`](atlas/index.html) | Atlas 工具頁：需求、風格研究、DNA 拆解、色彩實驗室、設計生成、專案成果 |
-| [`atlas/skills/`](atlas/skills/) | Atlas 背後的三個 skill：需求訪談、風格定調、寫設計提示詞 |
-| [`atlas/docs/`](atlas/docs/quick-start.md) | 網站設計資源地圖（文字版）與懶人包 |
-| [`styles/`](styles/) | 57 張風格範本，Atlas「風格研究」點開看的就是這些 |
+| [`guide/index.html`](guide/index.html) | 學生講義，**上課看這個** |
 | [`starter/CLAUDE.md`](starter/CLAUDE.md) | 交給 Claude Code 的建站規則，放到工作資料夾最上層 |
 | [`starter/brief.md`](starter/brief.md) | Brief 貼回 Atlas 後的核對清單 |
 | [`starter/content.md`](starter/content.md) | 自己換題目時用的文案表 |
@@ -52,4 +53,4 @@ Atlas「需求」有三種網站：**行銷落地頁、個人作品集、企業�
 
 ## 素材來源
 
-Atlas、57 張風格範本、講義與咖啡店素材取自 [webDesign_awesome_template](https://github.com/Zenobia000/webDesign_awesome_template) 的 `main` 分支。風格範本原始出處見 [`pro-skill/web-design-pro/SOURCE.md`](pro-skill/web-design-pro/SOURCE.md)；照片授權見 [`starter/assets/README.md`](starter/assets/README.md)。
+講義與咖啡店素材取自 [webDesign_awesome_template](https://github.com/Zenobia000/webDesign_awesome_template) 的 `02-website/`；Atlas 與 57 張風格範本在同一個 repo，另外部署。照片授權見 [`starter/assets/README.md`](starter/assets/README.md)。
