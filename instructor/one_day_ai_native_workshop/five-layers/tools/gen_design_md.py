@@ -1,4 +1,4 @@
-"""Write DESIGN.md for each style in 02-website/starter/library/styles.
+"""Write DESIGN.md for each style in 02-website/_archive/library-v1/starter/library/styles.
 
 Section layout follows the DESIGN.md idea (google-labs-code/design.md draft):
 overview, colors, typography, shape & elevation, components, do / don't.

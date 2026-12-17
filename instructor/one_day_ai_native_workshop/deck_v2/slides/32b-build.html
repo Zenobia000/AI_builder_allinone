@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html lang="zh-Hant">
+<head>
+<meta charset="UTF-8">
+<title>P32b｜照定稿建站：Claude Code 讀定稿與文案，在 site 做出網站</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Noto+Sans+TC:wght@400;500;700;900&family=Noto+Serif+TC:wght@700;900&family=JetBrains+Mono:wght@400;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="../shared/tokens.css">
+<style>
+.band { z-index:2; }
+img.lg { height:1.1em; width:auto; vertical-align:-0.18em; margin-right:.25em; }
+.lit { display:inline-block; font-size:20px; font-weight:700; padding:2px 10px; border:1.5px solid var(--shu); color:var(--shu); border-radius:3px; margin-right:8px; }
+.why3 { display:grid; grid-template-columns:repeat(3,1fr); column-gap:var(--g); margin-top:40px; }
+.why3 > div { border-top:4px solid var(--ink); padding-top:16px; }
+.why3 .no { display:block; font-size:22px; font-weight:700; color:var(--shu); }
+.why3 b { display:block; font-size:40px; font-weight:900; margin-top:4px; }
+.why3 span { display:block; font-size:28px; color:var(--ink-2); margin-top:6px; line-height:1.5; }
+.url { font-family:var(--mono); font-size:26px; color:var(--ink-2); margin-top:28px; }
+</style>
+</head>
+<!-- notes: 回到 VS Code。開一個 coffee-workshop 資料夾：定稿 ZIP 解壓到 design/，咖啡店文案存成 content.md，照片放 assets/，starter 裡的 CLAUDE.md 放最上層——這份是交給 Claude Code 的建站規則。指令在講義第 07 步，按複製貼上。重點是「先做首屏和豆單，等我看過再補」：它先交一部分，你看過再讓它往下。打開 site/index.html，按「看本週豆單」確認會跳到豆單。接著我說：「網站出來了。現在換你當驗收的人。」 -->
+<body data-density="D3" data-layer="法">
+  <header class="band"><div class="seg"><b>D</b>法｜匠人時代：AI＋專案</div><div class="quest">Q1　天天用 AI，為什麼業界說你不會用？</div><div class="layer" data-on="法"><span>道</span><span>術</span><span>法</span><span>器</span></div><div class="map"><span>A</span><span>B</span><span>C</span><span class="on">D</span><span>E</span><span>F</span><span>G</span></div></header>
+  <main class="frame">
+    <h1 class="h small" style="margin-top:56px">照定稿建站<span class="sub">Claude Code 讀定稿與文案，在 site 做出網站</span></h1>
+    <div class="prompt" style="margin-top:40px"><div class="tag">指令｜貼給 Claude Code（講義第 07 步有完整版）</div><code class="sm">請先讀 design/ 的 DESIGN.md、桌機與手機定稿，再讀 content.md 與 assets/。依定稿在 site/ 做出巷口烘豆所的網站。<mark>先做首屏和豆單，等我看過</mark>再補其他區塊。</code></div>
+    <div class="why3">
+      <div><span class="no">design/</span><b>設計定稿</b><span>Claude Design 匯出的 ZIP</span></div>
+      <div><span class="no">content.md・assets/</span><b>文案與照片</b><span>品名、價格以文案為準，不讓 AI 編</span></div>
+      <div><span class="no">CLAUDE.md</span><b>建站規則</b><span>從 starter 複製，放在最上層</span></div>
+    </div>
+  </main>
+  <aside class="turn"><div class="say">換你了</div><div class="what"><div class="kind">跟著做</div><div class="ask">照定稿做出首屏和豆單</div></div><div class="time"><span class="n">13</span><span class="u">分鐘</span></div></aside>
+</body>
+</html>
