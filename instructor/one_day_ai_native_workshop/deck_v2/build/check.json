@@ -70,18 +70,6 @@
   "imgs": [],
   "overlap": []
  },
- "08-quote-one-percent": {
-  "overflow": [],
-  "clipped": [],
-  "fonts": {
-   "Noto Sans TC": true,
-   "Noto Serif TC": true,
-   "JetBrains Mono": true
-  },
-  "svg": [],
-  "imgs": [],
-  "overlap": []
- },
  "10-core-idea": {
   "overflow": [],
   "clipped": [],
@@ -757,6 +745,18 @@
   "overlap": []
  },
  "90-appendix": {
+  "overflow": [],
+  "clipped": [],
+  "fonts": {
+   "Noto Sans TC": true,
+   "Noto Serif TC": true,
+   "JetBrains Mono": true
+  },
+  "svg": [],
+  "imgs": [],
+  "overlap": []
+ },
+ "08-quote-one-percent": {
   "overflow": [],
   "clipped": [],
   "fonts": {
