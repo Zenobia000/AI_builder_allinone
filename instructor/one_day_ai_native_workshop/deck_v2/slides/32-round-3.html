@@ -2,7 +2,7 @@
 <html lang="zh-Hant">
 <head>
 <meta charset="UTF-8">
-<title>P32｜第三輪：裝上做法說明書：設計師的做法說明書，如同請來一位設計顧問</title>
+<title>P32｜第三輪：再談長相：借範本定調，交給 Claude Design 出畫面</title>
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Noto+Sans+TC:wght@400;500;700;900&family=Noto+Serif+TC:wght@700;900&family=JetBrains+Mono:wght@400;700&display=swap" rel="stylesheet">
@@ -11,18 +11,26 @@
 .band { z-index:2; }
 img.lg { height:1.1em; width:auto; vertical-align:-0.18em; margin-right:.25em; }
 .lit { display:inline-block; font-size:20px; font-weight:700; padding:2px 10px; border:1.5px solid var(--shu); color:var(--shu); border-radius:3px; margin-right:8px; }
-
+.why3 { display:grid; grid-template-columns:repeat(3,1fr); column-gap:var(--g); margin-top:40px; }
+.why3 > div { border-top:4px solid var(--ink); padding-top:16px; }
+.why3 .no { display:block; font-size:22px; font-weight:700; color:var(--shu); }
+.why3 b { display:block; font-size:40px; font-weight:900; margin-top:4px; }
+.why3 span { display:block; font-size:28px; color:var(--ink-2); margin-top:6px; line-height:1.5; }
+.url { font-family:var(--mono); font-size:26px; color:var(--ink-2); margin-top:28px; }
 </style>
 </head>
-<!-- notes: 為什麼要裝，剛才講過了。第二個指令延續「先提方案」的習慣：先說要改哪三處，你看過再讓它動手。「指令打在對話面板；裝不起來就跳過，看隔壁的結果，一樣能比較，別卡在安裝。完整步驟在課程寶典・網站篇。」接著我說：「三輪都做完了，把三個版本排在一起看。」 -->
-<body data-density="D2" data-layer="器">
+<!-- notes: 為什麼要借，剛才講過了。這一輪在 Atlas 的「風格研究」從 57 張範本挑參考——咖啡店可以搜 organic——在素材卡寫下「借它的什麼」，例如米白背景和深綠按鈕。按「複製定調指令」貼給 AI，看 2–3 張情緒板，選一張、說一句理由，把定調紀錄貼回 Atlas。接著「設計生成」複製寫提示詞的指令，開新對話寫出設計提示詞，貼進 Claude Design，拿到桌機、手機畫面和 DESIGN.md，匯出 ZIP。「Claude Design 卡住就用 Google Stitch，講義第 06 步有備案。」時間最長的是挑情緒板，我會提醒：選夠好就停，別在顏色上耗。接著我說：「畫面有了，交給 Claude Code 做成真的網站。」 -->
+<body data-density="D4" data-layer="器">
   <header class="band"><div class="seg"><b>D</b>法｜匠人時代：AI＋專案</div><div class="quest">Q1　天天用 AI，為什麼業界說你不會用？</div><div class="layer" data-on="器"><span>道</span><span>術</span><span>法</span><span>器</span></div><div class="map"><span>A</span><span>B</span><span>C</span><span class="on">D</span><span>E</span><span>F</span><span>G</span></div></header>
   <main class="frame">
-    <h1 class="h small" style="margin-top:56px">第三輪：裝上做法說明書<span class="sub">設計師的做法說明書，如同請來一位設計顧問</span></h1>
-    <div class="prompt" style="margin-top:48px"><div class="tag">指令｜這一行：從 <img class="lg" src="../assets/logos/claude.svg" alt="Claude">Claude 官方商店，裝上設計師的做法說明書</div><code style="font-size:40px">/plugin install frontend-design@claude-plugins-official</code></div>
-    <div class="prompt" style="margin-top:24px"><div class="tag">裝好之後</div><code class="sm">用 frontend-design 的方法，重新設計首頁。改之前，先告訴我你要改哪三個地方。</code></div>
+    <h1 class="h small" style="margin-top:56px">第三輪：再談長相<span class="sub">借範本定調，交給 Claude Design 出畫面</span></h1>
+    <div class="why3">
+      <div><span class="no">Atlas 04</span><b>收參考、選情緒板</b><span>從 57 張範本借一樣東西，選一張情緒板並說出理由</span></div>
+      <div><span class="no">Atlas 05</span><b>寫設計提示詞</b><span>開新對話，讓 AI 把方向寫成一段提示詞</span></div>
+      <div><span class="no">Atlas 06</span><b>畫面與 DESIGN.md</b><span>貼進 <img class="lg" src="../assets/logos/claude.svg" alt="Claude">Claude Design，匯出桌機、手機定稿</span></div>
+    </div>
   </main>
-  <p class="src-foot"><span class="lit">素養 ① 何時該用</span><span class="lit">素養 ④ 查核</span></p>
-  <aside class="turn"><div class="say">換你了</div><div class="what"><div class="kind">跟著做</div><div class="ask">第三輪：借設計師的做法說明書</div></div><div class="time"><span class="n">5</span><span class="u">分鐘</span></div></aside>
+  <p class="src-foot"><span class="lit">素養 ① 何時該用</span><span class="lit">素養 ④ 查核</span>借的是範本的品味，選哪一張由你判斷</p>
+  <aside class="turn"><div class="say">換你了</div><div class="what"><div class="kind">跟著做</div><div class="ask">再談長相：定調、提示詞、畫面</div></div><div class="time"><span class="n">44</span><span class="u">分鐘</span></div></aside>
 </body>
 </html>
