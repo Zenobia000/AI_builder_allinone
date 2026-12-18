@@ -266,5 +266,5 @@ Source: "Yoshua Bengio: Extra footage 2", VPRO – The Mind of the Universe, the
 
 1. **自選題**：用你自己找的 CC 影片再做一次，見 [homework-own-video.md](homework-own-video.md)。
 2. **讓 Skill 變好用**：拿你的 SKILL.md 去剪第二支影片，每次踩到新的坑就補進去。
-3. **看看更完整的剪片 skill**：[ai-video-clip/](ai-video-clip/) 是課程團隊做的剪片 skill，多了逐字時間的轉錄、字幕自動斷句、匯出給剪輯軟體等功能。對照你的 SKILL.md，看看別人多做了什麼。安裝方式見它的 README。
-4. **看看別人的 Skill**：網路上有現成的「影片轉 Short」skill。怎麼判斷能不能信、怎麼安裝，見 [04-skills](../04-skills/)。
+3. **看看更完整的剪片 Skill**：課程團隊準備的 AI 短影音剪輯 Skill 具有逐字時間轉錄、字幕斷句和剪輯軟體匯出功能。依課程簡報片尾流程領取後，對照自己的 SKILL.md，再依附贈的安裝指南試用。
+4. **看看別人的 Skill**：網路上有現成的「影片轉 Short」skill。怎麼判斷能不能信、怎麼安裝，請參考課堂 Skill 工具箱，依簡報片尾流程領取。
