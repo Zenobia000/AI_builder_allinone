@@ -168,6 +168,6 @@ Claude Code 比較像**請朋友坐到你旁邊**：你說「幫我把這份網�
 
 ### 存版本
 
-跟它說「幫我存一個版本，寫清楚這次改了什麼」，它會用 Git（一套記錄修改歷史的工具）幫你存。改壞了可以回到任何一版。為什麼這很重要，見 [why-coding-agent.md](../01-mindset/why-coding-agent.md)。
+跟它說「幫我存一個版本，寫清楚這次改了什麼」，它會用 Git（一套記錄修改歷史的工具）幫你存。改壞了可以回到任何一版。為什麼這很重要，見 [why-coding-agent.md](../01-mindset/deck/_archive/why-coding-agent.md)。
 
 </details>

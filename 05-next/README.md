@@ -128,7 +128,7 @@
 
 ## 課後延伸
 
-- 用你的 Skill 做求職作品集：[`../02-website/homework-portfolio.md`](../02-website/homework-portfolio.md)
+- 用你的 Skill 做求職作品集：[回到 Atlas 網站實作專案](https://github.com/Zenobia000/webDesign_awesome_template)，依課堂流程換成自己的題目。
 - 自己找授權乾淨的影片做第二支 Short：[`../03-video-short/homework-own-video.md`](../03-video-short/homework-own-video.md)
 - 學校作業怎麼揭露 AI 使用：[`ai-use-disclosure.md`](ai-use-disclosure.md)
 - 一個學期後，回來重看你的協作守則，刪掉做不到的，加上新學到的。

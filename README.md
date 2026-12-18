@@ -29,7 +29,7 @@ Skill 是什麼？一份用一般文字寫的「工作說明書」，告訴 AI �
 
 | 開場的疑問 | 一句話答案 | 在哪裡揭曉 |
 |---|---|---|
-| 你天天用 AI，為什麼業界還說你不會用？ | 差別在方法，不在工具：一句話、先拆解、裝上專家 skill，三種做法的成品差很多 | [`02-website/`](02-website/) |
+| 你天天用 AI，為什麼業界還說你不會用？ | 差別在方法，不在工具：一句話、先拆解、裝上專家 skill，三種做法的成品差很多 | [網站實作 GitHub](https://github.com/Zenobia000/webDesign_awesome_template) |
 | AI 都會做了，那人還要會什麼？ | 剪接只占業界剪片約 20% 的時間，80% 在「決定剪什麼」。AI 接手 20%，那 80% 的判斷是你的 | [`03-video-short/`](03-video-short/) |
 | 工具每三個月換一輪，今天學的會不會過期？ | Skill 是你的工作方法，不綁工具。它已是跨平台的開放標準（2026-10 捐給 Linux Foundation），換工具也帶得走 | [`04-skills/`](04-skills/) |
 
@@ -40,14 +40,14 @@ Skill 是什麼？一份用一般文字寫的「工作說明書」，告訴 AI �
 | 資料夾 | 內容 | 對應課程 | 時間 |
 |---|---|---|---|
 | [`00-setup/`](00-setup/) | 自己裝 VS Code、Claude Code；其他工具用提示詞請 AI 裝 | 課前 | 上課前完成 |
-| [`01-mindset/`](01-mindset/) | AI 是什麼、五年來的變化、業界要什麼、四個動作 | A 開場 + B 老師的實務案例 | 09:00–10:00 |
-| [`02-website/`](02-website/) | 實作一：替虛構小店「巷口烘豆所」做一頁式網站並上線 | C 實作一 | 10:10–12:20 |
+| [01 心法網頁簡報](01-mindset/index.html) | AI 是什麼、五年來的變化、業界要什麼、四個動作 | A 開場 + B 老師的實務案例 | 09:00–10:00 |
+| [02 網站實作 GitHub](https://github.com/Zenobia000/webDesign_awesome_template) | 實作一：依 GitHub 專案說明啟動 Atlas，替「巷口烘豆所」做一頁式網站並上線 | C 實作一 | 10:10–12:20 |
 | [`03-video-short/`](03-video-short/) | 實作二：把 Yoshua Bengio 的英文訪談剪成 1～2 分鐘直式短片，加繁中字幕 | D 實作二 | 13:10–15:10 |
 | [`04-skills/`](04-skills/) | 別人的 Skill 怎麼挑、怎麼裝、怎麼變成你的，附 Skill 大全 | E Skill 沉澱 | 15:10–15:40 |
 | [`05-next/`](05-next/) | 下一步學什麼、課後要不要續訂帳號、我的 AI 協作守則、AI 使用揭露 | F 收尾 + 課後 | 15:40–16:00 之後 |
 | [`slides/`](slides/) | 全天投影片 | 全天 | 隨時翻 |
 
-每一章的 README 都用同一個格式：你會學到 → 開始前要有 → 步驟（附可複製的提示詞）→ 完成標準 → 卡住了怎麼辦 → 課後延伸。
+心法直接開啟 `01-mindset/index.html`。網站實作的講義與素材請從上方 GitHub 專案取得，其他章節可從各資料夾的 README 開始。
 
 ---
 
@@ -55,8 +55,8 @@ Skill 是什麼？一份用一般文字寫的「工作說明書」，告訴 AI �
 
 **用你自己沉澱的 Skill，做一份求職作品集網站。**
 
-1. 打開你在實作一寫好的 `landing-page/SKILL.md`。
-2. 照 [`02-website/homework-portfolio.md`](02-website/homework-portfolio.md) 的步驟，把對象從「咖啡店」換成「你自己」。
+1. 打開你在實作一整理好的網站 Skill。
+2. 回到 [Atlas 網站實作專案](https://github.com/Zenobia000/webDesign_awesome_template)，把對象從「咖啡店」換成「你自己」，依課堂流程做出個人作品集。
 3. 上線後，把網址放進履歷或 LinkedIn。
 
 提醒：作品集不要放電話、住址、學號。

@@ -47,9 +47,9 @@ Skill 就是那張紙。它是一個資料夾，裡面放一個叫 `SKILL.md` �
 
 所以「裝一個別人的 Skill」，等於請了一位專家把他的判斷寫給你的 AI。「寫一個自己的 Skill」，等於把你今天學會的做法存下來，下次不用從頭講。
 
-你可以先打開這兩份範例看看長什麼樣子，它們就是今天上課做出來的：
+你可以先打開這兩份與課堂實作對應的 Skill 範例，看看長什麼樣子：
 
-- [../02-website/example-skill/website/SKILL.md](../02-website/example-skill/website/SKILL.md)
+- [Atlas 建站 Skill](https://github.com/Zenobia000/webDesign_awesome_template/blob/main/atlas/skills/atlas-build/SKILL.md)
 - [../03-video-short/example-skill/interview-to-short/SKILL.md](../03-video-short/example-skill/interview-to-short/SKILL.md)
 
 ### 一份好的 Skill 要回答五個問題

@@ -1,7 +1,7 @@
 # 新增兩頁投影片草稿：為什麼學 coding agent／工具比較
 
 > 2026-12-08｜由 plan 這邊的 session 撰寫文字，交給 deck_v2 的 session 做成投影片
-> 對應學生文件：`01-mindset/why-coding-agent.md`（完整說明與出處都在那裡）
+> 對應學生文件：`01-mindset/deck/_archive/why-coding-agent.md`（完整說明與出處都在那裡）
 
 ## 建議位置
 
@@ -56,4 +56,4 @@
 - 誠實講：Claude Code 沒有免費方案（Pro 20 美金起）；Codex、Copilot 有免費額度。課後想省錢可以用 Codex 或 Copilot，Skill 照樣帶得走（agentskills.io 支援清單）。
 - 連回 Q3：工具會換，不會過期的是你的方法。可預告 P53。
 
-**出處**：01-mindset/why-coding-agent.md表格與出處表
+**出處**：01-mindset/deck/_archive/why-coding-agent.md 表格與出處表
