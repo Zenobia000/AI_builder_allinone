@@ -1,0 +1,69 @@
+<!DOCTYPE html>
+<html lang="zh-Hant">
+<head>
+<meta charset="UTF-8">
+<title>P28g｜訂閱制與按用量計費：每天都用選月費，偶爾用或寫進程式選按量</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Noto+Sans+TC:wght@400;500;700;900&family=Noto+Serif+TC:wght@700;900&family=JetBrains+Mono:wght@400;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="../shared/tokens.css">
+<style>
+.pr { display:grid; grid-template-columns: 780px 1fr; column-gap:48px; margin-top:20px; align-items:start; }
+.pr h3 { font-size:26px; font-weight:900; margin:0 0 8px; color:var(--ink-2); }
+.pr table { width:100%; border-collapse:collapse; font-size:23px; line-height:1.35; }
+.pr th { font-size:24px; font-weight:900; text-align:left; padding:0 10px 8px 0; border-bottom:4px solid var(--ink); white-space:nowrap; }
+.pr th.on { color:var(--signal); }
+.pr td { padding:10px 10px 10px 0; border-bottom:1px solid var(--rule); vertical-align:top; }
+.pr td:first-child { font-weight:900; color:var(--ink-2); white-space:nowrap; }
+.pr td.on { font-weight:700; }
+.pr code { font-family:var(--mono); font-weight:700; font-size:22px; }
+.pr .num td { text-align:right; font-family:var(--mono); font-size:22px; white-space:nowrap; }
+.pr .num td:first-child { text-align:left; font-family:var(--sans); font-size:22px; }
+.pr .num th { text-align:right; }
+.pr .num th:first-child { text-align:left; }
+.pr .num td small { font-family:var(--sans); color:var(--ink-2); font-size:19px; margin-right:6px; }
+.pr th img { height:1.1em; width:auto; vertical-align:-0.2em; margin-right:.25em; }
+.pr .gap { margin-top:22px; }
+.pr .note { font-size:19px; color:var(--ink-2); margin-top:6px; }
+.pr-end { margin-top:22px; border:5px solid var(--signal); border-radius:12px; padding:14px 22px; font-size:27px; line-height:1.45; }
+.pr-end b { font-weight:900; }
+</style>
+</head>
+<!-- notes: 這頁放附錄，有人問「要花多少錢」再翻。付費方式只有兩種。訂閱制是每月固定月費，額度每 5 小時重新計算一次，另外有每週上限，用完就等它重置；按用量計費（技術上叫 API）是用多少付多少，以 token 計，沒有上限，花多少算多少。token 就是 P16d 講的那個，大約一個字或半個詞；「每 100 萬 token」大概是幾百頁書的量。注意輸出比輸入貴四到五倍，而推理模型「想」的過程算在輸出裡。看剩多少：訂閱制在 Claude Code 打 /usage（Pro 以上畫面上的「估計費用」不是帳單），或 claude.ai 設定 > 用量；Codex 打 /status，或 chatgpt.com/codex/settings/usage；agy 打 /usage，或在終端機打 agy usage。按用量的後台：Anthropic 在 platform.claude.com 的 Cost、Usage 頁；OpenAI 在 platform.openai.com 的 Usage；Google 在 aistudio.google.com/usage。月費是美國定價、按月付款；在台灣看 ChatGPT 和 Gemini 頁面會顯示新台幣。Claude Max 100 美金是 Pro 的 5 倍、Ultra 200 美金是 10 倍，兩個都附同額的按量額度；ChatGPT Pro 有 100、200、500 美金三檔（200 那檔新用戶可能暫停申請，我沒核到原文）；Google AI Ultra 是 99.99（5 倍）和 199.99 美金（20 倍）；Google AI Plus 4.99 美金只有少量 Antigravity。價格：Claude Opus 5.5 輸入 4／輸出 20 美金、Sonnet 5.5 2／10、Haiku 5.5 0.10／0.50（提示超過 10 萬 token 會變貴）；Fable 5.2 是 8／40。OpenAI GPT-6.3 Astra 8／40、GPT-6.2 Sol 2／10、GPT-6 Luna 0.10／0.50；輸入超過 27.2 萬 token 整筆加價。Google Gemini 4 Carbon 4／20、Neon 3／15、Hydrogen 1.5／7.5。三家批次處理都打五折。結論那句是官方數字：Claude Code 官方文件寫，按用量計費平均每位開發者每個工作天約 13 美金、一個月約 150–250 美金（code.claude.com/docs/en/costs）；Pro 一個月 20 美金。所以上課用訂閱制；你哪天要把 AI 接進自己寫的程式或 App，才需要按用量計費。官方沒有「哪個比較划算」的公式，這是我自己的判斷。來源：claude.com/pricing；platform.claude.com/docs/en/about-claude/pricing；support.claude.com 用量限制說明；learn.chatgpt.com/docs/pricing；chatgpt.com/codex/pricing；developers.openai.com/api/docs/pricing；gemini.google/us/subscriptions；aistudio.google.com/docs/pricing；antigravity.google/docs/cli/commands/usage。全部 2026-12-18 查證，價格每幾個月就會變。 -->
+<body data-density="D4" data-layer="器">
+  <header class="band"><div class="seg"><b>D</b>匠人時代：AI＋專案</div><div class="quest">Q1　天天用 AI，為什麼業界說你不會用？</div><div class="map"><span>A</span><span>B</span><span>C</span><span class="on">D</span><span>E</span><span>F</span><span>G</span></div></header>
+  <main class="frame">
+    <h1 class="h small">訂閱制與按用量計費<span class="sub">每天都用選月費，偶爾用或寫進程式選按量</span></h1>
+    <div class="pr">
+      <div>
+        <table>
+          <tr><th></th><th class="on">訂閱制</th><th>按用量計費</th></tr>
+          <tr><td>怎麼付</td><td class="on">每月固定月費</td><td>用多少付多少</td></tr>
+          <tr><td>額度</td><td class="on">每 5 小時重算一次，<br>另有每週上限</td><td>沒有上限，<br>花多少算多少</td></tr>
+          <tr><td>看剩多少</td><td class="on">Claude Code <code>/usage</code><br>Codex <code>/status</code><br>Antigravity <code>/usage</code></td><td>各家網站的<br>用量後台</td></tr>
+          <tr><td>適合</td><td class="on">幾乎每天用</td><td>偶爾用，或寫進<br>自己的程式、App</td></tr>
+        </table>
+        <div class="pr-end">用按量計費跑 Claude Code，<b>平均一個月 150–250 美金</b>；Pro 月費 <b>20 美金</b>。上課用訂閱制。</div>
+      </div>
+      <div>
+        <h3>月費（美金）</h3>
+        <table class="num">
+          <tr><th></th><th>入門</th><th>重度</th></tr>
+          <tr><td>Claude</td><td><small>Pro</small>20</td><td><small>Max</small>100<small> ・ Ultra</small>200</td></tr>
+          <tr><td>ChatGPT</td><td><small>Plus</small>20</td><td><small>Pro</small>100 起</td></tr>
+          <tr><td>Google</td><td><small>AI Pro</small>19.99</td><td><small>AI Ultra</small>99.99 起</td></tr>
+        </table>
+        <h3 class="gap">按用量（每 100 萬 token，輸入／輸出，美金）</h3>
+        <table class="num">
+          <tr><th></th><th>強</th><th>中</th><th>快</th></tr>
+          <tr><td>Claude</td><td><small>Opus 5.5</small>4／20</td><td><small>Sonnet</small>2／10</td><td><small>Haiku</small>0.1／0.5</td></tr>
+          <tr><td>OpenAI</td><td><small>Astra</small>8／40</td><td><small>Sol</small>2／10</td><td><small>Luna</small>0.1／0.5</td></tr>
+          <tr><td>Google</td><td><small>Carbon</small>4／20</td><td><small>Neon</small>3／15</td><td><small>Hydrogen</small>1.5／7.5</td></tr>
+        </table>
+        <p class="note">token 約等於一個字。輸出比輸入貴，「想」的過程算輸出。</p>
+      </div>
+    </div>
+  </main>
+  <p class="src-foot">商標屬各公司所有，僅供識別｜來源：Anthropic〈Pricing〉〈Claude Code: Costs〉｜OpenAI〈ChatGPT pricing〉〈API pricing〉｜Google〈Google AI subscriptions〉〈Gemini API pricing〉，2026-12-18 查證，美國定價</p>
+</body>
+</html>

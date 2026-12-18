@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<html lang="zh-Hant">
+<head>
+<meta charset="UTF-8">
+<title>P28f｜思考深度 effort：想越久越周到，也越慢、越花額度</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Noto+Sans+TC:wght@400;500;700;900&family=Noto+Serif+TC:wght@700;900&family=JetBrains+Mono:wght@400;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="../shared/tokens.css">
+<style>
+.ef { margin-top:22px; }
+.ef table { width:100%; border-collapse:collapse; font-size:25px; line-height:1.35; table-layout:fixed; }
+.ef th { font-family:var(--mono); font-size:28px; font-weight:700; text-align:left; padding:0 12px 10px 0; border-bottom:4px solid var(--ink); }
+.ef th:first-child { font-family:var(--sans); width:200px; }
+.ef th small { display:block; font-family:var(--sans); font-size:20px; font-weight:500; color:var(--ink-2); }
+.ef th.def { color:var(--signal); }
+.ef td { padding:12px 12px 12px 0; border-bottom:1px solid var(--rule); vertical-align:top; }
+.ef td:first-child { font-weight:900; font-size:24px; color:var(--ink-2); }
+.ef td.def { background:#FFF3EC; }
+.ef .bar { display:flex; gap:4px; }
+.ef .bar i { display:block; width:22px; height:22px; border-radius:4px; background:var(--rule); }
+.ef .bar i.on { background:var(--ink); }
+.ef .how { display:grid; grid-template-columns: 300px repeat(3,1fr); gap:14px; margin-top:28px; align-items:stretch; }
+.ef .how > b { font-size:28px; font-weight:900; align-self:center; }
+.ef .how div { background:var(--box); border-radius:10px; padding:12px 16px; font-size:23px; line-height:1.45; }
+.ef .how div b { display:block; font-size:24px; font-weight:900; }
+.ef .how img { height:1.1em; width:auto; vertical-align:-0.2em; margin-right:.3em; }
+.ef .how code { font-family:var(--mono); font-weight:700; }
+.ef-end { margin-top:26px; font-size:34px; font-weight:900; }
+.ef-end span { color:var(--signal); }
+</style>
+</head>
+<!-- notes: 這頁放附錄。effort 就是「回答前想多久」。它不是硬性的字數上限，是一個訊號，告訴模型這題值得多想（Anthropic："a behavioral signal, not a strict token budget"）。想越久越周到，也越慢、越花額度：OpenAI 的說法是 "Lower effort favors speed and lower token usage, while at higher effort the model thinks more completely"。表格的用途照 Anthropic 官方建議：low "Most efficient… some capability reduction"，適合小幫手；high 給 "Complex reasoning, difficult coding"；xhigh 給 "Long-running agentic and coding tasks (over 30 minutes)"；max "runs slower and costs more than at xhigh, often for only a small gain"。Google 也提醒最高檔對簡單題目可能想太多。各家檔位不完全一樣：Claude 是 low、medium、high、xhigh、max；OpenAI 依模型從 none 到 max，Codex 另有 ultra，會把工作拆給好幾個小幫手同時做；Gemini 叫 thinking level，Neon、Hydrogen 從 low 到 xhigh，Carbon 只到 high。預設值：Claude Code 四個模型預設都是 medium；Codex 在 Sol、Luna 預設 medium；agy 文件寫 Medium 預設（Gemini API 的預設是 high，兩者不同）。怎麼調：Claude Code 打 /effort high，或啟動時 claude --effort high；Codex 在 /model 選完模型後選思考深度，或在 config.toml 設 model_reasoning_effort；agy 打 /effort，或 agy --effort xhigh，Orchestrator 模式下不能改。我給學生的規則只有一句：先用預設，卡住再往上調一格；做完記得調回來，額度才不會一下用光。來源：platform.claude.com/docs/en/build-with-claude/effort；code.claude.com/docs/en/model-config；developers.openai.com/api/docs/guides/reasoning；learn.chatgpt.com/docs/models、config-file/config-reference；aistudio.google.com/docs/thinking；antigravity.google/docs/models。2026-12-18 查證。 -->
+<body data-density="D3" data-layer="器">
+  <header class="band"><div class="seg"><b>D</b>匠人時代：AI＋專案</div><div class="quest">Q1　天天用 AI，為什麼業界說你不會用？</div><div class="map"><span>A</span><span>B</span><span>C</span><span class="on">D</span><span>E</span><span>F</span><span>G</span></div></header>
+  <main class="frame">
+    <h1 class="h small">思考深度 effort<span class="sub">想越久越周到，也越慢、越花額度</span></h1>
+    <div class="ef">
+      <table>
+        <tr><th></th><th>low<small>想一下</small></th><th class="def">medium<small>預設</small></th><th>high<small>想清楚</small></th><th>xhigh<small>想很久</small></th><th>max<small>想到底</small></th></tr>
+        <tr><td>適合</td><td>簡單、大量的小事</td><td class="def">日常大部分的事</td><td>難的推理、難改的程式</td><td>要跑半小時以上的長任務</td><td>前面都不夠時才用，常常只多一點點</td></tr>
+        <tr><td>速度</td><td><div class="bar"><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i></div></td><td class="def"><div class="bar"><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i><i></i></div></td><td><div class="bar"><i class="on"></i><i class="on"></i><i class="on"></i><i></i><i></i></div></td><td><div class="bar"><i class="on"></i><i class="on"></i><i></i><i></i><i></i></div></td><td><div class="bar"><i class="on"></i><i></i><i></i><i></i><i></i></div></td></tr>
+        <tr><td>花的額度</td><td><div class="bar"><i class="on"></i><i></i><i></i><i></i><i></i></div></td><td class="def"><div class="bar"><i class="on"></i><i class="on"></i><i></i><i></i><i></i></div></td><td><div class="bar"><i class="on"></i><i class="on"></i><i class="on"></i><i></i><i></i></div></td><td><div class="bar"><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i><i></i></div></td><td><div class="bar"><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i></div></td></tr>
+      </table>
+      <div class="how">
+        <b>怎麼調</b>
+        <div><b><img src="../assets/logos/claude.svg" alt="">Claude Code</b><code>/effort high</code></div>
+        <div><b><img src="../assets/logos/openai.svg" alt="">Codex</b><code>/model</code> 選完模型再選深度</div>
+        <div><b><img src="../assets/logos/antigravity.png" alt="">Antigravity</b><code>/effort</code><br>大工程分工模式下不能改</div>
+      </div>
+      <p class="ef-end">先用預設，<span>卡住再往上調一格</span>；做完調回來。</p>
+    </div>
+  </main>
+  <p class="src-foot">商標屬各公司所有，僅供識別｜速度與額度為相對示意｜來源：Anthropic〈Effort〉〈Claude Code: Model configuration〉｜OpenAI〈Reasoning models〉〈Codex: Models〉｜Google〈Thinking〉〈Antigravity Models〉，2026-12-18 查證</p>
+</body>
+</html>

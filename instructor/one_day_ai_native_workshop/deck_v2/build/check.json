@@ -262,7 +262,31 @@
   "imgs": [],
   "overlap": []
  },
+ "28d-commands": {
+  "overflow": [],
+  "clipped": [],
+  "fonts": {
+   "Noto Sans TC": true,
+   "Noto Serif TC": true,
+   "JetBrains Mono": true
+  },
+  "svg": [],
+  "imgs": [],
+  "overlap": []
+ },
  "29-round-1": {
+  "overflow": [],
+  "clipped": [],
+  "fonts": {
+   "Noto Sans TC": true,
+   "Noto Serif TC": true,
+   "JetBrains Mono": true
+  },
+  "svg": [],
+  "imgs": [],
+  "overlap": []
+ },
+ "29b-median": {
   "overflow": [],
   "clipped": [],
   "fonts": {
@@ -949,6 +973,42 @@
   "overlap": []
  },
  "28c-tools-converge": {
+  "overflow": [],
+  "clipped": [],
+  "fonts": {
+   "Noto Sans TC": true,
+   "Noto Serif TC": true,
+   "JetBrains Mono": true
+  },
+  "svg": [],
+  "imgs": [],
+  "overlap": []
+ },
+ "28e-models": {
+  "overflow": [],
+  "clipped": [],
+  "fonts": {
+   "Noto Sans TC": true,
+   "Noto Serif TC": true,
+   "JetBrains Mono": true
+  },
+  "svg": [],
+  "imgs": [],
+  "overlap": []
+ },
+ "28f-effort": {
+  "overflow": [],
+  "clipped": [],
+  "fonts": {
+   "Noto Sans TC": true,
+   "Noto Serif TC": true,
+   "JetBrains Mono": true
+  },
+  "svg": [],
+  "imgs": [],
+  "overlap": []
+ },
+ "28g-pricing": {
   "overflow": [],
   "clipped": [],
   "fonts": {
