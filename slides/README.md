@@ -9,7 +9,7 @@
 
 看到青綠色「換你了」的頁面，就是輪到你動手的地方。投影片上的指令都不用抄，各章資料夾裡都有可以直接複製的版本，網站實作則請到 [Atlas 網站實作 GitHub 專案](https://github.com/Zenobia000/webDesign_awesome_template)。
 
-投影片是「完整版」。心法的精簡版可直接開啟 [01 心法網頁簡報](../01-mindset/index.html)，其他章節可參考各資料夾的 README，一頁總結在根目錄的 [`README.md`](../README.md)。
+投影片是「完整版」。心法的精簡版可直接開啟 [02 心法網頁簡報](../02-mindset/index.html)，其他章節可參考各資料夾的 README，一頁總結在根目錄的 [`README.md`](../README.md)。
 
 投影片中引用的資料和金句，出處都標在各頁下方。少數頁面標了【待補】，課後會更新。
 

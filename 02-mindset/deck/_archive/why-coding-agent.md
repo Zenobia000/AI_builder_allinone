@@ -79,7 +79,7 @@ Cowork 也是 Anthropic 出的。它適合「交辦一件事」：你給它一�
 
 這四件事，換成哪一個工具都一樣。工具明年可能就換了，這四件事不會。
 
-已經有 ChatGPT 付費帳號？用 Codex 上課也可以：[codex.md](../../../00-setup/codex.md)。
+已經有 ChatGPT 付費帳號？用 Codex 上課也可以：[codex.md](../../../01-setup/codex.md)。
 
 ---
 

@@ -110,4 +110,4 @@
 
 ---
 
-回到 [01 心法網頁簡報](../../index.html)｜下一章：[網站實作 GitHub](https://github.com/Zenobia000/webDesign_awesome_template)
+回到 [02 心法網頁簡報](../../index.html)｜下一章：[網站實作 GitHub](https://github.com/Zenobia000/webDesign_awesome_template)

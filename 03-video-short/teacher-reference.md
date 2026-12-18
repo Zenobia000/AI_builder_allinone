@@ -49,7 +49,7 @@ AI 下載影片和字幕       列出每段秒數和重點       看過再選
 
 ## 開始前要有
 
-- [ ] 照 [00-setup](../00-setup/) 裝好 VS Code、Claude Code 擴充套件。ffmpeg（處理影片的免費工具）若課前沒裝好，步驟 1 會請 AI 裝。
+- [ ] 照 [01-setup](../01-setup/) 裝好 VS Code、Claude Code 擴充套件。ffmpeg（處理影片的免費工具）若課前沒裝好，步驟 1 會請 AI 裝。
 - [ ] 照 [starter/README.md](starter/README.md) 準備好工作資料夾 `C:\shorts`。**不要放桌面、不要放 OneDrive、路徑裡不要有中文**，若放在這些地方，ffmpeg 就容易出錯。
 - [ ] 硬碟至少留 5GB。
 

@@ -39,15 +39,15 @@ Skill 是什麼？一份用一般文字寫的「工作說明書」，告訴 AI �
 
 | 資料夾 | 內容 | 對應課程 | 時間 |
 |---|---|---|---|
-| [`00-setup/`](00-setup/) | 自己裝 VS Code、Claude Code；其他工具用提示詞請 AI 裝 | 課前 | 上課前完成 |
-| [01 心法網頁簡報](01-mindset/index.html) | AI 是什麼、五年來的變化、業界要什麼、四個動作 | A 開場 + B 老師的實務案例 | 09:00–10:00 |
-| [02 網站實作 GitHub](https://github.com/Zenobia000/webDesign_awesome_template) | 實作一：依 GitHub 專案說明啟動 Atlas，替「巷口烘豆所」做一頁式網站並上線 | C 實作一 | 10:10–12:20 |
+| [`01-setup/`](01-setup/) | 自己裝 VS Code、Claude Code；其他工具用提示詞請 AI 裝 | 課前 | 上課前完成 |
+| [02 心法網頁簡報](02-mindset/index.html) | AI 是什麼、五年來的變化、業界要什麼、四個動作 | A 開場 + B 老師的實務案例 | 09:00–10:00 |
+| [網站實作 GitHub](https://github.com/Zenobia000/webDesign_awesome_template) | 實作一：依 GitHub 專案說明啟動 Atlas，替「巷口烘豆所」做一頁式網站並上線 | C 實作一 | 10:10–12:20 |
 | [`03-video-short/`](03-video-short/) | 實作二：把 Yoshua Bengio 的英文訪談剪成 1～2 分鐘直式短片，加繁中字幕 | D 實作二 | 13:10–15:10 |
 | 課堂 Skill 沉澱 | 別人的 Skill 怎麼挑、怎麼裝、怎麼變成你的；精選工具箱依片尾流程領取 | E Skill 沉澱 | 15:10–15:40 |
-| [`05-next/`](05-next/) | 下一步學什麼、課後要不要續訂帳號、我的 AI 協作守則、AI 使用揭露 | F 收尾 + 課後 | 15:40–16:00 之後 |
+| [`04-next/`](04-next/) | 下一步學什麼、課後要不要續訂帳號、我的 AI 協作守則、AI 使用揭露 | F 收尾 + 課後 | 15:40–16:00 之後 |
 | [`slides/`](slides/) | 全天投影片 | 全天 | 隨時翻 |
 
-心法直接開啟 `01-mindset/index.html`。網站實作的講義與素材請從上方 GitHub 專案取得，其他章節可從各資料夾的 README 開始。
+心法直接開啟 `02-mindset/index.html`。網站實作的講義與素材請從上方 GitHub 專案取得，其他章節可從各資料夾的 README 開始。
 
 ---
 

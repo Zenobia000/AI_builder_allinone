@@ -1,4 +1,4 @@
-# 01 心法・10 頁網頁簡報
+# 02 心法・10 頁網頁簡報
 
 給沒學過 AI、還沒進職場、對未來工作方向焦慮或想轉換跑道的學生。原始文字教材已封存於 [_archive/](_archive/)，內容濃縮自 [README.md](_archive/README.md)、[four-moves.md](_archive/four-moves.md)，數字與引言出處見 [quotes.md](_archive/quotes.md)。
 
