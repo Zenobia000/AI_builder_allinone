@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html lang="zh-Hant">
+<head>
+<meta charset="UTF-8">
+<title>P28e｜依工作選模型：簡單的事用快的，難的事用會想的，大工程分工做</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Noto+Sans+TC:wght@400;500;700;900&family=Noto+Serif+TC:wght@700;900&family=JetBrains+Mono:wght@400;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="../shared/tokens.css">
+<style>
+.mo { margin-top:22px; }
+.mo .think { display:grid; grid-template-columns: 300px repeat(4, 1fr); gap:14px; align-items:stretch; }
+.mo .think > b { font-size:28px; font-weight:900; align-self:center; line-height:1.3; }
+.mo .think > b small { display:block; font-size:21px; font-weight:500; color:var(--ink-2); }
+.mo .think div { background:var(--box); border-radius:10px; padding:12px 16px; font-size:23px; line-height:1.4; }
+.mo .think div b { display:block; font-size:26px; font-weight:900; }
+.mo table { width:100%; table-layout:fixed; border-collapse:collapse; margin-top:26px; font-size:25px; line-height:1.35; }
+.mo th { font-size:26px; font-weight:900; text-align:left; padding:0 0 10px; border-bottom:4px solid var(--ink); }
+.mo th img { height:1.15em; width:auto; vertical-align:-0.22em; margin-right:.3em; }
+.mo td { padding:14px 16px 14px 0; border-bottom:1px solid var(--rule); vertical-align:top; }
+.mo td:first-child { width:300px; }
+.mo td:first-child b { display:block; font-size:30px; font-weight:900; }
+.mo td:first-child span { display:block; font-size:21px; color:var(--ink-2); margin-top:4px; }
+.mo td b.m { font-weight:900; }
+.mo td small { display:block; font-size:21px; color:var(--ink-2); margin-top:4px; }
+.mo tr.boss td { background:#FFF3EC; }
+.mo tr.boss td:first-child b { color:var(--signal); }
+</style>
+</head>
+<!-- notes: 這頁放附錄，有人問「模型怎麼選」再翻。先講推理模型：現在三家的主力模型都會「先想再答」——回答前先在心裡把題目拆開、試幾種做法、檢查中間結果（Anthropic 的說法："works through the problem in its own words before answering… tries approaches, checks intermediate results"）。想的過程你看不到全部，但照樣算錢，三家都把思考的 token 算成輸出（Anthropic："billed as output tokens, even when the thinking text isn't returned"；OpenAI、Google 同樣）。所以它比較準，也比較慢、比較貴；簡單的事用它，等於殺雞用牛刀。選模型我只記三層。一般任務：改錯字、整理文案、小修小補，用中間那一級就夠，量大又簡單用最快的那一級（Anthropic 說 Haiku 適合 "high-volume, latency-sensitive tasks"；OpenAI 說 "Choose GPT-6.2 Sol for everyday coding, writing"；Google 說 Hydrogen 適合 "Fast, everyday coding and maintenance tasks"）。複雜推理：要想很多步、改很多檔案的，用旗艦（Opus 5.5 是 Anthropic 建議多數工作的起點；Fable 5.2 是更上一級，給 xhigh、max 仍不夠的題目；OpenAI 是 GPT-6.3 Astra "for your hardest projects"；Google 是 Gemini 4 Neon，Carbon 是 "Our strongest reasoning model"）。統籌規劃：大工程像工頭帶師傅，強的模型拆工作、驗收，便宜的模型動手做。Anthropic 的數據是 Opus 5.5 帶 Sonnet 5.5 小幫手，花費約少三分之一，分數差不多；Claude Code 內建 opusplan，規劃用 Opus、執行換 Sonnet。Google agy 的 Orchestrator 預設 Neon 規劃、Hydrogen 執行。OpenAI 沒有規定分工模型，建議規劃時 effort 調高、執行時調低。預設值：Claude Code 在 Pro 以上預設 Opus 5.5；Codex 官方只說用「推薦模型」，範例設定是 GPT-6.2 Sol；agy 官方兩頁寫法不一致（新對話預設 Neon，但免費與部分 Pro 試用帳號預設 Hydrogen）。這些名字幾個月就換一輪，我記的是分層，不是型號。來源：platform.claude.com/docs/en/about-claude/models/overview、choosing-a-model、optimizing-for-cost-and-intelligence、build-with-claude/thinking；code.claude.com/docs/en/model-config；developers.openai.com/api/docs/models、guides/reasoning；learn.chatgpt.com/docs/models；aistudio.google.com/docs/models、docs/thinking；antigravity.google/docs/models。全部 2026-12-18 查證。 -->
+<body data-density="D3" data-layer="器">
+  <header class="band"><div class="seg"><b>D</b>匠人時代：AI＋專案</div><div class="quest">Q1　天天用 AI，為什麼業界說你不會用？</div><div class="map"><span>A</span><span>B</span><span>C</span><span class="on">D</span><span>E</span><span>F</span><span>G</span></div></header>
+  <main class="frame">
+    <h1 class="h small">依工作選模型<span class="sub">簡單的事用快的，難的事用會想的，大工程分工做</span></h1>
+    <div class="mo">
+      <div class="think">
+        <b>會「先想再答」的模型<small>現在三家的主力都是</small></b>
+        <div><b>先拆題目</b>試幾種做法，檢查中間結果</div>
+        <div><b>比較準</b>多步驟、要推理的題目</div>
+        <div><b>比較慢、比較貴</b>想的過程也算錢</div>
+        <div><b>簡單的事別用</b>改錯字用它，是殺雞用牛刀</div>
+      </div>
+      <table>
+        <tr><th>你要做的事</th><th><img src="../assets/logos/claude.svg" alt="">Claude</th><th><img src="../assets/logos/openai.svg" alt="">OpenAI</th><th><img src="../assets/logos/google.svg" alt="">Google Gemini</th></tr>
+        <tr><td><b>一般任務</b><span>改文案、小修小補</span></td><td><b class="m">Sonnet 5.5</b><small>量大又簡單：Haiku 5.5</small></td><td><b class="m">GPT-6.2 Sol</b><small>量大又簡單：GPT-6 Luna</small></td><td><b class="m">Gemini 4 Hydrogen</b><small>快，日常小修</small></td></tr>
+        <tr><td><b>複雜推理</b><span>想很多步、改很多檔案</span></td><td><b class="m">Opus 5.5</b><small>還不夠：Fable 5.2</small></td><td><b class="m">GPT-6.3 Astra</b><small>最難的題目</small></td><td><b class="m">Gemini 4 Neon</b><small>最強推理：Gemini 4 Carbon</small></td></tr>
+        <tr class="boss"><td><b>統籌規劃</b><span>像工頭帶師傅</span></td><td><b class="m">Opus 5.5 規劃</b><small>Sonnet 5.5 動手做</small></td><td><b class="m">同一個模型</b><small>規劃時想深一點，執行時想淺一點</small></td><td><b class="m">Neon 規劃</b><small>Hydrogen 動手做</small></td></tr>
+      </table>
+    </div>
+  </main>
+  <p class="src-foot">商標屬各公司所有，僅供識別｜來源：Anthropic〈Models overview、Choosing a model、Extended thinking〉｜OpenAI〈Models、Reasoning models〉｜Google〈Gemini models、Thinking〉〈Antigravity Models〉，2026-12-18 查證</p>
+</body>
+</html>

@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html lang="zh-Hant">
+<head>
+<meta charset="UTF-8">
+<title>P28d｜三家工具的常用指令：九個動作，三家的按法幾乎一樣</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Noto+Sans+TC:wght@400;500;700;900&family=Noto+Serif+TC:wght@700;900&family=JetBrains+Mono:wght@400;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="../shared/tokens.css">
+<style>
+.cm { margin-top:22px; }
+.cm .same { display:flex; gap:18px; align-items:center; font-size:26px; font-weight:700; }
+.cm .same > b { font-weight:900; margin-right:4px; }
+.cm .same span { background:var(--box); border-radius:8px; padding:6px 14px; }
+.cm .same code { font-family:var(--mono); font-weight:700; color:var(--signal); margin-right:8px; }
+.cm table { width:100%; border-collapse:collapse; margin-top:20px; font-size:26px; line-height:1.25; }
+.cm th { font-size:26px; font-weight:900; text-align:left; padding:0 0 10px; border-bottom:4px solid var(--ink); white-space:nowrap; }
+.cm th img { height:1.15em; width:auto; vertical-align:-0.22em; margin-right:.3em; }
+.cm td { padding:9px 14px 9px 0; border-bottom:1px solid var(--rule); vertical-align:middle; }
+.cm td:first-child { width:400px; font-weight:700; }
+.cm td:first-child small { font-weight:500; color:var(--ink-2); font-size:22px; margin-left:8px; }
+.cm td code { font-family:var(--mono); font-size:25px; font-weight:700; }
+.cm td small.d { display:inline; font-size:20px; color:var(--ink-2); margin-left:6px; }
+.cm td.all { color:var(--signal); }
+.cm td.all code { color:var(--signal); }
+.cm td.all small { color:var(--ink-2); font-size:22px; margin-left:12px; }
+</style>
+</head>
+<!-- notes: 2 分鐘。打開工具前，先給你一張小抄。今天我們用 Claude Code，但 Codex、Google 的 Antigravity（指令叫 agy）按法幾乎一樣：橘色那幾列三家完全相同。最上面四個符號最常用：打斜線「/」會跳出所有指令，不用背；「@」後面接檔名，告訴它看哪個檔案；「!」開頭可以直接跑一行終端機指令；AI 做到一半方向不對，按 Esc 叫它停。九個動作裡，今天一定會用到的是：開工、先規劃不動手（Claude Code 按 Shift+Tab 切到規劃模式，它只讀不改，先跟你討論做法）、退回上一步、看額度。我提醒自己幾個差異，有人問再講：退回上一步，只有 Claude Code 的 /rewind 能把檔案一起退回，Codex 和 agy 只退對話，檔案要靠每一版都存著（Git）退；Codex 調 effort 是在 /model 裡選，沒有獨立的 /effort；Codex 的 Esc 打斷是程式畫面上寫的，官方文件沒寫。各家的專案說明檔：Claude Code 讀 CLAUDE.md，Codex 和 agy 讀 AGENTS.md（agy 也讀 GEMINI.md）；做法說明書放 .claude/skills（Claude Code）或 .agents/skills（Codex、agy）。版本：Claude Code v2.1.352、Codex CLI 0.179.0，2026-12-18 查官方文件；agy 版本差很多，上課前用 agy --version 確認。接著我說：「好，開 Claude Code，先用最偷懶的方法試一次：只說一句話。」 -->
+<body data-density="D3" data-layer="器">
+  <header class="band"><div class="seg"><b>D</b>匠人時代：AI＋專案</div><div class="quest">Q1　天天用 AI，為什麼業界說你不會用？</div><div class="map"><span>A</span><span>B</span><span>C</span><span class="on">D</span><span>E</span><span>F</span><span>G</span></div></header>
+  <main class="frame">
+    <h1 class="h small">三家工具的常用指令<span class="sub">九個動作，三家的按法幾乎一樣</span></h1>
+    <div class="cm">
+      <div class="same"><b>三家都一樣</b><span><code>/</code>叫出所有指令</span><span><code>@檔名</code>指定看哪個檔案</span><span><code>!</code>直接跑一行指令</span><span><code>Esc</code>叫它先停</span></div>
+      <table>
+        <tr><th>我想要……</th><th><img src="../assets/logos/claude.svg" alt="">Claude Code</th><th><img src="../assets/logos/openai.svg" alt="">Codex</th><th><img src="../assets/logos/antigravity.png" alt="">Antigravity</th></tr>
+        <tr><td>開工<small>在資料夾裡叫它出來</small></td><td><code>claude</code></td><td><code>codex</code></td><td><code>agy</code></td></tr>
+        <tr><td>接著上次聊</td><td><code>claude -c</code></td><td><code>codex resume</code></td><td><code>agy -c</code></td></tr>
+        <tr><td>先規劃，不動手</td><td><code>Shift+Tab</code></td><td><code>/plan</code></td><td><code>Shift+Tab</code></td></tr>
+        <tr><td>退回上一步</td><td><code>Esc Esc</code><small class="d">連檔案一起退</small></td><td><code>Esc Esc</code><small class="d">只退對話</small></td><td><code>/rewind</code><small class="d">只退對話</small></td></tr>
+        <tr><td>讓它想深一點</td><td><code>/effort</code></td><td><code>/model</code><small class="d">裡面選</small></td><td><code>/effort</code></td></tr>
+        <tr><td>看還剩多少額度</td><td><code>/usage</code></td><td><code>/status</code></td><td><code>/usage</code></td></tr>
+        <tr><td>換一個模型</td><td class="all" colspan="3"><code>/model</code></td></tr>
+        <tr><td>換個話題，重新開始</td><td class="all" colspan="3"><code>/clear</code><small>舊對話不再干擾</small></td></tr>
+        <tr><td>對話太長，壓縮一下</td><td class="all" colspan="3"><code>/compact</code><small>留重點，騰出空間</small></td></tr>
+      </table>
+    </div>
+  </main>
+  <p class="src-foot">商標屬各公司所有，僅供識別｜來源：Anthropic〈Claude Code Docs: Commands、Interactive mode〉｜OpenAI〈Codex CLI: Slash commands〉｜Google〈Antigravity CLI Reference〉，2026-12-18 查證</p>
+</body>
+</html>
