@@ -1,975 +1,746 @@
 {
- "01-cover": {
-  "overflow": [],
-  "clipped": [],
-  "fonts": {
-   "Noto Sans TC": true,
-   "Noto Serif TC": true,
-   "JetBrains Mono": true
-  },
-  "svg": [],
-  "imgs": [],
-  "overlap": []
- },
- "02-big-question": {
-  "overflow": [
-   {
-    "el": "img",
-    "txt": "",
-    "box": [
-     488,
-     -40,
-     2215,
-     1110
-    ]
-   }
-  ],
-  "clipped": [],
-  "fonts": {
-   "Noto Sans TC": true,
-   "Noto Serif TC": true,
-   "JetBrains Mono": true
-  },
-  "svg": [],
-  "imgs": [],
-  "overlap": []
- },
- "03-data-anthropic-junior": {
-  "overflow": [],
-  "clipped": [],
-  "fonts": {
-   "Noto Sans TC": true,
-   "Noto Serif TC": true,
-   "JetBrains Mono": true
-  },
-  "svg": [],
-  "imgs": [],
-  "overlap": []
- },
- "06-data-complement": {
-  "overflow": [],
-  "clipped": [],
-  "fonts": {
-   "Noto Sans TC": true,
-   "Noto Serif TC": true,
-   "JetBrains Mono": true
-  },
-  "svg": [],
-  "imgs": [],
-  "overlap": []
- },
- "07-story-ee": {
-  "overflow": [],
-  "clipped": [],
-  "fonts": {
-   "Noto Sans TC": true,
-   "Noto Serif TC": true,
-   "JetBrains Mono": true
-  },
-  "svg": [],
-  "imgs": [],
-  "overlap": []
- },
- "10-core-idea": {
-  "overflow": [],
-  "clipped": [],
-  "fonts": {
-   "Noto Sans TC": true,
-   "Noto Serif TC": true,
-   "JetBrains Mono": true
-  },
-  "svg": [],
-  "imgs": [],
-  "overlap": []
- },
- "11-map-four-layers": {
-  "overflow": [],
-  "clipped": [],
-  "fonts": {
-   "Noto Sans TC": true,
-   "Noto Serif TC": true,
-   "JetBrains Mono": true
-  },
-  "svg": [],
-  "imgs": [],
-  "overlap": []
- },
- "14-major-depth": {
-  "overflow": [],
-  "clipped": [],
-  "fonts": {
-   "Noto Sans TC": true,
-   "Noto Serif TC": true,
-   "JetBrains Mono": true
-  },
-  "svg": [],
-  "imgs": [],
-  "overlap": []
- },
- "16-question-q1": {
-  "overflow": [],
-  "clipped": [],
-  "fonts": {
-   "Noto Sans TC": true,
-   "Noto Serif TC": true,
-   "JetBrains Mono": true
-  },
-  "svg": [],
-  "imgs": [],
-  "overlap": []
- },
- "16b-brain-in-vat": {
-  "overflow": [],
-  "clipped": [],
-  "fonts": {
-   "Noto Sans TC": true,
-   "Noto Serif TC": true,
-   "JetBrains Mono": true
-  },
-  "svg": [],
-  "imgs": [],
-  "overlap": []
- },
- "16d-next-token": {
-  "overflow": [],
-  "clipped": [],
-  "fonts": {
-   "Noto Sans TC": true,
-   "Noto Serif TC": true,
-   "JetBrains Mono": true
-  },
-  "svg": [],
-  "imgs": [],
-  "overlap": []
- },
- "16e-why-skill": {
-  "overflow": [],
-  "clipped": [],
-  "fonts": {
-   "Noto Sans TC": true,
-   "Noto Serif TC": true,
-   "JetBrains Mono": true
-  },
-  "svg": [],
-  "imgs": [],
-  "overlap": []
- },
- "17-data-same-ai": {
-  "overflow": [],
-  "clipped": [],
-  "fonts": {
-   "Noto Sans TC": true,
-   "Noto Serif TC": true,
-   "JetBrains Mono": true
-  },
-  "svg": [],
-  "imgs": [],
-  "overlap": []
- },
- "18-story-outsource": {
-  "overflow": [],
-  "clipped": [],
-  "fonts": {
-   "Noto Sans TC": true,
-   "Noto Serif TC": true,
-   "JetBrains Mono": true
-  },
-  "svg": [],
-  "imgs": [],
-  "overlap": []
- },
- "21-quote-multiplier": {
-  "overflow": [],
-  "clipped": [],
-  "fonts": {
-   "Noto Sans TC": true,
-   "Noto Serif TC": true,
-   "JetBrains Mono": true
-  },
-  "svg": [],
-  "imgs": [],
-  "overlap": []
- },
- "24-never-delegate": {
-  "overflow": [],
-  "clipped": [],
-  "fonts": {
-   "Noto Sans TC": true,
-   "Noto Serif TC": true,
-   "JetBrains Mono": true
-  },
-  "svg": [],
-  "imgs": [],
-  "overlap": []
- },
- "25-craftsman": {
-  "overflow": [],
-  "clipped": [],
-  "fonts": {
-   "Noto Sans TC": true,
-   "Noto Serif TC": true,
-   "JetBrains Mono": true
-  },
-  "svg": [],
-  "imgs": [],
-  "overlap": []
- },
- "27-task-website": {
-  "overflow": [],
-  "clipped": [],
-  "fonts": {
-   "Noto Sans TC": true,
-   "Noto Serif TC": true,
-   "JetBrains Mono": true
-  },
-  "svg": [],
-  "imgs": [],
-  "overlap": []
- },
- "27b-five-layers": {
-  "overflow": [],
-  "clipped": [],
-  "fonts": {
-   "Noto Sans TC": true,
-   "Noto Serif TC": true,
-   "JetBrains Mono": true
-  },
-  "svg": [],
-  "imgs": [],
-  "overlap": []
- },
- "28-think-first": {
-  "overflow": [],
-  "clipped": [],
-  "fonts": {
-   "Noto Sans TC": true,
-   "Noto Serif TC": true,
-   "JetBrains Mono": true
-  },
-  "svg": [],
-  "imgs": [],
-  "overlap": []
- },
- "28b-why-coding-agent": {
-  "overflow": [],
-  "clipped": [],
-  "fonts": {
-   "Noto Sans TC": true,
-   "Noto Serif TC": true,
-   "JetBrains Mono": true
-  },
-  "svg": [],
-  "imgs": [],
-  "overlap": []
- },
- "29-round-1": {
-  "overflow": [],
-  "clipped": [],
-  "fonts": {
-   "Noto Sans TC": true,
-   "Noto Serif TC": true,
-   "JetBrains Mono": true
-  },
-  "svg": [],
-  "imgs": [],
-  "overlap": []
- },
- "30-round-2": {
-  "overflow": [],
-  "clipped": [],
-  "fonts": {
-   "Noto Sans TC": true,
-   "Noto Serif TC": true,
-   "JetBrains Mono": true
-  },
-  "svg": [],
-  "imgs": [],
-  "overlap": []
- },
- "31-borrow-taste": {
-  "overflow": [],
-  "clipped": [],
-  "fonts": {
-   "Noto Sans TC": true,
-   "Noto Serif TC": true,
-   "JetBrains Mono": true
-  },
-  "svg": [],
-  "imgs": [],
-  "overlap": []
- },
- "32-round-3": {
-  "overflow": [],
-  "clipped": [],
-  "fonts": {
-   "Noto Sans TC": true,
-   "Noto Serif TC": true,
-   "JetBrains Mono": true
-  },
-  "svg": [],
-  "imgs": [],
-  "overlap": []
- },
- "32b-build": {
-  "overflow": [],
-  "clipped": [],
-  "fonts": {
-   "Noto Sans TC": true,
-   "Noto Serif TC": true,
-   "JetBrains Mono": true
-  },
-  "svg": [],
-  "imgs": [],
-  "overlap": []
- },
- "33-reveal-q1": {
-  "overflow": [
-   {
-    "el": "img",
-    "txt": "",
-    "box": [
-     97,
-     336,
-     947,
-     2408
-    ]
-   },
-   {
-    "el": "img",
-    "txt": "",
-    "box": [
-     973,
-     336,
-     1823,
-     1420
-    ]
-   }
-  ],
-  "clipped": [
-   {
-    "el": "div.scroll",
-    "txt": "",
-    "sh": 2072,
-    "ch": 318,
-    "sw": 850,
-    "cw": 850
-   },
-   {
-    "el": "div.scroll",
-    "txt": "",
-    "sh": 1084,
-    "ch": 318,
-    "sw": 850,
-    "cw": 850
-   }
-  ],
-  "fonts": {
-   "Noto Sans TC": true,
-   "Noto Serif TC": true,
-   "JetBrains Mono": true
-  },
-  "svg": [],
-  "imgs": [],
-  "overlap": []
- },
- "34b-what-is-skill": {
-  "overflow": [],
-  "clipped": [],
-  "fonts": {
-   "Noto Sans TC": true,
-   "Noto Serif TC": true,
-   "JetBrains Mono": true
-  },
-  "svg": [],
-  "imgs": [],
-  "overlap": []
- },
- "35-review": {
-  "overflow": [],
-  "clipped": [],
-  "fonts": {
-   "Noto Sans TC": true,
-   "Noto Serif TC": true,
-   "JetBrains Mono": true
-  },
-  "svg": [],
-  "imgs": [],
-  "overlap": []
- },
- "36-three-checks": {
-  "overflow": [],
-  "clipped": [],
-  "fonts": {
-   "Noto Sans TC": true,
-   "Noto Serif TC": true,
-   "JetBrains Mono": true
-  },
-  "svg": [],
-  "imgs": [],
-  "overlap": []
- },
- "37-deploy": {
-  "overflow": [],
-  "clipped": [],
-  "fonts": {
-   "Noto Sans TC": true,
-   "Noto Serif TC": true,
-   "JetBrains Mono": true
-  },
-  "svg": [],
-  "imgs": [],
-  "overlap": []
- },
- "38-save-lesson": {
-  "overflow": [],
-  "clipped": [],
-  "fonts": {
-   "Noto Sans TC": true,
-   "Noto Serif TC": true,
-   "JetBrains Mono": true
-  },
-  "svg": [],
-  "imgs": [],
-  "overlap": []
- },
- "39-lunch": {
-  "overflow": [],
-  "clipped": [],
-  "fonts": {
-   "Noto Sans TC": true,
-   "Noto Serif TC": true,
-   "JetBrains Mono": true
-  },
-  "svg": [],
-  "imgs": [],
-  "overlap": []
- },
- "40-q2": {
-  "overflow": [],
-  "clipped": [],
-  "fonts": {
-   "Noto Sans TC": true,
-   "Noto Serif TC": true,
-   "JetBrains Mono": true
-  },
-  "svg": [],
-  "imgs": [],
-  "overlap": []
- },
- "41-license": {
-  "overflow": [],
-  "clipped": [],
-  "fonts": {
-   "Noto Sans TC": true,
-   "Noto Serif TC": true,
-   "JetBrains Mono": true
-  },
-  "svg": [],
-  "imgs": [],
-  "overlap": []
- },
- "42-task-video": {
-  "overflow": [],
-  "clipped": [],
-  "fonts": {
-   "Noto Sans TC": true,
-   "Noto Serif TC": true,
-   "JetBrains Mono": true
-  },
-  "svg": [],
-  "imgs": [],
-  "overlap": []
- },
- "42b-setup": {
-  "overflow": [],
-  "clipped": [],
-  "fonts": {
-   "Noto Sans TC": true,
-   "Noto Serif TC": true,
-   "JetBrains Mono": true
-  },
-  "svg": [],
-  "imgs": [],
-  "overlap": []
- },
- "43-choose-80": {
-  "overflow": [],
-  "clipped": [],
-  "fonts": {
-   "Noto Sans TC": true,
-   "Noto Serif TC": true,
-   "JetBrains Mono": true
-  },
-  "svg": [],
-  "imgs": [],
-  "overlap": []
- },
- "43b-flow": {
-  "overflow": [],
-  "clipped": [],
-  "fonts": {
-   "Noto Sans TC": true,
-   "Noto Serif TC": true,
-   "JetBrains Mono": true
-  },
-  "svg": [],
-  "imgs": [],
-  "overlap": []
- },
- "44-read-video": {
-  "overflow": [],
-  "clipped": [],
-  "fonts": {
-   "Noto Sans TC": true,
-   "Noto Serif TC": true,
-   "JetBrains Mono": true
-  },
-  "svg": [],
-  "imgs": [],
-  "overlap": []
- },
- "45-choose": {
-  "overflow": [],
-  "clipped": [],
-  "fonts": {
-   "Noto Sans TC": true,
-   "Noto Serif TC": true,
-   "JetBrains Mono": true
-  },
-  "svg": [],
-  "imgs": [],
-  "overlap": []
- },
- "46-break": {
-  "overflow": [],
-  "clipped": [],
-  "fonts": {
-   "Noto Sans TC": true,
-   "Noto Serif TC": true,
-   "JetBrains Mono": true
-  },
-  "svg": [],
-  "imgs": [],
-  "overlap": []
- },
- "48-cut": {
-  "overflow": [],
-  "clipped": [],
-  "fonts": {
-   "Noto Sans TC": true,
-   "Noto Serif TC": true,
-   "JetBrains Mono": true
-  },
-  "svg": [],
-  "imgs": [],
-  "overlap": []
- },
- "48b-verify-3": {
-  "overflow": [],
-  "clipped": [],
-  "fonts": {
-   "Noto Sans TC": true,
-   "Noto Serif TC": true,
-   "JetBrains Mono": true
-  },
-  "svg": [],
-  "imgs": [],
-  "overlap": []
- },
- "49-swap-lesson": {
-  "overflow": [],
-  "clipped": [],
-  "fonts": {
-   "Noto Sans TC": true,
-   "Noto Serif TC": true,
-   "JetBrains Mono": true
-  },
-  "svg": [],
-  "imgs": [],
-  "overlap": []
- },
- "49b-save-skill": {
-  "overflow": [],
-  "clipped": [],
-  "fonts": {
-   "Noto Sans TC": true,
-   "Noto Serif TC": true,
-   "JetBrains Mono": true
-  },
-  "svg": [],
-  "imgs": [],
-  "overlap": []
- },
- "50-reveal-q2": {
-  "overflow": [],
-  "clipped": [],
-  "fonts": {
-   "Noto Sans TC": true,
-   "Noto Serif TC": true,
-   "JetBrains Mono": true
-  },
-  "svg": [],
-  "imgs": [],
-  "overlap": []
- },
- "51-q3": {
-  "overflow": [],
-  "clipped": [],
-  "fonts": {
-   "Noto Sans TC": true,
-   "Noto Serif TC": true,
-   "JetBrains Mono": true
-  },
-  "svg": [],
-  "imgs": [],
-  "overlap": []
- },
- "52-lesson": {
-  "overflow": [],
-  "clipped": [],
-  "fonts": {
-   "Noto Sans TC": true,
-   "Noto Serif TC": true,
-   "JetBrains Mono": true
-  },
-  "svg": [],
-  "imgs": [],
-  "overlap": []
- },
- "53-skill-trust": {
-  "overflow": [],
-  "clipped": [],
-  "fonts": {
-   "Noto Sans TC": true,
-   "Noto Serif TC": true,
-   "JetBrains Mono": true
-  },
-  "svg": [],
-  "imgs": [],
-  "overlap": []
- },
- "54-reveal-q3": {
-  "overflow": [],
-  "clipped": [],
-  "fonts": {
-   "Noto Sans TC": true,
-   "Noto Serif TC": true,
-   "JetBrains Mono": true
-  },
-  "svg": [],
-  "imgs": [],
-  "overlap": []
- },
- "55-easiest": {
-  "overflow": [],
-  "clipped": [],
-  "fonts": {
-   "Noto Sans TC": true,
-   "Noto Serif TC": true,
-   "JetBrains Mono": true
-  },
-  "svg": [],
-  "imgs": [],
-  "overlap": []
- },
- "56-same-answer": {
-  "overflow": [],
-  "clipped": [],
-  "fonts": {
-   "Noto Sans TC": true,
-   "Noto Serif TC": true,
-   "JetBrains Mono": true
-  },
-  "svg": [],
-  "imgs": [],
-  "overlap": []
- },
- "57-sunny-reply": {
-  "overflow": [],
-  "clipped": [],
-  "fonts": {
-   "Noto Sans TC": true,
-   "Noto Serif TC": true,
-   "JetBrains Mono": true
-  },
-  "svg": [],
-  "imgs": [],
-  "overlap": []
- },
- "58-showcase": {
-  "overflow": [],
-  "clipped": [],
-  "fonts": {
-   "Noto Sans TC": true,
-   "Noto Serif TC": true,
-   "JetBrains Mono": true
-  },
-  "svg": [],
-  "imgs": [],
-  "overlap": []
- },
- "59-four-answers": {
-  "overflow": [],
-  "clipped": [],
-  "fonts": {
-   "Noto Sans TC": true,
-   "Noto Serif TC": true,
-   "JetBrains Mono": true
-  },
-  "svg": [],
-  "imgs": [],
-  "overlap": []
- },
- "60-q4": {
-  "overflow": [],
-  "clipped": [],
-  "fonts": {
-   "Noto Sans TC": true,
-   "Noto Serif TC": true,
-   "JetBrains Mono": true
-  },
-  "svg": [],
-  "imgs": [],
-  "overlap": []
- },
- "61-next": {
-  "overflow": [],
-  "clipped": [],
-  "fonts": {
-   "Noto Sans TC": true,
-   "Noto Serif TC": true,
-   "JetBrains Mono": true
-  },
-  "svg": [],
-  "imgs": [],
-  "overlap": []
- },
- "90-appendix": {
-  "overflow": [],
-  "clipped": [],
-  "fonts": {
-   "Noto Sans TC": true,
-   "Noto Serif TC": true,
-   "JetBrains Mono": true
-  },
-  "svg": [],
-  "imgs": [],
-  "overlap": []
- },
- "08-quote-one-percent": {
-  "overflow": [],
-  "clipped": [],
-  "fonts": {
-   "Noto Sans TC": true,
-   "Noto Serif TC": true,
-   "JetBrains Mono": true
-  },
-  "svg": [],
-  "imgs": [],
-  "overlap": []
- },
- "04-data-canaries": {
-  "overflow": [],
-  "clipped": [],
-  "fonts": {
-   "Noto Sans TC": true,
-   "Noto Serif TC": true,
-   "JetBrains Mono": true
-  },
-  "svg": [],
-  "imgs": [],
-  "overlap": []
- },
- "05-two-voices": {
-  "overflow": [],
-  "clipped": [],
-  "fonts": {
-   "Noto Sans TC": true,
-   "Noto Serif TC": true,
-   "JetBrains Mono": true
-  },
-  "svg": [],
-  "imgs": [],
-  "overlap": []
- },
- "06b-data-occupations": {
-  "overflow": [],
-  "clipped": [],
-  "fonts": {
-   "Noto Sans TC": true,
-   "Noto Serif TC": true,
-   "JetBrains Mono": true
-  },
-  "svg": [],
-  "imgs": [],
-  "overlap": []
- },
- "06c-industry-demands": {
-  "overflow": [],
-  "clipped": [],
-  "fonts": {
-   "Noto Sans TC": true,
-   "Noto Serif TC": true,
-   "JetBrains Mono": true
-  },
-  "svg": [],
-  "imgs": [],
-  "overlap": []
- },
- "09-data-top-and-leveling": {
-  "overflow": [],
-  "clipped": [],
-  "fonts": {
-   "Noto Sans TC": true,
-   "Noto Serif TC": true,
-   "JetBrains Mono": true
-  },
-  "svg": [],
-  "imgs": [],
-  "overlap": []
- },
- "12-question-major": {
-  "overflow": [],
-  "clipped": [],
-  "fonts": {
-   "Noto Sans TC": true,
-   "Noto Serif TC": true,
-   "JetBrains Mono": true
-  },
-  "svg": [],
-  "imgs": [],
-  "overlap": []
- },
- "13-data-taiwan-major": {
-  "overflow": [],
-  "clipped": [],
-  "fonts": {
-   "Noto Sans TC": true,
-   "Noto Serif TC": true,
-   "JetBrains Mono": true
-  },
-  "svg": [],
-  "imgs": [],
-  "overlap": []
- },
- "15-eight-fields": {
-  "overflow": [],
-  "clipped": [],
-  "fonts": {
-   "Noto Sans TC": true,
-   "Noto Serif TC": true,
-   "JetBrains Mono": true
-  },
-  "svg": [],
-  "imgs": [],
-  "overlap": []
- },
- "16c-five-years": {
-  "overflow": [],
-  "clipped": [],
-  "fonts": {
-   "Noto Sans TC": true,
-   "Noto Serif TC": true,
-   "JetBrains Mono": true
-  },
-  "svg": [],
-  "imgs": [],
-  "overlap": []
- },
- "17b-how-to-use-well": {
-  "overflow": [],
-  "clipped": [],
-  "fonts": {
-   "Noto Sans TC": true,
-   "Noto Serif TC": true,
-   "JetBrains Mono": true
-  },
-  "svg": [],
-  "imgs": [],
-  "overlap": []
- },
- "19-data-jagged-frontier": {
-  "overflow": [],
-  "clipped": [],
-  "fonts": {
-   "Noto Sans TC": true,
-   "Noto Serif TC": true,
-   "JetBrains Mono": true
-  },
-  "svg": [],
-  "imgs": [],
-  "overlap": []
- },
- "20-data-feel-vs-real": {
-  "overflow": [],
-  "clipped": [],
-  "fonts": {
-   "Noto Sans TC": true,
-   "Noto Serif TC": true,
-   "JetBrains Mono": true
-  },
-  "svg": [],
-  "imgs": [],
-  "overlap": []
- },
- "22-literacy-nine": {
-  "overflow": [],
-  "clipped": [],
-  "fonts": {
-   "Noto Sans TC": true,
-   "Noto Serif TC": true,
-   "JetBrains Mono": true
-  },
-  "svg": [],
-  "imgs": [],
-  "overlap": []
- },
- "23-data-think-first": {
-  "overflow": [],
-  "clipped": [],
-  "fonts": {
-   "Noto Sans TC": true,
-   "Noto Serif TC": true,
-   "JetBrains Mono": true
-  },
-  "svg": [],
-  "imgs": [],
-  "overlap": []
- },
- "26-one-plus-ai": {
-  "overflow": [],
-  "clipped": [],
-  "fonts": {
-   "Noto Sans TC": true,
-   "Noto Serif TC": true,
-   "JetBrains Mono": true
-  },
-  "svg": [],
-  "imgs": [],
-  "overlap": []
- },
- "28c-tools-converge": {
-  "overflow": [],
-  "clipped": [],
-  "fonts": {
-   "Noto Sans TC": true,
-   "Noto Serif TC": true,
-   "JetBrains Mono": true
-  },
-  "svg": [],
-  "imgs": [],
-  "overlap": []
- },
- "34-stop-checking": {
-  "overflow": [],
-  "clipped": [],
-  "fonts": {
-   "Noto Sans TC": true,
-   "Noto Serif TC": true,
-   "JetBrains Mono": true
-  },
-  "svg": [],
-  "imgs": [],
-  "overlap": []
- }
+  "d3-class-checkin": {
+    "issues": [],
+    "images": [],
+    "title": "P01｜加入直播教室與教材準備",
+    "fonts": {
+      "notoSans": true
+    }
+  },
+  "d3-powershell-setup": {
+    "issues": [],
+    "images": [],
+    "title": "P02｜開啟 PowerShell，準備實作工具",
+    "fonts": {
+      "notoSans": true
+    }
+  },
+  "02-big-question": {
+    "issues": [],
+    "images": [],
+    "title": "P03｜同一個 AI，你會選哪一個作品？",
+    "fonts": {
+      "notoSans": true
+    }
+  },
+  "d3-warmup": {
+    "issues": [],
+    "images": [],
+    "title": "P04｜你真的會用 AI 嗎？",
+    "fonts": {
+      "notoSans": true
+    }
+  },
+  "01-cover": {
+    "issues": [],
+    "images": [],
+    "title": "P05｜AI 時代下成為 1% 的超級強者",
+    "fonts": {
+      "notoSans": true
+    }
+  },
+  "d3-instructor": {
+    "issues": [],
+    "images": [],
+    "title": "P06｜Sunny Weng（桑尼）",
+    "fonts": {
+      "notoSans": true
+    }
+  },
+  "03-data-anthropic-junior": {
+    "issues": [],
+    "images": [],
+    "title": "P07｜新鮮人的職場入口正在縮小",
+    "fonts": {
+      "notoSans": true
+    }
+  },
+  "06-data-complement": {
+    "issues": [],
+    "images": [],
+    "title": "P08｜AI 的兩種使用方式",
+    "fonts": {
+      "notoSans": true
+    }
+  },
+  "07-story-ee": {
+    "issues": [],
+    "images": [],
+    "title": "P09｜我的跨產業經歷",
+    "fonts": {
+      "notoSans": true
+    }
+  },
+  "14-major-depth": {
+    "issues": [],
+    "images": [],
+    "title": "P10｜主修科系的價值",
+    "fonts": {
+      "notoSans": true
+    }
+  },
+  "10-core-idea": {
+    "issues": [],
+    "images": [],
+    "title": "P11｜AI 放大的， 是你。",
+    "fonts": {
+      "notoSans": true
+    }
+  },
+  "d3-ai-levels": {
+    "issues": [],
+    "images": [],
+    "title": "P12｜你現在是 AI 使用者的哪一個層級？",
+    "fonts": {
+      "notoSans": true
+    }
+  },
+  "11-map-four-layers": {
+    "issues": [],
+    "images": [],
+    "title": "P13｜今天的學習地圖",
+    "fonts": {
+      "notoSans": true
+    }
+  },
+  "16b-brain-in-vat": {
+    "issues": [],
+    "images": [],
+    "title": "P14｜AI 的知識來源",
+    "fonts": {
+      "notoSans": true
+    }
+  },
+  "16d-next-token": {
+    "issues": [],
+    "images": [],
+    "title": "P15｜文字生成與幻覺",
+    "fonts": {
+      "notoSans": true
+    }
+  },
+  "16e-why-skill": {
+    "issues": [],
+    "images": [],
+    "title": "P16｜每次重新交代的成本",
+    "fonts": {
+      "notoSans": true
+    }
+  },
+  "17-data-same-ai": {
+    "issues": [],
+    "images": [],
+    "title": "P17｜AI 用法與學習成效",
+    "fonts": {
+      "notoSans": true
+    }
+  },
+  "18-story-outsource": {
+    "issues": [],
+    "images": [],
+    "title": "P18｜我把思考交給 AI 的那一次",
+    "fonts": {
+      "notoSans": true
+    }
+  },
+  "24-never-delegate": {
+    "issues": [],
+    "images": [],
+    "title": "P19｜交給 AI 的分寸",
+    "fonts": {
+      "notoSans": true
+    }
+  },
+  "28b-why-coding-agent": {
+    "issues": [],
+    "images": [],
+    "title": "P20｜為什麼要學 Coding Agent？",
+    "fonts": {
+      "notoSans": true
+    }
+  },
+  "d3-coding-agent-tools": {
+    "issues": [],
+    "images": [],
+    "title": "P21｜三款主流 Coding Agent 怎麼選？",
+    "fonts": {
+      "notoSans": true
+    }
+  },
+  "d3-model-selection": {
+    "issues": [],
+    "images": [],
+    "title": "P22｜模型與 Effort，初學者怎麼選？",
+    "fonts": {
+      "notoSans": true
+    }
+  },
+  "d3-ai-costs": {
+    "issues": [],
+    "images": [],
+    "title": "P23｜AI 要花多少錢？訂閱與 API",
+    "fonts": {
+      "notoSans": true
+    }
+  },
+  "27-task-website": {
+    "issues": [],
+    "images": [],
+    "title": "P24｜天天用 AI， 你真的會用嗎？",
+    "fonts": {
+      "notoSans": true
+    }
+  },
+  "d3-website-task": {
+    "issues": [],
+    "images": [],
+    "title": "P25｜巷口烘豆所",
+    "fonts": {
+      "notoSans": true
+    }
+  },
+  "d3-website-github": {
+    "issues": [],
+    "images": [],
+    "title": "P26｜網站實作從 GitHub 開始",
+    "fonts": {
+      "notoSans": true
+    }
+  },
+  "29-round-1": {
+    "issues": [],
+    "images": [],
+    "title": "P27｜第一輪：一句話做網站",
+    "fonts": {
+      "notoSans": true
+    }
+  },
+  "27b-five-layers": {
+    "issues": [],
+    "images": [],
+    "title": "P28｜網站建置的工作流程",
+    "fonts": {
+      "notoSans": true
+    }
+  },
+  "28-think-first": {
+    "issues": [],
+    "images": [],
+    "title": "P29｜動手前的四個問題",
+    "fonts": {
+      "notoSans": true
+    }
+  },
+  "30-round-2": {
+    "issues": [],
+    "images": [],
+    "title": "P30｜第二輪：與 AI 討論需求",
+    "fonts": {
+      "notoSans": true
+    }
+  },
+  "31-borrow-taste": {
+    "issues": [],
+    "images": [],
+    "title": "P31｜網站設計的靈感素材庫",
+    "fonts": {
+      "notoSans": true
+    }
+  },
+  "32-round-3": {
+    "issues": [],
+    "images": [],
+    "title": "P32｜第三輪：從風格到畫面",
+    "fonts": {
+      "notoSans": true
+    }
+  },
+  "32b-build": {
+    "issues": [],
+    "images": [],
+    "title": "P33｜從設計稿到網站",
+    "fonts": {
+      "notoSans": true
+    }
+  },
+  "33-reveal-q1": {
+    "issues": [],
+    "images": [],
+    "title": "P34｜同一個 AI，兩種成果",
+    "fonts": {
+      "notoSans": true
+    }
+  },
+  "35-review": {
+    "issues": [],
+    "images": [],
+    "title": "P35｜網站驗收與退件",
+    "fonts": {
+      "notoSans": true
+    }
+  },
+  "36-three-checks": {
+    "issues": [],
+    "images": [],
+    "title": "P36｜上線前的三道檢查",
+    "fonts": {
+      "notoSans": true
+    }
+  },
+  "37-deploy": {
+    "issues": [],
+    "images": [],
+    "title": "P37｜你的第一個網站",
+    "fonts": {
+      "notoSans": true
+    }
+  },
+  "38-save-lesson": {
+    "issues": [],
+    "images": [],
+    "title": "P38｜我的第一份 Skill",
+    "fonts": {
+      "notoSans": true
+    }
+  },
+  "39-lunch": {
+    "issues": [],
+    "images": [],
+    "title": "P39｜午餐時間",
+    "fonts": {
+      "notoSans": true
+    }
+  },
+  "40-q2": {
+    "issues": [],
+    "images": [],
+    "title": "P40｜AI 都會做了， 人還要會什麼？",
+    "fonts": {
+      "notoSans": true
+    }
+  },
+  "d3-video-examples": {
+    "issues": [],
+    "images": [],
+    "title": "P41｜AI 剪出的短影片，可以做到什麼？",
+    "fonts": {
+      "notoSans": true
+    }
+  },
+  "d3-video-why": {
+    "issues": [],
+    "images": [],
+    "title": "P42｜為什麼要學 AI 剪輯？",
+    "fonts": {
+      "notoSans": true
+    }
+  },
+  "d3-video-elements": {
+    "issues": [],
+    "images": [],
+    "title": "P43｜一部好影片的要素",
+    "fonts": {
+      "notoSans": true
+    }
+  },
+  "43-choose-80": {
+    "issues": [],
+    "images": [],
+    "title": "P44｜把好影片拆成製作流程",
+    "fonts": {
+      "notoSans": true
+    }
+  },
+  "43b-flow": {
+    "issues": [],
+    "images": [],
+    "title": "P45｜把流程交給 AI，再沉澱成 Skill",
+    "fonts": {
+      "notoSans": true
+    }
+  },
+  "42-task-video": {
+    "issues": [],
+    "images": [],
+    "title": "P46｜今天的示範：長訪談變成 Short",
+    "fonts": {
+      "notoSans": true
+    }
+  },
+  "41-license": {
+    "issues": [],
+    "images": [],
+    "title": "P47｜剪輯者的責任",
+    "fonts": {
+      "notoSans": true
+    }
+  },
+  "42b-setup": {
+    "issues": [],
+    "images": [],
+    "title": "P48｜步驟 1｜工具與素材準備",
+    "fonts": {
+      "notoSans": true
+    }
+  },
+  "44-read-video": {
+    "issues": [],
+    "images": [],
+    "title": "P49｜步驟 2–3｜從內容地圖找到素材",
+    "fonts": {
+      "notoSans": true
+    }
+  },
+  "45-choose": {
+    "issues": [],
+    "images": [],
+    "title": "P50｜步驟 4｜先決定觀點，再寫稿",
+    "fonts": {
+      "notoSans": true
+    }
+  },
+  "46-break": {
+    "issues": [],
+    "images": [],
+    "title": "P51｜休息 10 分鐘",
+    "fonts": {
+      "notoSans": true
+    }
+  },
+  "48-cut": {
+    "issues": [],
+    "images": [],
+    "title": "P52｜步驟 5｜從文稿到剪輯清單",
+    "fonts": {
+      "notoSans": true
+    }
+  },
+  "d3-video-subtitles": {
+    "issues": [],
+    "images": [],
+    "title": "P53｜步驟 5｜從剪輯到成品",
+    "fonts": {
+      "notoSans": true
+    }
+  },
+  "49-swap-lesson": {
+    "issues": [],
+    "images": [],
+    "title": "P54｜步驟 6｜影片驗收與退件",
+    "fonts": {
+      "notoSans": true
+    }
+  },
+  "49b-save-skill": {
+    "issues": [],
+    "images": [],
+    "title": "P55｜步驟 7｜把踩過的坑寫成 Skill",
+    "fonts": {
+      "notoSans": true
+    }
+  },
+  "50-reveal-q2": {
+    "issues": [],
+    "images": [],
+    "title": "P56｜剪接交給 AI， 判斷留給你。",
+    "fonts": {
+      "notoSans": true
+    }
+  },
+  "51-q3": {
+    "issues": [],
+    "images": [],
+    "title": "P57｜工具一直換， 今天學的會不會過期？",
+    "fonts": {
+      "notoSans": true
+    }
+  },
+  "52-lesson": {
+    "issues": [],
+    "images": [],
+    "title": "P58｜Skill 是你的工作方法",
+    "fonts": {
+      "notoSans": true
+    }
+  },
+  "34b-what-is-skill": {
+    "issues": [],
+    "images": [],
+    "title": "P59｜一份好 Skill 的組成",
+    "fonts": {
+      "notoSans": true
+    }
+  },
+  "53-skill-trust": {
+    "issues": [],
+    "images": [],
+    "title": "P60｜如何選用別人的 Skill",
+    "fonts": {
+      "notoSans": true
+    }
+  },
+  "54-reveal-q3": {
+    "issues": [],
+    "images": [],
+    "title": "P61｜會過期的是工具， 不會過期的是你。",
+    "fonts": {
+      "notoSans": true
+    }
+  },
+  "60-q4": {
+    "issues": [],
+    "images": [],
+    "title": "P62｜你要讓 AI 放大什麼？",
+    "fonts": {
+      "notoSans": true
+    }
+  },
+  "58-showcase": {
+    "issues": [],
+    "images": [],
+    "title": "P63｜每件作品裡都有你自己的選擇",
+    "fonts": {
+      "notoSans": true
+    }
+  },
+  "59-four-answers": {
+    "issues": [],
+    "images": [],
+    "title": "P64｜今天三個問題的答案",
+    "fonts": {
+      "notoSans": true
+    }
+  },
+  "61-next": {
+    "issues": [],
+    "images": [],
+    "title": "P65｜你的下一個作品",
+    "fonts": {
+      "notoSans": true
+    }
+  },
+  "d3-resources": {
+    "issues": [],
+    "images": [],
+    "title": "P66｜課後學習資源",
+    "fonts": {
+      "notoSans": true
+    }
+  },
+  "d3-portal-submission": {
+    "issues": [],
+    "images": [],
+    "title": "P67｜上傳作品與留下課程心得",
+    "fonts": {
+      "notoSans": true
+    }
+  },
+  "d3-product-gifts": {
+    "issues": [],
+    "images": [],
+    "title": "P68｜產品小禮物：兩套實作 Skill",
+    "fonts": {
+      "notoSans": true
+    }
+  },
+  "d3-gift-qa": {
+    "issues": [],
+    "images": [],
+    "title": "P69｜領取小禮物與交流合作",
+    "fonts": {
+      "notoSans": true
+    }
+  },
+  "90-appendix": {
+    "issues": [],
+    "images": [],
+    "title": "A01｜延伸閱讀與參考資料",
+    "fonts": {
+      "notoSans": true
+    }
+  },
+  "d3-apx-hiring": {
+    "issues": [],
+    "images": [],
+    "title": "A02｜Anthropic 新人招募變化",
+    "fonts": {
+      "notoSans": true
+    }
+  },
+  "04-data-canaries": {
+    "issues": [],
+    "images": [],
+    "title": "A03｜AI 暴露程度與青年就業",
+    "fonts": {
+      "notoSans": true
+    }
+  },
+  "06b-data-occupations": {
+    "issues": [],
+    "images": [],
+    "title": "A04｜同職業的年齡差異",
+    "fonts": {
+      "notoSans": true
+    }
+  },
+  "d3-apx-complement": {
+    "issues": [],
+    "images": [],
+    "title": "A05｜AI 的替代與互補效果",
+    "fonts": {
+      "notoSans": true
+    }
+  },
+  "06c-industry-demands": {
+    "issues": [],
+    "images": [],
+    "title": "A06｜業界的 AI 能力要求",
+    "fonts": {
+      "notoSans": true
+    }
+  },
+  "09-data-top-and-leveling": {
+    "issues": [],
+    "images": [],
+    "title": "A07｜頂尖工作者的產出差距",
+    "fonts": {
+      "notoSans": true
+    }
+  },
+  "13-data-taiwan-major": {
+    "issues": [],
+    "images": [],
+    "title": "A08｜台灣科系與 AI 職缺",
+    "fonts": {
+      "notoSans": true
+    }
+  },
+  "15-eight-fields": {
+    "issues": [],
+    "images": [],
+    "title": "A09｜各專業領域的 AI 應用",
+    "fonts": {
+      "notoSans": true
+    }
+  },
+  "16c-five-years": {
+    "issues": [],
+    "images": [],
+    "title": "A10｜AI 能力演進",
+    "fonts": {
+      "notoSans": true
+    }
+  },
+  "d3-apx-ai-knowledge": {
+    "issues": [],
+    "images": [],
+    "title": "A11｜AI 的知識與能力邊界",
+    "fonts": {
+      "notoSans": true
+    }
+  },
+  "d3-apx-learning": {
+    "issues": [],
+    "images": [],
+    "title": "A12｜AI 輔助與學習成效研究",
+    "fonts": {
+      "notoSans": true
+    }
+  },
+  "17b-how-to-use-well": {
+    "issues": [],
+    "images": [],
+    "title": "A13｜多輪對話與任務成效",
+    "fonts": {
+      "notoSans": true
+    }
+  },
+  "19-data-jagged-frontier": {
+    "issues": [],
+    "images": [],
+    "title": "A14｜AI 的能力邊界",
+    "fonts": {
+      "notoSans": true
+    }
+  },
+  "20-data-feel-vs-real": {
+    "issues": [],
+    "images": [],
+    "title": "A15｜體感效率與實際效率",
+    "fonts": {
+      "notoSans": true
+    }
+  },
+  "22-literacy-nine": {
+    "issues": [],
+    "images": [],
+    "title": "A16｜AI 素養的九件事",
+    "fonts": {
+      "notoSans": true
+    }
+  },
+  "23-data-think-first": {
+    "issues": [],
+    "images": [],
+    "title": "A17｜動手前的討論",
+    "fonts": {
+      "notoSans": true
+    }
+  },
+  "26-one-plus-ai": {
+    "issues": [],
+    "images": [],
+    "title": "A18｜個人與 AI 的協作",
+    "fonts": {
+      "notoSans": true
+    }
+  },
+  "28c-tools-converge": {
+    "issues": [],
+    "images": [],
+    "title": "A19｜AI 工具與 Agent 比較",
+    "fonts": {
+      "notoSans": true
+    }
+  },
+  "34-stop-checking": {
+    "issues": [],
+    "images": [],
+    "title": "A20｜AI 成品與內容查核",
+    "fonts": {
+      "notoSans": true
+    }
+  },
+  "d3-apx-atlas": {
+    "issues": [],
+    "images": [],
+    "title": "A21｜Atlas 網站製作流程",
+    "fonts": {
+      "notoSans": true
+    }
+  },
+  "d3-apx-video-license": {
+    "issues": [],
+    "images": [],
+    "title": "A22｜影片素材與授權",
+    "fonts": {
+      "notoSans": true
+    }
+  },
+  "d3-apx-video-technical": {
+    "issues": [],
+    "images": [],
+    "title": "A23｜影片剪輯技術細節",
+    "fonts": {
+      "notoSans": true
+    }
+  },
+  "d3-apx-skill": {
+    "issues": [],
+    "images": [],
+    "title": "A24｜Skill 撰寫與安裝指南",
+    "fonts": {
+      "notoSans": true
+    }
+  }
 }

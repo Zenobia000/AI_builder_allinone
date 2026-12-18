@@ -1,71 +1,12 @@
 <!DOCTYPE html>
-<html lang="zh-Hant">
-<head>
-<meta charset="UTF-8">
-<title>P14｜主修的價值：科系名字不重要，深度很重要</title>
-<link rel="preconnect" href="https://fonts.googleapis.com">
-<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Noto+Sans+TC:wght@400;500;700;900&family=Noto+Serif+TC:wght@700;900&family=JetBrains+Mono:wght@400;700&display=swap" rel="stylesheet">
-<link rel="stylesheet" href="../shared/tokens.css">
-<style>
-
-.two { display: grid; grid-template-columns: 1fr 1.25fr; column-gap: 96px; margin-top: 24px; }
-.two > div { border-top: 6px solid var(--ink); padding-top: 24px; }
-.person { display:flex; align-items:center; gap:24px; }
-.pt { height:120px; width:auto; transform:rotate(-4deg); filter: drop-shadow(0 6px 10px rgba(0,0,0,.18)); }
-.pt.tilt-r { transform:rotate(3deg); }
-.two .tag { font-size: 24px; font-weight: 500; color: var(--ink-2); line-height:1.35; }
-.two .tag b { display:block; font-size: 36px; font-weight: 900; color: var(--ink); }
-.two .qt { font-family: var(--serif); font-size: 40px; font-weight: 900; line-height: 1.4; margin-top: 20px; }
-.two .who { font-size: 22px; color: var(--ink-2); margin-top: 16px; display: flex; gap: 12px; align-items: center; }
-.r-flex { display: grid; grid-template-columns: 1fr 300px; column-gap: 40px; align-items: center; }
-.donut-lab { white-space: nowrap; font-size: 20px; color: var(--ink-2); text-align: center; margin-top: 8px; }
-.tw-data { margin-top: 24px; display:grid; grid-template-columns: 1fr 1fr 1.1fr; align-items:center; column-gap:40px; background:#fff; border-radius:12px; padding:18px 28px; }
-.tw-data p { margin:0; font-size:26px; font-weight:700; line-height:1.35; }
-.tw-data b { font-size:44px; font-weight:900; color:var(--signal); margin-right:10px; }
-.tw-data small { display:block; font-size:19px; font-weight:400; color:var(--ink-2); }
-.tw-data .punch { font-size:34px; font-weight:900; border-left:3px solid var(--ink); padding-left:28px; }
-.tw-data .punch small { font-size:22px; font-weight:500; color:var(--ink-2); }
-.bottom-q { margin-top: 20px; font-size: 40px; font-weight: 900; border-top: 2px solid var(--ink); padding-top: 24px; }
-.bottom-q span { font-size: 24px; font-weight: 500; color: var(--ink-2); margin-left: 16px; }
-
-</style>
+<html lang="zh-Hant"><head>
+<meta charset="UTF-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>P10｜主修科系的價值</title>
+<link rel="stylesheet" href="../shared/direction3.css">
 </head>
-<!-- notes: （5 分鐘。原 P12 問句＋P13 數據併入本頁；P13 原頁在附錄。）先問：「我讀的科系，在 AI 時代還有位置嗎？」下方白條是台灣的數字：104 說歡迎新鮮人的 AI 職缺 62% 不限科系——門是開的；1111 說只有 11% 覺得學校教的夠用——準備不夠。這兩句我一定並排講，否則台下會聽成「專業沒用」。左邊黃仁勳：學什麼專業，不再是決定性的。右邊簡立峰：80% 是專業領域知識，20% 才是 AI 工具。我的看法是兩句都對：門票不看科系名字，能走多遠卻看深度。圓環是簡立峰講的比例，不是研究數據，我口頭講清楚。最後一句是我的話：別讓科系的名字綁住你——我讀電機系，也一路跨了行。可以呼應前面那句：你懂得越深，AI 才能陪你走得越深。接著我說：「門是開的。那換個問題：你天天用 AI，業界為什麼說你不會用？」（八個領域的細節在附錄 P15，被問到再翻。）104 人力銀行 2026-04-07；1111 人力銀行 2026-06-12（網路問卷，誤差 ±2.99%）。出處：數位時代 2026-05-27（bnext.com.tw/article/91060）；數位時代 MEET Taipei 報導，2026-11-19。（觀點受呂冠緯 2026 臺大演講啟發，口頭可提及） -->
-<body data-density="D2" data-layer="道">
-  <header class="band"><div class="seg"><b>B</b>不同領域如何自居</div><div class="quest">我讀的科系，在 AI 時代還有位置嗎？</div><div class="map"><span>A</span><span class="on">B</span><span>C</span><span>D</span><span>E</span><span>F</span><span>G</span></div></header>
-  <main class="frame">
-    <h1 class="h small">主修科系的價值<span class="sub">科系名字不是門票，專業深度決定能走多遠</span></h1>
-    <div class="two">
-      <div>
-        <div class="person"><img class="pt" src="../assets/sticker-jensen-huang.png" alt="黃仁勳"><p class="tag"><b>黃仁勳</b>NVIDIA 創辦人暨執行長</p></div>
-        <p class="qt">「我認為未來學什麼專業都不再是決定性的。」</p>
-        <p class="who">黃仁勳，CNA 專訪，2026 <span class="q-tag">訪談</span></p>
-      </div>
-      <div>
-        <div class="person"><img class="pt tilt-r" src="../assets/sticker-chien-lee-feng.png" alt="簡立峰"><p class="tag"><b>簡立峰</b>前 Google 台灣董事總經理</p></div>
-        <div class="r-flex">
-          <div><p class="qt">「80％是專業領域知識，20％才是AI工具的運用能力」</p>
-            <p class="who">簡立峰，數位時代，2026 <span class="q-tag">原文</span></p></div>
-          <figure>
-            <svg viewBox="0 0 300 290" width="300" height="290" role="img" aria-label="簡立峰的比例：80% 專業領域知識，20% AI 工具">
-              <circle cx="170" cy="150" r="100" fill="none" stroke="var(--c-base)" stroke-width="44"/>
-              <circle cx="170" cy="150" r="100" fill="none" stroke="var(--ink)" stroke-width="44" stroke-dasharray="502.65 628.32" transform="rotate(-90 170 150)"/>
-              <text x="170" y="142" text-anchor="middle" style="font-size:44px;font-weight:900">80</text>
-              <text x="170" y="178" text-anchor="middle" style="font-size:20px;fill:var(--ink-2)">專業領域</text>
-              <text x="40" y="36" text-anchor="middle" style="font-size:22px;font-weight:700;fill:var(--ink-2)">20 工具</text>
-            </svg>
-            
-          </figure>
-        </div>
-      </div>
-    </div>
-    <div class="tw-data">
-      <p><b>62%</b>歡迎新鮮人的 AI 職缺不限科系<small>104 人力銀行，2026 年第一季，6.7 萬個職缺</small></p>
-      <p><b>11%</b>認為學校教的 AI 能力完全夠用<small>1111 人力銀行 × 資策會，2026-06，1,039 人</small></p>
-      <p class="punch">別讓科系的名字，綁住你。<small>我自己，也不是資工系。</small></p>
-    </div>
-  </main>
-  <p class="src-foot">來源：104 人力銀行、1111 × 資策會，2026｜黃仁勳 CNA 專訪、簡立峰 數位時代，2026｜照片：Anderseidesvik／Wikimedia Commons（CC BY 4.0）、中華民國總統府（CC BY 3.0）</p>
-</body>
-</html>
+<!-- notes: 以兩位產業人士的觀點引導學生思考，完整原話與數據在附錄。 -->
+<body class="">
+<header><div class="chapter">開場｜AI 時代的核心能力</div><img class="logo" src="../assets/direction3/wordmark.png" alt="Sunny Data Science"></header>
+<main><div class="heading"><h1>主修科系的價值</h1><p>不同領域的知識，能讓你提出更好的問題</p></div><div class="content"><div class="split "><div><p class="statement">你的科系<br>就是你的<em>視角</em></p><p class="detail">工程、商管、文史、設計，各自都有能用 AI 放大的專業。</p></div><div class="grid two"><div class="card"><img src="../assets/sticker-jensen-huang.png" alt="黃仁勳" style="height:200px;object-fit:contain"><h2>跨領域</h2><p>專業與持續學習</p></div><div class="card"><img src="../assets/sticker-chien-lee-feng.png" alt="簡立峰" style="height:200px;object-fit:contain"><h2>領域深度</h2><p>理解自己正在做的事</p></div></div></div></div></main>
+<footer><div class="source">來源：104 人力銀行、1111 × 資策會，2026｜黃仁勳 CNA 專訪、簡立峰 數位時代，2026｜照片：Anderseidesvik／Wikimedia Commons（CC BY 4.0）、中華民國總統府（CC BY 3.0）</div><div class="meta">sunnydatascience.com　P10</div></footer>
+</body></html>

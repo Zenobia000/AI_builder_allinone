@@ -1,95 +1,12 @@
 <!DOCTYPE html>
-<html lang="zh-Hant">
-<head>
-<meta charset="UTF-8">
-<title>P16b｜AI 的知識來源與邊界</title>
-<link rel="preconnect" href="https://fonts.googleapis.com">
-<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Noto+Sans+TC:wght@400;500;700;900&family=Noto+Serif+TC:wght@700;900&family=JetBrains+Mono:wght@400;700&display=swap" rel="stylesheet">
-<link rel="stylesheet" href="../shared/tokens.css">
-<style>
-.bv-top { display:grid; grid-template-columns: 290px 1fr; column-gap:64px; align-items:center; margin-top:28px; }
-.bv-top svg { display:block; width:290px; height:auto; }
-.bv-top .premise { font-family:var(--serif); font-size:60px; font-weight:900; line-height:1.3; }
-.bv-top .sub { font-size:30px; color:var(--ink-2); margin-top:16px; line-height:1.45; }
-.bv-cards { display:grid; grid-template-columns: repeat(3, 1fr); column-gap:32px; margin-top:40px; }
-.bv-cards .cd { background:#fff; border:2px solid var(--rule); border-radius:14px; padding:22px 30px 22px; display:flex; flex-direction:column; }
-.bv-cards .lim { font-size:46px; font-weight:900; line-height:1.1; }
-.bv-cards .why { font-size:25px; color:var(--ink-2); line-height:1.45; margin-top:8px; }
-.bv-cards .fix { border-top:2px solid var(--ink); margin-top:14px; padding-top:12px; font-size:34px; font-weight:900; line-height:1.3; }
-.bv-cards .fix i { font-style:normal; color:var(--shu); margin-right:8px; }
-.bv-cards .fix small { display:block; font-size:25px; font-weight:500; color:var(--ink); margin-top:6px; line-height:1.4; }
-.bv-cards .use { margin-top:auto; padding-top:12px; font-size:24px; color:var(--ink-2); line-height:1.4; }
-.bv-cards .use b { color:var(--ink); font-weight:700; margin-right:8px; }
-.bv-cards .src { font-size:22px; font-weight:700; color:var(--ink-2); letter-spacing:.04em; }
-.bv-cards .cd.no { background:transparent; border-style:dashed; }
-.bv-cards .cd.no .lim { color:var(--signal); }
-.bv-end span { display:block; font-size:30px; color:var(--shu); margin-top:8px; }
-.bv-end { margin-top:44px; font-size:42px; font-weight:900; line-height:1.3; }
-</style>
+<html lang="zh-Hant"><head>
+<meta charset="UTF-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>P14｜AI 的知識來源</title>
+<link rel="stylesheet" href="../shared/direction3.css">
 </head>
-<!-- notes: （3 分鐘。三頁原理的第一頁：知識從哪來、為什麼要 prompt。）「先別急著學怎麼用，我們先搞懂它怎麼運作。原理懂了，你自然知道怎麼跟它互動。」想像一顆很聰明的大腦泡在玻璃缸裡：它讀過非常大量的公開文字——書、網頁、程式碼——從裡面學會語言和常識。但讀書這件事有截止日，模型訓練完就不再自己讀新東西；它也只收得到文字，你傳的截圖、檔案，最後都變成它讀得到的內容。所以它的知識只有兩個來源：訓練時讀過的，和你這次給它的。它不知道的，是第三格：你的店、你的客人、你心裡覺得「好」的標準、今天剛發生的事。（有些 AI 會上網查，但查什麼、信哪個來源，還是要你指定和檢查。）這就是為什麼要寫 prompt：prompt 不是咒語，是把它缺的那一格補給它。今天第一個動作「拆解」，就是動手前先想清楚：它缺什麼，我要補什麼。Karpathy 2025 年在 YC 的演講把大型語言模型形容成 "people spirits"，大意是對人的模擬（Latent Space 筆記轉述，口頭說「他大意是說」）。我的結論：你不是在查資料，是在交辦工作給一個不完美的同事。接著我說：「它拿到你的資料之後，是怎麼產生回答的？答案是：文字接龍。」 -->
-<body data-density="D3" data-layer="術">
-  <header class="band"><div class="seg"><b>C</b>放大倍率從哪來</div><div class="quest">Q1　天天用 AI，為什麼業界說你不會用？</div><div class="map"><span>A</span><span>B</span><span class="on">C</span><span>D</span><span>E</span><span>F</span><span>G</span></div></header>
-  <main class="frame">
-    <h1 class="h small">AI 的知識來源與邊界<span class="sub">模型只讀過訓練資料，不知道你的店、你的客人與今天的事</span></h1>
-    <div class="bv-top">
-      <svg viewBox="0 0 340 250" role="img" aria-label="線條插畫：玻璃缸裡泡著一顆大腦，缸外只有一張寫著文字的紙條能傳進去">
-        <defs><clipPath id="jar"><rect x="22" y="44" width="180" height="194" rx="28"/></clipPath></defs>
-        <!-- 液體 -->
-        <path clip-path="url(#jar)" d="M14 96 q22 -10 44 0 t44 0 t44 0 t44 0 t44 0 V250 H14 Z" fill="var(--shu)" opacity=".10"/>
-        <path clip-path="url(#jar)" d="M14 96 q22 -10 44 0 t44 0 t44 0 t44 0 t44 0" fill="none" stroke="var(--shu)" stroke-width="2.5" opacity=".7"/>
-        <!-- 缸 -->
-        <rect x="22" y="44" width="180" height="194" rx="28" fill="none" stroke="var(--ink)" stroke-width="3.5"/>
-        <rect x="12" y="26" width="200" height="20" rx="5" fill="none" stroke="var(--ink)" stroke-width="3.5"/>
-        <path d="M44 70 v40" stroke="var(--ink-2)" stroke-width="3" stroke-linecap="round" opacity=".45"/>
-        <!-- 大腦 -->
-        <g fill="none" stroke="var(--ink)" stroke-width="3.5" stroke-linecap="round" stroke-linejoin="round">
-          <path d="M80 190 c-22 -2 -30 -26 -18 -40 c-10 -18 4 -38 24 -36 c6 -16 30 -20 40 -8 c12 -12 36 -8 40 8 c20 -2 32 18 22 36 c12 14 4 38 -18 40 c-6 14 -28 16 -38 6 c-12 10 -34 8 -40 -6 z"/>
-          <path d="M112 112 c-2 30 4 56 0 84"/>
-          <path d="M70 152 c14 -4 22 4 26 -8"/>
-          <path d="M86 124 c4 10 14 12 20 8"/>
-          <path d="M150 128 c-6 10 -2 20 10 20"/>
-          <path d="M176 170 c-12 -2 -20 6 -30 0"/>
-          <path d="M92 182 c6 -8 14 -8 18 -2"/>
-        </g>
-        <!-- 氣泡 -->
-        <g fill="none" stroke="var(--shu)" stroke-width="2.5">
-          <circle cx="58" cy="214" r="5"/><circle cx="182" cy="210" r="4"/><circle cx="170" cy="118" r="3.5"/>
-        </g>
-        <!-- 唯一的輸入：文字 -->
-        <path d="M224 150 H262" stroke="var(--ink)" stroke-width="3" stroke-dasharray="6 6"/>
-        <path d="M210 150 l14 -9 v18 z" fill="var(--ink)"/>
-        <rect x="262" y="104" width="68" height="92" rx="6" fill="#fff" stroke="var(--ink)" stroke-width="3"/>
-        <text x="296" y="138" text-anchor="middle" style="font-size:24px;font-weight:900;fill:var(--ink)">文字</text>
-        <path d="M274 156 h44 M274 170 h44 M274 184 h28" stroke="var(--ink-2)" stroke-width="3" stroke-linecap="round"/>
-      </svg>
-      <div>
-        <p class="premise">你沒寫給它的，它就不知道。</p>
-        <p class="sub">它讀過大量公開的書和網頁，學會了語言和常識；但讀書有截止日，你傳的截圖和檔案，最後也都變成它讀得到的文字。</p>
-      </div>
-    </div>
-    <div class="bv-cards">
-      <div class="cd">
-        <p class="src">來源 ①</p>
-        <p class="lim">訓練資料</p>
-        <p class="why">大量公開的書、網頁、程式碼，讀到某個截止日為止。</p>
-        <p class="use"><b>所以它</b>很會寫、懂常識，但不知道最新的事</p>
-      </div>
-      <div class="cd">
-        <p class="src">來源 ②</p>
-        <p class="lim">你這次給的</p>
-        <p class="why">你的提問、背景、檔案、截圖、範例。</p>
-        <p class="use"><b>這就是</b>Prompt：把它缺的資訊交給它</p>
-      </div>
-      <div class="cd no">
-        <p class="src">它不知道</p>
-        <p class="lim">你的情境</p>
-        <p class="why">你的店、你的客人、你心裡的「好」，還有今天的事。</p>
-        <p class="use"><b>沒寫，它就</b>用一般答案補上</p>
-      </div>
-    </div>
-    <p class="bv-end">Prompt 不是咒語，是補上它缺的那一格。<span>→ 拆解：先想清楚要補什麼</span></p>
-  </main>
-</body>
-</html>
+<!-- notes: 模型知識、對話上下文與工具能力是不同來源；工具權限取決於所用模型與環境。 -->
+<body class="">
+<header><div class="chapter">開場｜AI 時代的核心能力</div><img class="logo" src="../assets/direction3/wordmark.png" alt="Sunny Data Science"></header>
+<main><div class="heading"><h1>AI 的知識來源</h1><p>你的任務背景，需要透過對話、檔案或工具提供給 AI</p></div><div class="content"><div class="grid "><article class="card"><span class="label">01</span><h2>模型</h2><p>學習過的知識與規律</p></article><article class="card"><span class="label">02</span><h2>上下文</h2><p>這次提供的需求、資料與指示</p></article><article class="card"><span class="label">03</span><h2>工具</h2><p>查找資訊、讀取檔案與執行任務</p></article></div><p class="highlight">先把任務交代清楚。</p></div></main>
+<footer><div class="source">桑尼資料科學，把科技講簡單</div><div class="meta">sunnydatascience.com　P14</div></footer>
+</body></html>

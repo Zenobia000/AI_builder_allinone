@@ -1,44 +1,12 @@
 <!DOCTYPE html>
-<html lang="zh-Hant">
-<head>
-<meta charset="UTF-8">
-<title>P42｜專案二：訪談短影片：把 Bengio 的 30 分鐘訪談，剪成 1～2 分鐘中文字幕短影片</title>
-<link rel="preconnect" href="https://fonts.googleapis.com">
-<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Noto+Sans+TC:wght@400;500;700;900&family=Noto+Serif+TC:wght@700;900&family=JetBrains+Mono:wght@400;700&display=swap" rel="stylesheet">
-<link rel="stylesheet" href="../shared/tokens.css">
-<style>
-.band { z-index:2; }
-.tc { display:grid; grid-template-columns:150px 1fr; align-items:baseline; border-top:2px solid var(--ink); padding:16px 0; }
-.tc span { font-size:24px; font-weight:700; color:var(--ink-2); }
-.tc b { font-size:32px; font-weight:900; line-height:1.4; }
-.tc small { display:block; font-size:26px; font-weight:500; line-height:1.5; color:var(--ink-2); margin-top:4px; }
-.tc a { color:var(--ink); text-decoration:underline; text-underline-offset:4px; }
-.ba { display:flex; align-items:center; gap:24px; }
-.ba figure { display:grid; gap:10px; }
-.ba img { display:block; border:1px solid var(--ink-2); }
-.ba figcaption { font-size:22px; font-weight:700; color:var(--ink-2); }
-.ba i { font-style:normal; font-size:48px; font-weight:900; color:var(--ink-2); }
-</style>
+<html lang="zh-Hant"><head>
+<meta charset="UTF-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>P46｜今天的示範：長訪談變成 Short</title>
+<link rel="stylesheet" href="../shared/direction3.css">
 </head>
-<!-- notes: （桌上發 A5 紙卡。）我為什麼挑 Bengio？他是圖靈獎得主，這段是他親口解釋 AI 怎麼向大腦學習、機器會不會有意識，都是大家真的好奇的問題，授權也乾淨。左邊是原片，右邊是你今天要做出來的樣子：直式、中文字幕，Bengio 完整放在中間。這張是我課前用同一支影片實際剪出來的。交付兩樣：一支影片，和一份做法筆記。完成標準四個，最後驗收就照這四個來。影片和字幕的連結都在這裡，也在課程寶典，等一下請 AI 幫你下載，不用自己點。下一頁看今天的流程。（做法筆記就是之前說的 lesson。） -->
-<body data-density="D3" data-layer="法">
-  <header class="band"><div class="seg"><b>E</b>專案二：剪短影片</div><div class="quest">Q2　AI 都會做了，人還要會什麼？</div><div class="map"><span>A</span><span>B</span><span>C</span><span>D</span><span class="on">E</span><span>F</span><span>G</span></div></header>
-  <main class="frame">
-    <h1 class="h small" style="margin-top:48px">專案二：訪談短影片<span class="sub">把 Bengio 的 30 分鐘訪談，剪成 1～2 分鐘中文字幕短影片</span></h1>
-    <div style="display:grid;grid-template-columns:1fr auto;column-gap:56px;margin-top:40px;align-items:center">
-      <div>
-        <div class="tc"><span>素材</span><b>VPRO《The Mind of the Universe》<br>Yoshua Bengio: Extra footage 2<small>CC BY-SA 3.0 NL<br><a href="https://themindoftheuniverse.org/play?id=Yoshua_Bengio__ex3">官網影片頁</a>｜<a href="http://rdbg.tuxic.nl/mindoftheuniverse/Yoshua_Bengio/mp4/Yoshua_Bengio__ex3.mp4">影片下載</a>｜<a href="https://themindoftheuniverse.org/static/transcripts/Yoshua_Bengio/Yoshua_Bengio__ex3.srt">字幕下載</a></small></b></div>
-        <div class="tc"><span>交付</span><b>1～2 分鐘直式影片＋做法筆記</b></div>
-        <div class="tc"><span>完成標準</span><b>開頭引人注意 · 不扭曲原意<br>字幕看得懂 · 標註出處</b></div>
-      </div>
-      <div class="ba">
-        <figure><img src="../assets/bengio-source-frame.jpg" alt="原片畫面：Bengio 坐在研究室裡說話，橫式" style="width:560px"><figcaption>原片：橫式、英文</figcaption></figure>
-        <i>→</i>
-        <figure><img src="../assets/bengio-short-frame.jpg" alt="剪好的直式短片畫面：背景模糊，Bengio 在中間，下方有繁體中文字幕" style="width:300px"><figcaption>成品：直式、中文字幕</figcaption></figure>
-      </div>
-    </div>
-  </main>
-  <p class="src-foot">素材：Yoshua Bengio: Extra footage 2，VPRO – The Mind of the Universe，CC BY-SA 3.0 NL｜右圖為課前用同一支影片測試剪出的畫面</p>
-</body>
-</html>
+<!-- notes: 講師現在打開 VS Code / Claude Code 示範，學生跟著做。 -->
+<body class="">
+<header><div class="chapter">專案二｜從素材到觀點</div><img class="logo" src="../assets/direction3/wordmark.png" alt="Sunny Data Science"></header>
+<main><div class="heading"><h1>今天的示範：長訪談變成 Short</h1><p>把 Bengio 訪談剪成 1～2 分鐘直式中文字幕短片</p></div><div class="content"><div class="comparison"><figure class="figure "><img src="../assets/bengio-source-frame.jpg" alt="原始橫式訪談"><figcaption>原始橫式訪談</figcaption></figure><figure class="figure "><img src="../assets/bengio-short-frame.jpg" alt="課前測試：直式中文字幕短片"><figcaption>課前測試：直式中文字幕短片</figcaption></figure></div></div></main>
+<footer><div class="source">素材：Yoshua Bengio: Extra footage 2，VPRO – The Mind of the Universe，CC BY-SA 3.0 NL</div><div class="meta">sunnydatascience.com　P46</div></footer>
+</body></html>

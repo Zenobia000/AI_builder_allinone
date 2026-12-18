@@ -21,6 +21,7 @@
 import argparse
 import concurrent.futures as cf
 import json
+import os
 import pathlib
 import re
 import shutil
@@ -238,4 +239,8 @@ def main():
 
 
 if __name__ == "__main__":
-    main()
+    if os.name == "nt":
+        from render_playwright import main as render_with_playwright
+        render_with_playwright()
+    else:
+        main()

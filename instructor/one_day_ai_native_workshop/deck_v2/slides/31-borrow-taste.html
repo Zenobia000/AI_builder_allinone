@@ -1,30 +1,47 @@
 <!DOCTYPE html>
 <html lang="zh-Hant">
 <head>
-<meta charset="UTF-8">
-<title>P31｜專家的品味可以借，判斷不能借。</title>
-<link rel="preconnect" href="https://fonts.googleapis.com">
-<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Noto+Sans+TC:wght@400;500;700;900&family=Noto+Serif+TC:wght@700;900&family=JetBrains+Mono:wght@400;700&display=swap" rel="stylesheet">
-<link rel="stylesheet" href="../shared/tokens.css">
-<style>
-.band { z-index:2; }
-.lit { display:inline-block; font-size:20px; font-weight:700; padding:2px 10px; border:1.5px solid var(--shu); color:var(--shu); border-radius:3px; margin-right:8px; }
-
-</style>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <title>P31｜網站設計的靈感素材庫</title>
+  <link rel="stylesheet" href="../shared/direction3.css">
+  <style>
+    .gallery-content { gap: 18px; }
+    .gallery-pair { display: grid; grid-template-columns: 1fr 1fr; gap: 30px; align-items: start; }
+    .gallery-tile { display: flex; flex-direction: column; padding: 17px 17px 12px; gap: 12px; border: 1px solid var(--line); border-radius: 10px; background: var(--panel); }
+    .gallery-tile h2 { display: flex; justify-content: space-between; align-items: baseline; gap: 15px; font-size: 34px; line-height: 1.2; }
+    .gallery-tile h2 span { color: var(--silver); font-size: 25px; font-weight: 500; }
+    .gallery-tile img { width: 100%; height: 385px; display: block; object-fit: contain; object-position: center; background: #f6f6f6; border-radius: 7px; }
+    .resource-pair { display: grid; grid-template-columns: 1fr 1fr; gap: 30px; }
+    .resource-link { display: flex; align-items: baseline; justify-content: space-between; gap: 20px; padding: 17px 20px; border: 1px solid var(--line); border-radius: 9px; background: var(--panel); }
+    .resource-link strong { color: var(--teal); font-size: 32px; }
+    .resource-link span { color: var(--silver); font-size: 27px; }
+    .gallery-lesson { font-size: 33px; font-weight: 700; color: var(--teal); }
+  </style>
 </head>
-<!-- notes: 談長相之前，我先講為什麼要借。你不是設計師，但可以借設計師的品味：Atlas 有 57 張風格範本，每張都是一種做法；背後的做法說明書也把規則寫好了，例如避開人人都在用的字體和紫色漸層。但借來的是品味，不是判斷：借之前，你要說得出借它的什麼；借之後，你要判斷結果適不適合巷口烘豆所的客人。我問：「如果設計師的建議和你店裡的客人不合，你聽誰的？」接著我說：「好，打開 Atlas 的風格研究。」（https://github.com/anthropics/skills） -->
-<body data-density="D2" data-layer="術">
-  <header class="band"><div class="seg"><b>D</b>匠人時代：AI＋專案</div><div class="quest">Q1　天天用 AI，為什麼業界說你不會用？</div><div class="map"><span>A</span><span>B</span><span>C</span><span class="on">D</span><span>E</span><span>F</span><span>G</span></div></header>
-  <main class="frame quote-page">
-    <div style="display:grid;grid-template-columns:1fr 300px;column-gap:80px;align-items:center;margin-top:16px">
-      <div>
-        <p class="q-text md" style="margin-top:0">專家的品味可以借，<br><em>判斷不能借</em>。</p>
-        <p class="q-sub">做法說明書，是把專家的方法寫成 AI 讀得懂的文字。<br>借之前先問：它會做什麼？</p>
+<!-- notes: 概念講解。打開 Awwwards 或 Dribbble 的作品牆，指出同類網站有很多風格與互動設計可供參考。Pinterest 可以找色彩、情緒板與視覺風格；Canva 有可自訂的網站、作品集和簡報模板。像做簡報選模板一樣，在進 Atlas 定調前先找喜歡的風格或效果。讓學生挑一個參考，描述喜歡的版型、滾動、按鈕或過場效果，再交代給 AI。 -->
+<body>
+  <header><div class="chapter">專案一｜從想法到網站</div><img class="logo" src="../assets/direction3/wordmark.png" alt="Sunny Data Science"></header>
+  <main>
+    <div class="heading"><h1>網站設計的靈感素材庫</h1><p>就像做簡報有模板，做網站也能借鏡成熟的版型、風格與互動特效</p></div>
+    <div class="content gallery-content">
+      <div class="gallery-pair">
+        <a class="gallery-tile" href="https://www.awwwards.com/websites/">
+          <h2>Awwwards <span>獲獎網站、滾動與互動特效 ↗</span></h2>
+          <img src="../assets/direction3/gallery-awwwards.jpg" alt="Awwwards 多個獲獎網站的作品展示牆">
+        </a>
+        <a class="gallery-tile" href="https://dribbble.com/search/website%20design">
+          <h2>Dribbble <span>設計師作品、UI 與視覺風格 ↗</span></h2>
+          <img src="../assets/direction3/gallery-dribbble.jpg" alt="Dribbble 網頁設計作品牆，展示多種作品集版型">
+        </a>
       </div>
-      <svg viewBox="0 0 300 360" width="300" height="360" role="img" aria-label="說明書圖示"><rect x="20" y="10" width="240" height="320" rx="10" fill="var(--paper)" stroke="var(--ink)" stroke-width="6"/><text x="48" y="74" font-size="30" font-weight="900" fill="var(--ink)">做法說明書</text><line x1="48" y1="120" x2="230" y2="120" stroke="var(--ink-2)" stroke-width="8"/><line x1="48" y1="160" x2="210" y2="160" stroke="var(--c-base)" stroke-width="8"/><line x1="48" y1="200" x2="230" y2="200" stroke="var(--c-base)" stroke-width="8"/><line x1="48" y1="240" x2="180" y2="240" stroke="var(--c-base)" stroke-width="8"/><circle cx="240" cy="300" r="46" fill="var(--shu)"/><text x="240" y="314" text-anchor="middle" font-size="40" font-weight="900" fill="#fff">?</text></svg>
+      <div class="resource-pair">
+        <a class="resource-link" href="https://www.pinterest.com/search/pins/?q=website%20design%20inspiration"><strong>Pinterest ↗</strong><span>靈感圖、配色、情緒板</span></a>
+        <a class="resource-link" href="https://www.canva.com/website-builder/templates/"><strong>Canva ↗</strong><span>網站、作品集與簡報模板</span></a>
+      </div>
+      <p class="gallery-lesson">找一個喜歡的設計元素，告訴 AI 你想借鏡的效果。</p>
     </div>
   </main>
-  <p class="src-foot">例：Atlas 的 57 張風格範本，挑一張之前先寫下「借它的什麼」</p>
+  <footer><div class="source">作品牆畫面：<a href="https://www.awwwards.com/websites/">Awwwards</a>、<a href="https://dribbble.com/search/website%20design">Dribbble</a>｜點擊平台名稱或圖片開啟來源</div><div class="meta">sunnydatascience.com　P31</div></footer>
 </body>
 </html>

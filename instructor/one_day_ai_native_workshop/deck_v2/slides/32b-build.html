@@ -1,36 +1,12 @@
 <!DOCTYPE html>
-<html lang="zh-Hant">
-<head>
-<meta charset="UTF-8">
-<title>P32b｜照定稿建站：Claude Code 讀定稿與文案，在 site 做出網站</title>
-<link rel="preconnect" href="https://fonts.googleapis.com">
-<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Noto+Sans+TC:wght@400;500;700;900&family=Noto+Serif+TC:wght@700;900&family=JetBrains+Mono:wght@400;700&display=swap" rel="stylesheet">
-<link rel="stylesheet" href="../shared/tokens.css">
-<style>
-.band { z-index:2; }
-img.lg { height:1.1em; width:auto; vertical-align:-0.18em; margin-right:.25em; }
-.lit { display:inline-block; font-size:20px; font-weight:700; padding:2px 10px; border:1.5px solid var(--shu); color:var(--shu); border-radius:3px; margin-right:8px; }
-.why3 { display:grid; grid-template-columns:repeat(3,1fr); column-gap:var(--g); margin-top:40px; }
-.why3 > div { border-top:4px solid var(--ink); padding-top:16px; }
-.why3 .no { display:block; font-size:22px; font-weight:700; color:var(--shu); }
-.why3 b { display:block; font-size:40px; font-weight:900; margin-top:4px; }
-.why3 span { display:block; font-size:28px; color:var(--ink-2); margin-top:6px; line-height:1.5; }
-.url { font-family:var(--mono); font-size:26px; color:var(--ink-2); margin-top:28px; }
-</style>
+<html lang="zh-Hant"><head>
+<meta charset="UTF-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>P33｜從設計稿到網站</title>
+<link rel="stylesheet" href="../shared/direction3.css">
 </head>
 <!-- notes: 依 GitHub 專案手冊第 7 步，在 Atlas 專案成果下載開發交接包，解壓後請 Claude Code 或 Codex 照實作指令完成網站。 -->
-<body data-density="D3" data-layer="法">
-  <header class="band"><div class="seg"><b>D</b>匠人時代：AI＋專案</div><div class="quest">Q1　天天用 AI，為什麼業界說你不會用？</div><div class="map"><span>A</span><span>B</span><span>C</span><span class="on">D</span><span>E</span><span>F</span><span>G</span></div></header>
-  <main class="frame">
-    <h1 class="h small" style="margin-top:56px">照定稿建置網站<span class="sub">從 Atlas 下載開發交接包，請 Claude Code 或 Codex 實作</span></h1>
-    <div class="prompt" style="margin-top:40px"><div class="tag">指令｜貼給 Claude Code（講義第 07 步有完整版）</div><code class="sm">請讀取並執行 prompts/3-build.txt。解壓 design-final.zip，依定稿、需求與文案實作。<mark>先做首屏和豆單</mark>，再補其他區塊並啟動預覽。</code></div>
-    <div class="why3">
-      <div><span class="no">design-final.zip</span><b>設計定稿</b><span>交接包中的設計 ZIP</span></div>
-      <div><span class="no">content.md・assets/</span><b>文案與照片</b><span>品名、價格以文案為準，不讓 AI 編</span></div>
-      <div><span class="no">prompts/3-build.txt</span><b>實作指令</b><span>依課堂手冊第 7 步操作</span></div>
-    </div>
-  </main>
-  <aside class="turn"><div class="say">換你了</div><div class="what"><div class="kind">跟著做</div><div class="ask">照定稿做出首屏和豆單</div></div><div class="time"><span class="n">13</span><span class="u">分鐘</span></div></aside>
-</body>
-</html>
+<body class="">
+<header><div class="chapter">專案一｜從想法到網站</div><img class="logo" src="../assets/direction3/wordmark.png" alt="Sunny Data Science"></header>
+<main><div class="heading"><h1>從設計稿到網站</h1><p>從 Atlas 下載開發交接包，請 Claude Code 或 Codex 實作</p></div><div class="content"><div class="split "><div class="code">開發交接包/<br>├─ design-final.zip<br>├─ DESIGN_BRIEF.md<br>├─ content.md<br>└─ <span class="accent">prompts/3-build.txt</span></div><div><p class="statement">依設計定稿<br><em>做出真正的網站</em></p><p class="detail">先完成首屏與豆單，再檢查手機、桌機和主要按鈕。</p></div></div><div class="action"><strong>換你了</strong><span>解壓交接包，貼上課堂手冊第 7 步的實作指令。</span></div></div></main>
+<footer><div class="source">桑尼資料科學，把科技講簡單</div><div class="meta">sunnydatascience.com　P33</div></footer>
+</body></html>

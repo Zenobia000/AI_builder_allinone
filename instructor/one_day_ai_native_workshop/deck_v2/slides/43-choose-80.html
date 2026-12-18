@@ -1,51 +1,12 @@
 <!DOCTYPE html>
-<html lang="zh-Hant">
-<head>
-<meta charset="UTF-8">
-<title>P43｜剪片四條心法：AI 負責執行，你負責觀點與驗收</title>
-<link rel="preconnect" href="https://fonts.googleapis.com">
-<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Noto+Sans+TC:wght@400;500;700;900&family=Noto+Serif+TC:wght@700;900&family=JetBrains+Mono:wght@400;700&display=swap" rel="stylesheet">
-<link rel="stylesheet" href="../shared/tokens.css">
-<style>
-.band { z-index:2; }
-.mind { display:grid; grid-template-columns:repeat(2, 1fr); column-gap:56px; row-gap:40px; margin-top:52px; }
-.card { background:var(--box); border-top:4px solid var(--ink); padding:28px 34px 32px; display:flex; flex-direction:column; gap:14px; }
-.card .top { display:flex; justify-content:space-between; align-items:center; }
-.card .num { font-family:var(--mono); font-size:22px; font-weight:700; color:var(--ink-2); letter-spacing:.04em; }
-.card .tag { font-size:20px; font-weight:700; padding:4px 14px; border:1.5px solid var(--ink); border-radius:4px; color:var(--ink); background:var(--paper); }
-.card b { font-size:36px; font-weight:900; line-height:1.3; color:var(--ink); }
-.card p { font-size:26px; line-height:1.5; color:var(--ink-2); }
-</style>
+<html lang="zh-Hant"><head>
+<meta charset="UTF-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>P44｜把好影片拆成製作流程</title>
+<link rel="stylesheet" href="../shared/direction3.css">
 </head>
-<!-- notes: 影片現在在背景下載，這 8 分鐘先講心法，再看下一頁的七步流程。每一張卡右上角都標了對應哪幾個步驟，等一下翻頁會一一對起來。為什麼不能直接叫 AI 一口氣剪完？因為 AI 跑得很快，但它看不到畫面、聽不到聲音，也不知道你想讓觀眾記得什麼。以前不可能問 AI 五百次；現在生成很便宜、挑選很貴——就像一位坎城 AI 廣告首獎得主分享的：先請 AI 給 500 種可能，再由人一步步收斂。80/20 是業界經驗值，不是研究。（觀點受呂冠緯 2026 臺大演講啟發，口頭可提及。）這四條心法整理自教材 editing-guide.md：先看內容地圖再自己看畫面、人定觀點 AI 找原句、先寫清單並用 3 格圖與低解析度版驗收、會再犯的坑才寫進 skill。下一頁看這四條怎麼落到今天的七個步驟。 -->
-<body data-density="D3" data-layer="術">
-  <header class="band"><div class="seg"><b>E</b>專案二：剪短影片</div><div class="quest">Q2　AI 都會做了，人還要會什麼？</div><div class="map"><span>A</span><span>B</span><span>C</span><span>D</span><span class="on">E</span><span>F</span><span>G</span></div></header>
-  <main class="frame">
-    <h1 class="h small" style="margin-top:48px">剪片四條心法<span class="sub">AI 負責執行，你負責觀點與驗收</span></h1>
-    <div class="mind">
-      <div class="card">
-        <div class="top"><span class="num">心法 01</span><span class="tag">對應步驟 02–03</span></div>
-        <b>先看全貌，自己看畫面再挑</b>
-        <p>先讓 AI 讀完整份字幕列內容地圖；AI 看不到畫面，一定要跳去自己看過再選段落。</p>
-      </div>
-      <div class="card">
-        <div class="top"><span class="num">心法 02</span><span class="tag">對應步驟 04</span></div>
-        <b>AI 負責找句，你負責定觀點</b>
-        <p>先說出想讓觀眾記得什麼，AI 才挑得準；只用講者原句，並對照上下文避免扭曲原意。</p>
-      </div>
-      <div class="card">
-        <div class="top"><span class="num">心法 03</span><span class="tag">對應步驟 05–06</span></div>
-        <b>先寫清單，先看樣張與預覽</b>
-        <p>先確認 cuts.md 清單再動刀；聽接點、看 3 格圖與低解析度版，不對就退件，確認才算正式版。</p>
-      </div>
-      <div class="card">
-        <div class="top"><span class="num">心法 04</span><span class="tag">對應步驟 07</span></div>
-        <b>會再犯的坑，才寫進 skill</b>
-        <p>AI 不記得上次對話；換支影片還會再發生、AI 自己發現不了的問題，才整理進做法筆記。</p>
-      </div>
-    </div>
-  </main>
-  <p class="src-foot">完整七條心法與實測踩坑紀錄，見教材 03-video-short/editing-guide.md</p>
-</body>
-</html>
+<!-- notes: 通用製作流程。影片類型不同，旁白、音樂和特效可依需要加入。 -->
+<body class="">
+<header><div class="chapter">專案二｜從素材到觀點</div><img class="logo" src="../assets/direction3/wordmark.png" alt="Sunny Data Science"></header>
+<main><div class="heading"><h1>把好影片拆成製作流程</h1><p>先定題目與觀眾，再安排內容、剪輯與交付</p></div><div class="content"><div class="flow compact"><div class="node"><strong>01</strong><b>選題</b><small>觀眾與觀點</small></div><div class="node"><strong>02</strong><b>選素材</b><small>原片與 B-roll</small></div><div class="node"><strong>03</strong><b>腳本</b><small>開頭、段落、結尾</small></div><div class="node"><strong>04</strong><b>剪接</b><small>畫面與節奏</small></div><div class="node"><strong>05</strong><b>字幕</b><small>文字與可讀性</small></div><div class="node"><strong>06</strong><b>聲音特效</b><small>語音、音樂、圖形</small></div><div class="node"><strong>07</strong><b>驗收</b><small>原意、品質、授權</small></div></div><p class="highlight">每個步驟，都可以交代給 AI 一部分工作。</p></div></main>
+<footer><div class="source">桑尼資料科學，把科技講簡單</div><div class="meta">sunnydatascience.com　P44</div></footer>
+</body></html>

@@ -1,38 +1,32 @@
 <!DOCTYPE html>
 <html lang="zh-Hant">
 <head>
-<meta charset="UTF-8">
-<title>P33｜一句話與 Atlas 流程：同一個 AI，差別在你如何交代</title>
-<link rel="preconnect" href="https://fonts.googleapis.com">
-<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Noto+Sans+TC:wght@400;500;700;900&family=Noto+Serif+TC:wght@700;900&family=JetBrains+Mono:wght@400;700&display=swap" rel="stylesheet">
-<link rel="stylesheet" href="../shared/tokens.css">
-<style>
-.band { z-index:2; }
-.lit { display:inline-block; font-size:20px; font-weight:700; padding:2px 10px; border:1.5px solid var(--shu); color:var(--shu); border-radius:3px; margin-right:8px; }
-.moves3 { display:flex; align-items:baseline; gap:28px; margin-top:28px; font-size:52px; font-weight:900; }
-.moves3 i { font-style:normal; color:var(--ink-2); font-size:44px; }
-/* 長截圖在固定高度的框裡自動往下捲：頂端停 2 秒、捲 12 秒、底端停 2 秒，再回頂端 */
-.scroll { --h:320px; height:var(--h); overflow:hidden; border:1px solid var(--rule); border-radius:6px; background:var(--paper); }
-.scroll img { display:block; width:100%; height:auto; animation:scroll-shot 16s ease-in-out infinite; }
-@keyframes scroll-shot {
-  0%, 12.5%   { transform:translateY(0); }
-  87.5%, 100% { transform:translateY(calc(-100% + var(--h))); }
-}
-@media print { .scroll img { animation:none; } }
-</style>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <title>P34｜同一個 AI，兩種成果</title>
+  <link rel="stylesheet" href="../shared/direction3.css">
+  <style>
+    .contrast { display: grid; grid-template-columns: 1fr 1fr; gap: 32px; align-items: start; }
+    .contrast figure { display: flex; flex-direction: column; align-items: center; gap: 14px; }
+    .contrast img { display: block; width: 100%; aspect-ratio: 3 / 2; object-fit: cover; object-position: top; border: 1px solid var(--line); border-radius: 10px; }
+    .contrast figcaption { font-size: 33px; font-weight: 700; line-height: 1.25; }
+    .contrast .refined figcaption { color: var(--teal); }
+    .contrast-note { font-size: 25px; color: var(--silver); text-align: center; }
+  </style>
 </head>
-<!-- notes: 回到早上的 Q1：「天天用 AI，為什麼業界說你不會用？」先和隔壁聊 2 分鐘：兩版差在哪裡？是哪一步造成的？聊完我講結論：左邊是第一輪只說一句話，右邊是走完 Atlas 的版本。用的是同一個 AI，差別在你會先想（Brief）、會交代背景（文案、照片、定調紀錄）、會借專家的方法（範本與情緒板）。放大多少，看你的深度與判斷。接著我說：「做到這裡，很有成就感吧？這正是最危險的時候。」 -->
-<body data-density="D3" data-layer="術">
-  <header class="band"><div class="seg"><b>D</b>匠人時代：AI＋專案</div><div class="quest">Q1　天天用 AI，為什麼業界說你不會用？</div><div class="map"><span>A</span><span>B</span><span>C</span><span class="on">D</span><span>E</span><span>F</span><span>G</span></div></header>
-  <main class="frame">
-    <h1 class="h small" style="margin-top:56px">一句話 vs. Atlas 流程<span class="sub">同一個 AI，差別在你如何交代</span></h1>
-    <div class="shots" style="margin-top:32px;grid-template-columns:repeat(2,1fr)">
-      <div><div class="scroll"><img src="../assets/fivelayers-round1-oneshot.png" alt="第一輪：只給一句話，AI 自己編出店名和菜單的咖啡店網站"></div><div class="cap">第一輪　一句話</div></div>
-      <div><div class="scroll"><img src="../assets/atlas-result-coffee.jpg" alt="走完 Atlas 流程、照定稿做出的巷口烘豆所網站"></div><div class="cap">第二、三輪　Atlas：先談內容，再談長相</div></div>
+<!-- notes: 左側為第一輪的一句話建站成果。右側以原先經過需求與視覺流程的巷口烘豆所畫面為參考，使用 GPT Image 生成的美化示意稿，說明需求、參考、風格與迭代能如何提升設計方向。請學生指出主視覺、構圖、品牌與豆單入口有何差別。右圖為靜態設計示意，可作為進一步實作與驗收的目標。 -->
+<body>
+  <header><div class="chapter">專案一｜從想法到網站</div><img class="logo" src="../assets/direction3/wordmark.png" alt="Sunny Data Science"></header>
+  <main>
+    <div class="heading"><h1>同一個 AI，兩種成果</h1><p>有了明確需求與視覺參考，網站就有機會呈現更好的質感</p></div>
+    <div class="content">
+      <div class="contrast">
+        <figure><img src="../assets/direction3/website-first-hero.jpg" alt="第一輪一句話生成的單調棕色咖啡店網站"><figcaption>第一輪：一句話</figcaption></figure>
+        <figure class="refined"><img src="../assets/direction3/website-premium-concept.png" alt="GPT Image 美化後的巷口烘豆所網站設計示意，具咖啡手沖攝影、精緻字體與清楚的豆單入口"><figcaption>需求＋視覺參考：美化示意</figcaption></figure>
+      </div>
+      <p class="contrast-note">右圖為 GPT Image 生成的設計稿，用作網站實作的視覺目標。</p>
     </div>
-    <div class="moves3"><span>會先想</span><i>＋</i><span>會交代背景</span><i>＋</i><span>會借專家的方法</span></div>
   </main>
-  <aside class="turn"><div class="say">換你了</div><div class="what"><div class="kind">聊一聊</div><div class="ask">兩版差在哪？是哪一步造成的？</div></div><div class="time"><span class="n">2</span><span class="u">分鐘</span></div></aside>
+  <footer><div class="source">桑尼資料科學，把科技講簡單</div><div class="meta">sunnydatascience.com　P34</div></footer>
 </body>
 </html>
